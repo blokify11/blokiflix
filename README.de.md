@@ -139,11 +139,11 @@ Braucht einen in Jellyfin eingerichteten TV-Tuner und ein Programm.
 Kopfzeile mit „Auf Gerät übertragen“, „Überrasch mich“ und Benachrichtigungen über neue Titel, Abkürzungen zu Serien, Filmen und Kategorien und unten eine Leiste mit Startseite, Suche und **Mein Blokiflix**.
 
 <p>
-  <img src="docs/phone-home.jpg" width="190" alt="Startseite am Handy">
-  <img src="docs/phone-title.jpg" width="190" alt="Titelfenster am Handy">
-  <img src="docs/phone-search.jpg" width="190" alt="Suche am Handy">
-  <img src="docs/phone-my.jpg" width="190" alt="Seite „Mein Blokiflix“ am Handy">
-  <img src="docs/phone-together.jpg" width="190" alt="Zusammen schauen am Handy">
+  <img src="docs/phone-home.jpg" width="160" alt="Startseite am Handy">
+  <img src="docs/phone-title.jpg" width="160" alt="Titelfenster am Handy">
+  <img src="docs/phone-search.jpg" width="160" alt="Suche am Handy">
+  <img src="docs/phone-my.jpg" width="160" alt="Seite „Mein Blokiflix“ am Handy">
+  <img src="docs/phone-together.jpg" width="160" alt="Zusammen schauen am Handy">
 </p>
 
 <img src="docs/phone-player.jpg" width="70%" alt="Player am Handy">

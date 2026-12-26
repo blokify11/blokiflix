@@ -139,11 +139,11 @@ Needs a TV tuner and guide set up in Jellyfin.
 A header with "Play on a device", "Surprise me" and notifications for new titles, shortcuts to Series, Movies and Categories, and a bar at the bottom with Home, Search and **My Blokiflix**.
 
 <p>
-  <img src="docs/phone-home.jpg" width="190" alt="Home page on a phone">
-  <img src="docs/phone-title.jpg" width="190" alt="Title window on a phone">
-  <img src="docs/phone-search.jpg" width="190" alt="Search on a phone">
-  <img src="docs/phone-my.jpg" width="190" alt="My Blokiflix page on a phone">
-  <img src="docs/phone-together.jpg" width="190" alt="Watching together on a phone">
+  <img src="docs/phone-home.jpg" width="160" alt="Home page on a phone">
+  <img src="docs/phone-title.jpg" width="160" alt="Title window on a phone">
+  <img src="docs/phone-search.jpg" width="160" alt="Search on a phone">
+  <img src="docs/phone-my.jpg" width="160" alt="My Blokiflix page on a phone">
+  <img src="docs/phone-together.jpg" width="160" alt="Watching together on a phone">
 </p>
 
 <img src="docs/phone-player.jpg" width="70%" alt="Player on a phone">
