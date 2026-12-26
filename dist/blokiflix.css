@@ -1677,6 +1677,8 @@ html.bf-ein .userPreferencesPage:not(.bf-eif) form, html.bf-ein .userPreferences
   html:not(.layout-tv) .bf-eiu .z:hover { background: rgba(255, 255, 255, .06); }
 }
 @media (max-width: 999px) { html:not(.layout-tv) .bf-eis { display: none; } html:not(.layout-tv).bf-ein .bf-eig { padding: 14px 18px 110px !important; } html:not(.layout-tv).bf-ein .bf-eik { padding: 0 0 22px; } html:not(.layout-tv).bf-ein .bf-eik .zur { margin-bottom: 14px; } html:not(.layout-tv).bf-ein .bf-eik h1 { font-size: 27px; } html:not(.layout-tv).bf-m .bf-eig[data-ei="menue"] .bf-eik h1 { display: none; } html:not(.layout-tv).bf-ein .bf-eig[data-ei="menue"] .bf-eik { padding: 0; } html:not(.layout-tv).bf-ein .bf-eig form button[type="submit"], html:not(.layout-tv).bf-ein .bf-eig form .btnSave { width: 100% !important; } html:not(.layout-tv).bf-m.bf-ein .bf-eig { padding-top: 6px !important; } }
+/* Handy: Jellyfin gibt der Seite eine feste Höhe, ihr unterer Innenabstand zählt dann beim Scrollen nicht → die letzte Zeile lag hinter der Leiste unten */
+html.bf-m.bf-ein .bf-eig[data-ei="menue"]::after { content: ""; display: block; height: calc(84px + env(safe-area-inset-bottom)); }
 /* Fernseher */
 html.layout-tv .bf-eis, html.layout-tv .bf-eik .zur { display: none; } html.layout-tv .bf-eig { max-width: 52em; margin: 0 auto; } html.layout-tv .bf-eik { padding: 0 0 1em; }
 html.layout-tv .bf-eiu .z:focus { background: #fff !important; color: #000 !important; } html.layout-tv .bf-eiu .z:focus * { color: #000 !important; }

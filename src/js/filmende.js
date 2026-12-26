@@ -111,7 +111,7 @@
       x.item = it;
       return it.SeriesId ? A.getItem(uid, it.SeriesId) : it;
     }).then(function (r) {
-      var i = r, name = i.Name, weil = 'Weil du „' + name + '“ gesehen hast', reihe = i.Type === 'Movie' ? filmreihe(i) : Promise.resolve(null);
+      var i = r, name = i.Name, weil = spW('Weil du „' + name + '“ gesehen hast', 'Perché hai visto “' + name + '”', 'Because you watched “' + name + '”'), reihe = i.Type === 'Movie' ? filmreihe(i) : Promise.resolve(null);
       var aehn = A.getSimilarItems(i.Id, { userId: uid, limit: 30, fields: F }).then(function (a) { return a.Items || []; }, function () { return []; });
       return Promise.all([reihe, aehn]).then(function (q) {
         var teil = null, l = q[1].filter(function (t) { return fzFrei(t, x); });

@@ -13,7 +13,7 @@
   function gpVersteckt(n) { var t = String(n || '').split('').map(function (c) { return GP_NULL.indexOf(c); }).filter(function (x) { return x >= 0; }), a = '', i; if (t.length < 64) { return ''; } for (i = 0; i < 64; i += 2) { a += (t[i] * 4 + t[i + 1]).toString(16); } return a; }
   function gpSehe(g) { return !!gpG && gpId(g.GroupId) === gpId(gpG.GroupId) || g.Participants.indexOf(gpName) >= 0 || true; }
   function gpKlar(n) { return String(n || '').replace(/[\u200b\u200c\u200d\u2060]/g, ''); }
-  function gpGruppenName(id) { return (gpName || 'Unsere') + (!gpName ? '' : /[sxzß]$/i.test(gpName) ? '’' : 's') + ' Gruppe' + (id ? gpVerstecke(id) : ''); }
+  function gpGruppenName(id) { var n = gpName; return (!n ? spW('Unsere Gruppe', 'Il nostro gruppo', 'Our group') : spW(n + (/[sxzß]$/i.test(n) ? '’' : 's') + ' Gruppe', 'Gruppo di ' + n, n + '’s group')) + (id ? gpVerstecke(id) : ''); }
   function gpInfo(id) { if (!id) { return Promise.resolve(null); } if (!gpInfos[id]) { gpInfos[id] = api().getItem(api().getCurrentUserId(), id).then(null, function () { delete gpInfos[id]; return null; }); } return gpInfos[id]; }
   function gpDabei(l) { return (l || []).map(function (n) { return n === gpName ? 'Du' : n; }).join(', '); }
   function gpStandText(st) { return st === 'Playing' ? 'Läuft gerade' : st === 'Paused' ? 'Pausiert' : st === 'Waiting' ? 'Wartet, bis alle geladen haben' : 'Noch nichts ausgewählt'; }

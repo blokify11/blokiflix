@@ -199,6 +199,9 @@
   "Hier erscheinen die Filme und Serien, die du anfragst.": "The movies and series you request appear here.",
   "In dieser Sammlung ist gerade kein Titel verfügbar.": "No title in this collection is available right now.",
   "Diese Sammlung ist nicht verfügbar.": "This collection is not available.",
+  "1 Film": "1 movie",
+  "1 Serie": "1 series",
+  "1 Film und 1 Serie": "1 movie and 1 series",
   "Sortieren": "Sort",
   "Erscheinungsjahr": "Release year",
   "Nicht angefangen": "Not started",
@@ -256,6 +259,8 @@
   "Gerade nicht möglich": "Not possible right now",
   "Leerzeichen": "Space",
   "Alles": "All",
+  "Meine Liste: Filme": "My List: Movies",
+  "Meine Liste: Serien": "My List: Series",
   "Noch nichts auf deiner Liste. Öffne einen Titel und wähle „Meine Liste“.": "Nothing on your list yet. Open a title and choose “My List”.",
   "Neu hinzugefügt": "Newly added",
   "Alle Filme": "All movies",
@@ -292,6 +297,8 @@
   "Noch nichts ausgewählt": "Nothing selected yet",
   "Wird geladen …": "Loading …",
   "Gestern": "Yesterday",
+  "Vor 1 Woche": "1 week ago",
+  "Vor 1 Jahr": "1 year ago",
   "Noch nicht da": "Not here yet",
   "Übertragen": "Play on",
   "Andere Folge wählen": "Choose another episode",
@@ -451,6 +458,8 @@
   "Schlaf-Timer": "Sleep timer",
   "15 Minuten": "15 minutes",
   "30 Minuten": "30 minutes",
+  "45 Minuten": "45 minutes",
+  "60 Minuten": "60 minutes",
   "90 Minuten": "90 minutes",
   "Ende der Folge": "End of episode",
   "Ende des Films": "End of movie",
@@ -459,6 +468,9 @@
   "Schlaf-Timer ist aus": "Sleep timer is off",
   "Schlaf-Timer: 15 Minuten länger": "Sleep timer: 15 more minutes",
   "Schlaf-Timer: Wiedergabe beendet": "Sleep timer: playback ended",
+  "Schlaf-Timer: Ende der Folge": "Sleep timer: end of episode",
+  "Schlaf-Timer: Ende des Films": "Sleep timer: end of movie",
+  "Schlaf-Timer: Ende des Videos": "Sleep timer: end of video",
   "Nein": "No",
   "Weniger": "Less",
   "Trailer beenden": "Stop trailer",
@@ -508,7 +520,10 @@
   "Mehr (Verwaltung)": "More (administration)",
   "Lädt …": "Loading …",
   "Hast du dich verlaufen?": "Lost your way?",
-  "Diese Seite gibt es nicht oder der Titel ist nicht mehr da. Auf der Startseite gibt es jede Menge zu entdecken.": "This page doesn't exist or the title is no longer here. There is plenty to discover on the home page."
+  "Diese Seite gibt es nicht oder der Titel ist nicht mehr da. Auf der Startseite gibt es jede Menge zu entdecken.": "This page doesn't exist or the title is no longer here. There is plenty to discover on the home page.",
+  "SERIE": "SERIES",
+  "Serie": "Series",
+  "Film": "Movie"
  },
  "m": [
   [
@@ -1194,6 +1209,26 @@
   [
    "^(.+) in meiner Liste$",
    "{1} in My List"
+  ],
+  [
+   "^(.+?)(?:s|’) Gruppe$",
+   "$1’s group"
+  ],
+  [
+   "^(.+) \\(für Hörgeschädigte\\)$",
+   "{1} (hard of hearing)"
+  ],
+  [
+   "^(.+) \\(nur fremde Stellen\\)$",
+   "{1} (forced)"
+  ],
+  [
+   "^Mit (.+) und anderen$",
+   "With $1 and others"
+  ],
+  [
+   "^Mit ([^,]+, .+)$",
+   "With $1"
   ]
  ]
 }

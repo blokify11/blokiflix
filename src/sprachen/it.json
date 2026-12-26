@@ -199,6 +199,9 @@
   "Hier erscheinen die Filme und Serien, die du anfragst.": "Qui compaiono i film e le serie che richiedi.",
   "In dieser Sammlung ist gerade kein Titel verfügbar.": "Al momento non ci sono titoli in questa raccolta.",
   "Diese Sammlung ist nicht verfügbar.": "Questa raccolta non è disponibile.",
+  "1 Film": "1 film",
+  "1 Serie": "1 serie",
+  "1 Film und 1 Serie": "1 film e 1 serie",
   "Sortieren": "Ordina",
   "Erscheinungsjahr": "Anno di uscita",
   "Nicht angefangen": "Da iniziare",
@@ -256,6 +259,8 @@
   "Gerade nicht möglich": "Non disponibile ora",
   "Leerzeichen": "Spazio",
   "Alles": "Tutto",
+  "Meine Liste: Filme": "La mia lista: Film",
+  "Meine Liste: Serien": "La mia lista: Serie",
   "Noch nichts auf deiner Liste. Öffne einen Titel und wähle „Meine Liste“.": "La tua lista è vuota. Apri un titolo e scegli «La mia lista».",
   "Neu hinzugefügt": "Aggiunti di recente",
   "Alle Filme": "Tutti i film",
@@ -292,6 +297,8 @@
   "Noch nichts ausgewählt": "Nessuna selezione",
   "Wird geladen …": "Caricamento …",
   "Gestern": "Ieri",
+  "Vor 1 Woche": "1 settimana fa",
+  "Vor 1 Jahr": "1 anno fa",
   "Noch nicht da": "Non ancora disponibile",
   "Übertragen": "Trasmetti",
   "Andere Folge wählen": "Scegli un altro episodio",
@@ -451,6 +458,8 @@
   "Schlaf-Timer": "Timer di spegnimento",
   "15 Minuten": "15 minuti",
   "30 Minuten": "30 minuti",
+  "45 Minuten": "45 minuti",
+  "60 Minuten": "60 minuti",
   "90 Minuten": "90 minuti",
   "Ende der Folge": "Fine dell'episodio",
   "Ende des Films": "Fine del film",
@@ -459,6 +468,9 @@
   "Schlaf-Timer ist aus": "Timer di spegnimento disattivato",
   "Schlaf-Timer: 15 Minuten länger": "Timer di spegnimento: altri 15 minuti",
   "Schlaf-Timer: Wiedergabe beendet": "Timer di spegnimento: riproduzione terminata",
+  "Schlaf-Timer: Ende der Folge": "Timer di spegnimento: fine dell'episodio",
+  "Schlaf-Timer: Ende des Films": "Timer di spegnimento: fine del film",
+  "Schlaf-Timer: Ende des Videos": "Timer di spegnimento: fine del video",
   "Nein": "No",
   "Weniger": "Riduci",
   "Trailer beenden": "Chiudi il trailer",
@@ -1194,6 +1206,26 @@
   [
    "^(.+) in meiner Liste$",
    "{1} nella mia lista"
+  ],
+  [
+   "^(.+?)(?:s|’) Gruppe$",
+   "Gruppo di $1"
+  ],
+  [
+   "^(.+) \\(für Hörgeschädigte\\)$",
+   "{1} (per non udenti)"
+  ],
+  [
+   "^(.+) \\(nur fremde Stellen\\)$",
+   "{1} (solo parti straniere)"
+  ],
+  [
+   "^Mit (.+) und anderen$",
+   "Con $1 e altri"
+  ],
+  [
+   "^Mit ([^,]+, .+)$",
+   "Con $1"
   ]
  ]
 }
