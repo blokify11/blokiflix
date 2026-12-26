@@ -1,0 +1,19 @@
+/* Naechste Folge (Ende einer Folge) */
+html .upNextContainer.upNextDialog { background: none !important; border-radius: 0; padding: 0; margin: 0 !important; width: auto; right: 4.6vw; bottom: 9vh; display: block; z-index: 3; }
+html .upNextContainer.upNextDialog.hide { display: none !important; }
+.upNextDialog .upNextDialog-nextVideoText, .upNextDialog .upNextDialog-title, .upNextDialog .upNextDialog-mediainfo { display: none !important; }
+.upNextDialog .upNextDialog-buttons { width: auto; margin: 0 !important; display: flex; justify-content: flex-end; }
+.upNextDialog .upNextDialog-button { position: relative; overflow: hidden; margin: 0 0 0 14px !important; padding: 0 !important; height: 50px; min-width: 0; border: 0; border-radius: 4px; font-family: inherit; font-size: 18px; font-weight: 600; letter-spacing: 0; text-transform: none; box-shadow: none; cursor: pointer; outline: none; }
+.upNextDialog .upNextDialog-button .tx { position: relative; display: flex; align-items: center; justify-content: center; height: 100%; padding: 0 26px; white-space: nowrap; }
+.upNextDialog .btnHide { background: rgba(66, 66, 66, .88) !important; color: #fff !important; } .upNextDialog .btnHide:hover { background: rgba(98, 98, 98, .92) !important; }
+.upNextDialog .btnStartNow { background: #a9a9a9 !important; color: #000 !important; } .upNextDialog .btnStartNow .tx { padding: 0 28px 0 18px; } .upNextDialog .btnStartNow .material-icons { font-size: 32px; margin: 0 6px 0 0; color: #000; }
+.upNextDialog .btnStartNow .fu { position: absolute; top: 0; right: 0; bottom: 0; left: 0; } .upNextDialog .btnStartNow .fu i { display: block; height: 100%; background: #fff; transform: scaleX(0); transform-origin: 0 50%; transition: transform .27s linear; }
+.upNextDialog .btnStartNow:hover .fu { background: #c4c4c4; } html:not(.layout-tv) .upNextDialog .upNextDialog-button:focus-visible { box-shadow: 0 0 0 3px #fff, 0 0 0 5px #000; }
+html .upNextContainer.upNextDialog-hidden { pointer-events: none; }
+html.bf-pausiert .upNextContainer { opacity: 0 !important; pointer-events: none; }
+html.layout-mobile .upNextContainer.upNextDialog { right: 6vw; bottom: 8.4rem; } @media (orientation: landscape) { html.layout-mobile .upNextContainer.upNextDialog { bottom: 9vh; } } html.layout-mobile .upNextDialog .upNextDialog-button { height: 42px; font-size: 15px; margin-left: 10px !important; }
+html.layout-mobile .upNextDialog .upNextDialog-button .tx { padding: 0 16px; } html.layout-mobile .upNextDialog .btnStartNow .tx { padding: 0 18px 0 10px; } html.layout-mobile .upNextDialog .btnStartNow .material-icons { font-size: 26px; margin-right: 4px; }
+html.layout-tv .upNextContainer.upNextDialog { background: none !important; right: 4vw; bottom: 9vh; } html.layout-tv .upNextDialog .upNextDialog-button { height: 6.4vh; font-size: 1.45vw; margin-left: 1.1vw !important; border-radius: .3vw; transform: none !important; }
+html.layout-tv .upNextDialog .upNextDialog-button .tx { padding: 0 2vw; } html.layout-tv .upNextDialog .btnStartNow .tx { padding: 0 2.2vw 0 1.4vw; } html.layout-tv .upNextDialog .btnStartNow .material-icons { font-size: 2.4vw; margin-right: .4vw; }
+html.layout-tv .upNextDialog .btnHide:focus { background: #fff !important; color: #000 !important; }
+html.layout-tv .upNextDialog .btnStartNow:not(:focus) { background: rgba(66, 66, 66, .88) !important; color: #fff !important; } html.layout-tv .upNextDialog .btnStartNow:not(:focus) .material-icons { color: #fff; } html.layout-tv .upNextDialog .btnStartNow:not(:focus) .fu i { background: rgba(255, 255, 255, .22); }

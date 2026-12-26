@@ -1,0 +1,84 @@
+/* ═══ Reste: Listenseiten, Alle A-Z, Kachel-Menue, Fehlerseiten, Serverauswahl, Hinweis-Fenster ═══ */
+html:not(.layout-tv) .bf-k, html:not(.layout-tv) .card, html:not(.layout-tv) .rs-f { -webkit-touch-callout: none; }
+.rs-hilf { position: fixed; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; }
+
+/* Listenseiten */
+html:not(.layout-tv) .page.rs-seite:not(.hide) > *:not(#bf-rsl) { display: none !important; }
+html:not(.layout-tv) .page.rs-seite:not(.hide) { padding-top: 10px !important; padding-bottom: 40px !important; }
+#bf-rsl { color: #fff; }
+.rs-kopf { padding: .2em var(--bf-gutter) 1em; } .rs-kopf h1 { margin: 0; min-height: 1.2em; font-size: clamp(24px, 2vw, 40px); font-weight: 700; color: #fff; }
+.rs-raster { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 28px 12px; padding: 0 var(--bf-gutter) 24px !important; }
+.rs-f { min-width: 0; } .rs-f .b { position: relative; aspect-ratio: 16/9; border-radius: 6px; overflow: hidden; background: #222; }
+.rs-f .b a { position: absolute; top: 0; right: 0; bottom: 0; left: 0; } .rs-f .b img { width: 100%; height: 100%; object-fit: cover; }
+.rs-f .pl { position: absolute; left: 50%; top: 50%; margin: -24px 0 0 -24px; width: 48px; height: 48px; padding: 0; border-radius: 50%; border: 2px solid #fff; background: rgba(0, 0, 0, .55); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; opacity: 0; transition: opacity .2s; }
+.rs-f .pl .material-icons { font-size: 28px; } .rs-f .b:hover .pl, .rs-f .pl:focus-visible { opacity: 1; }
+@media (hover: none) { .rs-f .pl { opacity: 1; } }
+.rs-f .fort { position: absolute; left: 8px; right: 8px; bottom: 6px; height: 3px; background: rgba(255, 255, 255, .35); pointer-events: none; } .rs-f .fort i { display: block; height: 100%; background: #e50914; }
+.rs-f .t { display: block; padding-top: 8px; color: #fff; text-decoration: none; }
+.rs-f .t b, .rs-f .t span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .rs-f .t b { font-size: 15px; font-weight: 600; } .rs-f .t span { font-size: 13.5px; color: #a3a3a3; margin-top: 2px; }
+.rs-nix { padding: 14vh var(--bf-gutter); text-align: center; color: #aaa; font-size: 17px; }
+.rs-ende { height: 2px; }
+.bf-m .page.rs-seite:not(.hide) { padding-top: calc(62px + env(safe-area-inset-top)) !important; padding-bottom: 20px !important; }
+.bf-m .rs-kopf { display: none; }
+.bf-m .rs-raster { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 8px; padding: 4px 14px 24px !important; }
+@media (min-width: 700px) { .bf-m .rs-raster { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.bf-m .rs-f .pl { width: 38px; height: 38px; margin: -19px 0 0 -19px; border-width: 1.5px; }
+.bf-m .rs-f .t b { font-size: 13.5px; } .bf-m .rs-f .t span { font-size: 12px; }
+.bf-m #bf-rsl .bf-gitter { padding: 4px 14px 30px !important; width: 100% !important; box-sizing: border-box; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+
+/* Alle von A bis Z */
+.rs-alle .rs-sort { display: flex; padding: 0 var(--bf-gutter) 14px; }
+.rs-alle .bf-gitter { min-height: 40vh; align-content: start; }
+.rs-abc { position: fixed; z-index: 5; right: 4px; top: 100px; bottom: 16px; display: flex; flex-direction: column; justify-content: center; }
+.rs-abc button { flex: 0 1 24px; min-height: 0; width: 26px; padding: 0; border: 0; border-radius: 4px; background: none; color: #8c8c8c; font: 600 12px/1 inherit; font-family: inherit; cursor: pointer; }
+.rs-abc button:hover, .rs-abc button:focus-visible { color: #fff; } .rs-abc button.an { background: #fff; color: #000; }
+.bf-m .rs-alle .rs-sort { padding: 0 14px 14px; margin-top: -10px; }
+.bf-m .rs-abc { right: 0; top: calc(130px + env(safe-area-inset-top)); bottom: calc(72px + env(safe-area-inset-bottom)); } .bf-m .rs-abc button { flex-basis: 20px; width: 22px; font-size: 10.5px; }
+.bf-m #bf-stoebern .rs-alle.mit-abc .bf-gitter { padding-right: 24px !important; }
+
+/* Kachel-Menue */
+#bf-rsm { position: fixed; z-index: 100001; top: 0; right: 0; bottom: 0; left: 0; color: #fff; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+#bf-rsm .feld { position: fixed; min-width: 250px; max-width: 320px; max-height: calc(100vh - 16px); overflow-y: auto; background: #242424; border: 1px solid #4d4d4d; border-radius: 6px; box-shadow: 0 10px 28px rgba(0, 0, 0, .65); padding: 4px 0; }
+#bf-rsm .kopf { padding: 9px 16px; font-size: 13px; font-weight: 600; color: #a3a3a3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-bottom: 1px solid #3d3d3d; min-height: 1.2em; }
+#bf-rsm .li p { margin: 0; padding: 14px 16px; color: #a3a3a3; }
+#bf-rsm button { display: flex; align-items: center; gap: 14px; width: 100%; padding: 11px 16px; border: 0; background: none; color: #fff; font: 500 15px/1.25 inherit; font-family: inherit; text-align: left; cursor: pointer; }
+#bf-rsm button:hover, #bf-rsm button:focus-visible { background: #424242; }
+#bf-rsm button .material-icons { font-size: 21px; flex: none; }
+#bf-rsm.unten { background: rgba(0, 0, 0, .6); }
+#bf-rsm.unten .feld { left: 0; right: 0; bottom: 0; top: auto; max-width: none; max-height: 80vh; border: 0; border-radius: 14px 14px 0 0; padding: 4px 0 calc(10px + env(safe-area-inset-bottom)); }
+#bf-rsm.unten .kopf { padding: 14px 20px; font-size: 15px; color: #fff; }
+#bf-rsm.unten button { padding: 15px 20px; font-size: 16px; gap: 18px; } #bf-rsm.unten button .material-icons { font-size: 24px; }
+
+/* Fehlerseiten: „Hast du dich verlaufen?“ */
+.rs-404 { position: fixed; top: 0; right: 0; bottom: 0; left: 0; display: flex; align-items: center; justify-content: center; text-align: center; background-color: #141414; background-position: center; background-size: cover; color: #fff; }
+.rs-404::before { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: radial-gradient(ellipse at center, rgba(0, 0, 0, .82) 0%, rgba(0, 0, 0, .6) 60%, rgba(0, 0, 0, .9) 100%); }
+.rs-404 .in { position: relative; padding: 0 24px; max-width: 760px; }
+.rs-404 h1 { margin: 0 0 .35em; font-size: clamp(30px, 4.4vw, 62px); font-weight: 700; color: #fff; }
+.rs-404 p { margin: 0 auto 2em; font-size: clamp(16px, 1.5vw, 24px); line-height: 1.45; max-width: 30em; }
+.rs-404 a { display: inline-block; padding: .7em 1.7em; border-radius: 4px; background: #fff; color: #000 !important; font-weight: 600; text-decoration: none; font-size: clamp(15px, 1.2vw, 19px); } .rs-404 a:hover { background: rgba(255, 255, 255, .75); }
+#bf-rsw { z-index: 1090; }
+.bf-mnav.rs-verlaufen .MuiAppBar-root { visibility: hidden; }
+html:not(.layout-tv) #fallbackPage > *:not(.rs-404) { display: none !important; }
+html:not(.layout-tv) #fallbackPage > .rs-404 { z-index: 2; }
+
+/* Serverauswahl */
+html:not(.layout-tv) #selectServerPage .sectionTitle { color: #fff !important; font-size: clamp(28px, 3vw, 48px) !important; font-weight: 500 !important; }
+html:not(.layout-tv) #selectServerPage .loginSquareCard .cardImageContainer { background: #242424 !important; border-radius: 6px; }
+html:not(.layout-tv) #selectServerPage .loginSquareCard .cardImageIcon.storage { display: none; }
+html:not(.layout-tv) #selectServerPage img.rs-logo { position: absolute; left: 19%; top: 19%; width: 62%; height: 62%; object-fit: contain; }
+html:not(.layout-tv) #selectServerPage .loginSquareCard .cardContent, html:not(.layout-tv) #selectServerPage .loginSquareCard .cardScalable { border-radius: 6px; }
+html:not(.layout-tv) #selectServerPage .loginSquareCard:hover .cardScalable, html:not(.layout-tv) #selectServerPage .loginSquareCard:focus-visible .cardScalable { box-shadow: 0 0 0 3px #fff; }
+html:not(.layout-tv) #selectServerPage .cardText { color: #b3b3b3; font-size: 16px; } html:not(.layout-tv) #selectServerPage .loginSquareCard:hover .cardText { color: #fff; }
+html:not(.layout-tv) #selectServerPage .btnAddServer { background: transparent !important; border: 1px solid #808080; color: #b3b3b3 !important; border-radius: 4px; padding: .8em 1.8em; } html:not(.layout-tv) #selectServerPage .btnAddServer:hover { border-color: #fff; color: #fff !important; }
+
+/* Jellyfins Hinweis- und Ja/Nein-Fenster, Einblendungen */
+html:not(.layout-tv) .dialog.rs-dlg { background: #181818 !important; color: #fff; border: 1px solid #333; border-radius: 8px !important; box-shadow: 0 24px 60px rgba(0, 0, 0, .75) !important; }
+html:not(.layout-tv) .dialog.rs-dlg .formDialogHeader, html:not(.layout-tv) .dialog.rs-dlg .formDialogFooter { background: none !important; border: 0 !important; box-shadow: none !important; }
+html:not(.layout-tv) .dialog.rs-dlg .formDialogHeaderTitle { color: #fff; font-size: 22px; font-weight: 700; }
+html:not(.layout-tv) .dialog.rs-dlg .dialogContentInner { color: #d2d2d2; }
+html:not(.layout-tv) .dialog.rs-dlg .btnOption { background: rgba(109, 109, 110, .7) !important; color: #fff !important; border-radius: 4px !important; font-weight: 600; box-shadow: none !important; }
+html:not(.layout-tv) .dialog.rs-dlg .btnOption.button-submit, html:not(.layout-tv) .dialog.rs-dlg .btnOption:only-child { background: #fff !important; color: #000 !important; }
+html:not(.layout-tv) .dialog.rs-dlg .btnOption.button-delete { background: #e50914 !important; color: #fff !important; }
+html:not(.layout-tv) .dialog.rs-dlg .btnOption:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+html:not(.layout-tv):not(.bf-login) .toast { background: #fff !important; color: #000 !important; font-weight: 600; border-radius: 4px !important; box-shadow: 0 6px 24px rgba(0, 0, 0, .6) !important; }
+.bf-mnav:not(.bf-login) .toastContainer { bottom: calc(66px + env(safe-area-inset-bottom)) !important; }

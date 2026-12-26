@@ -1,0 +1,38 @@
+/* ═══ Fernseher: Menue oben ═══ */
+#bf-tvm { display: none; }
+html.bf-tv.bf-leiste #bf-tvm { display: block; }
+#bf-tvm .tm-dunkel { display: none; position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 1190; } html.bf-tvm-auf #bf-tvm .tm-dunkel { display: block; } #bf-tvm.sub .tm-dunkel { background: rgba(0, 0, 0, .55); }
+#bf-tvm .tm-l { position: fixed; top: 0; right: 0; left: 0; height: 11.6vh; z-index: 1200; color: #fff; font-family: "Inter", "SamsungOneUI", "SamsungOne", "LG Smart UI", "Helvetica Neue", Helvetica, "Noto Sans", Arial, sans-serif; font-size: 1.4vw; line-height: 1.2; transition: transform .24s ease-out, opacity .2s; }
+#bf-tvm .tm-l::before { content: ""; position: absolute; top: 0; right: 0; left: 0; height: 15vh; pointer-events: none; background: linear-gradient(180deg, rgba(20, 20, 20, .82) 0%, rgba(20, 20, 20, .5) 55%, rgba(20, 20, 20, 0) 100%); }
+html.bf-tvm-auf #bf-tvm.tief .tm-l::before { height: 18vh; background: linear-gradient(180deg, #141414 0%, rgba(20, 20, 20, .9) 62%, rgba(20, 20, 20, 0) 100%); } /* geoeffnet, waehrend die Seite weiter unten steht */
+html.bf-tvm-weg #bf-tvm .tm-l { transform: translateY(-13vh); opacity: 0; pointer-events: none; } /* weiter unten auf der Seite */
+#bf-tvm .tm-m { position: absolute; top: 3.2vh; right: 13vw; left: 13vw; height: 5.6vh; display: flex; align-items: center; justify-content: center; }
+#bf-tvm .tm-r { position: absolute; top: 3.2vh; right: 4.4vw; height: 5.6vh; display: flex; align-items: center; }
+#bf-tvm .tm-p { position: relative; flex: none; display: flex; align-items: center; justify-content: center; box-sizing: border-box; height: 5.6vh; margin: 0 .2vw; padding: 0 1.35vw; border-radius: 2.8vh; outline: none; cursor: pointer; white-space: nowrap; font-weight: 500; color: #f2f2f2; }
+#bf-tvm .tm-p.sym { width: 5.6vh; padding: 0; } #bf-tvm .tm-i { position: relative; display: block; width: 3.3vh; height: 3.3vh; } #bf-tvm .tm-i .material-icons, #bf-tvm .tm-ich .material-icons { display: block; font-size: 3.3vh; line-height: 1; }
+/* Name des Symbols steht nur bei Auswahl darunter */
+#bf-tvm .sym .tm-t { position: absolute; left: 50%; top: 6.2vh; padding: .3vh .5vw; border-radius: .5vh; background: rgba(20, 20, 20, .85); font-size: 1vw; font-weight: 600; color: #fff; transform: translateX(-50%); opacity: 0; } #bf-tvm .sym.f .tm-t { opacity: 1; }
+#bf-tvm .tm-ich { position: absolute; left: 4.06vw; top: 3.2vh; margin: 0; padding: 0 .3vh 0 .6vh; } #bf-tvm .tm-bild { display: block; width: 4.4vh; height: 4.4vh; line-height: 4.4vh; text-align: center; border-radius: .6vh; background: #b20710 center/cover no-repeat; color: #fff; font-weight: 700; font-size: 2.5vh; }
+#bf-tvm .tm-logo { display: block; width: 2.4vh; height: 4.4vh; margin-left: 1.5vw; background: url(blokiflix-logo.png) left center / auto 100% no-repeat; } /* nur das B, wie am PC */
+/* hier bin ich = grau, Auswahl = weiss */
+#bf-tvm .tm-p.an, #bf-tvm.sub .tm-ich { background: rgba(255, 255, 255, .2); color: #fff; } #bf-tvm .tm-p.f { background: #fff; color: #000; } #bf-tvm .tm-p.tm-ich { border-radius: 1vh; }
+#bf-tvm .tm-zahl { position: absolute; left: 50%; top: -.7vh; margin-left: .15vw; min-width: 2.1vh; height: 2.1vh; line-height: 2.1vh; padding: 0 .45vh; box-sizing: border-box; border-radius: 1.1vh; background: #e50914; color: #fff; font-size: 1.45vh; font-weight: 700; text-align: center; }
+/* Liste unter dem Profilbild */
+#bf-tvm .tm-sub { display: none; position: absolute; left: 4.06vw; top: 10vh; min-width: 21vw; padding: 1.2vh .6vw; border-radius: .8vh; background: #242424; box-shadow: 0 1vh 4vh rgba(0, 0, 0, .7); } #bf-tvm.sub .tm-sub { display: block; }
+#bf-tvm .tm-wer { padding: .8vh 1vw 1.4vh; font-size: 1.15vw; font-weight: 600; color: #b3b3b3; } #bf-tvm .tm-wer:empty { display: none; }
+#bf-tvm .tm-sub .tm-p { justify-content: flex-start; height: 6.2vh; margin: 0; padding: 0 1vw; border-radius: .6vh; } #bf-tvm .tm-sub .tm-i { margin-right: 1vw; }
+
+/* ── Jellyfins eigene Seiten (Einstellungen, Personen, Aufnahmen): alte Kopfzeile weg, Platz fuer die Leiste oben; wo es Reiter gibt, stehen sie unter der Leiste ── */
+html.bf-tvo .mainAnimatedPages, html.bf-tvs .mainAnimatedPages, html.bf-tvo #slides-container, html.bf-tvs #slides-container, html.bf-tvo .skinHeader, html.bf-tvs .skinHeader { display: none !important; }
+html.bf-tv #slides-container { display: none !important; }
+html.bf-tv.bf-leiste .skinHeader { display: none !important; }
+html.bf-tv.bf-leiste.bf-reiter:not(.bf-tvo):not(.bf-tvs) .skinHeader { display: flex !important; top: 11vh !important; padding-left: 4.4vw !important; box-sizing: border-box; transition: top .24s ease-out; background: linear-gradient(180deg, #141414 0%, rgba(20, 20, 20, .85) 70%, rgba(20, 20, 20, 0) 100%) !important; }
+html.bf-tv.bf-leiste.bf-reiter.bf-tvm-weg:not(.bf-tvo):not(.bf-tvs) .skinHeader { top: 0 !important; }
+html.bf-tv.bf-leiste.bf-reiter .skinHeader .headerTop { display: none !important; }
+html.bf-tv.bf-leiste.bf-reiter .skinHeader .headerTabs { width: 100% !important; margin: .4em 0 .9em !important; align-self: stretch; justify-content: flex-start; } /* volle Breite: bei 1920 px schnitt Jellyfin die letzten Reiter ab */
+html.bf-tv.bf-leiste .page .padded-left { padding-left: 4.4vw !important; }
+html.bf-tv.bf-leiste .page .padded-left .padded-left { padding-left: 0 !important; }
+html.bf-tv.bf-leiste .page .emby-scroller { padding-left: 4.4vw !important; scroll-padding-left: 4.4vw; }
+html.bf-tv.bf-leiste .page .padded-left .emby-scroller { padding-left: 1.8rem !important; margin-left: -1.8rem; }
+html.bf-tv.bf-leiste .itemDetailPage .detailRibbon { padding-left: 4.4vw !important; } html.bf-tv.bf-leiste .itemDetailPage .detailLogo { left: 4.4vw; }
+html.bf-tv.bf-leiste .itemDetailPage .detailPagePrimaryContent, html.bf-tv.bf-leiste .itemDetailPage .detailPageSecondaryContainer > .detailPageContent { padding-left: 4.4vw !important; }

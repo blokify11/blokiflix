@@ -1,0 +1,4 @@
+/* bilder.css */
+/* Karten von Home Screen Sections, die gleich durch eigene Reihen ersetzt werden, nicht erst laden */
+html:not(.layout-tv).bf-js.bf-start .homeSectionsContainer .verticalSection:not(.bf-um):not(.bf-nativ):not(.bf-eigen) .emby-scroller .cardImageContainer { display: none !important; }
+html:not(.layout-tv).bf-js .bf-kb img.p.bf-wt { opacity: 0; }

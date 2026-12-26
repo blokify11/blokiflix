@@ -1,0 +1,12 @@
+/* Vorschaubild beim Spulen (PC, Handy, Fernseher) */
+html .sliderBubble.sv-bild { background: none; box-shadow: none; border-radius: 0; z-index: 5; pointer-events: none; }
+.sliderBubble.sv-bild .chapterThumbContainer { display: flex; flex-direction: column; align-items: center; box-shadow: none; overflow: visible !important; }
+.sliderBubble.sv-bild .chapterThumbWrapper { box-sizing: content-box; border: 2px solid #fff; border-radius: 4px; background-color: #000; box-shadow: 0 4px 20px rgba(0, 0, 0, .65); }
+.sliderBubble.sv-bild .chapterThumbTextContainer { position: static; padding: .4em 0 0; }
+.sliderBubble.sv-bild h2.chapterThumbText { margin: 0; padding: 0; font-size: 1.15em; font-weight: 700; color: #fff; text-shadow: 0 1px 4px #000, 0 0 12px #000; }
+.sliderBubble.sv-bild .chapterThumbText-dim { display: none; }
+.sliderBubble.sv-ohne .chapterThumbWrapper { display: none; }
+html.layout-tv .sliderBubble.sv-bild h2.chapterThumbText { font-size: 1.5em; }
+html.sv-zieht.layout-mobile .btnPause, html.sv-zieht.layout-mobile .btnRewind, html.sv-zieht.layout-mobile .btnFastForward, html.sv-zieht.layout-mobile .bf-o .hell, html.sv-zieht.layout-mobile .skip-button-container { opacity: 0 !important; }
+/* Vorspann: keine Vorschau (auch nicht am Fernseher, wo er als eigenes Video läuft) */
+html.bf-vorspann .sliderBubble { display: none !important; }

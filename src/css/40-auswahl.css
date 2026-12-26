@@ -1,0 +1,73 @@
+/* ═══ Auswahllisten in eigenem Stil (auswahl.js) ═══ */
+@media (hover: none) { html:not(.layout-tv) select.bf-aw { pointer-events: none; } }
+/* Knopf: eigener Pfeil statt dem des Browsers (#bf-ml und die Einstellungen haben schon einen) */
+html:not(.layout-tv) #bf-g select.bf-aw, html:not(.layout-tv) #bf-stoebern select.bf-aw, html:not(.layout-tv) .f-folgen select.bf-aw { -webkit-appearance: none; -moz-appearance: none; appearance: none; background-image: linear-gradient(45deg, transparent 50%, #fff 50%), linear-gradient(135deg, #fff 50%, transparent 50%); background-repeat: no-repeat; background-size: 5.5px 5.5px; background-position: right 19px center, right 13.5px center; padding-right: 40px; cursor: pointer; }
+html:not(.layout-tv) select.bf-aw:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+/* PC: Liste unter dem Knopf (Aussehen .stl aus karte.css), haengt am body */
+.stl.aw-l { position: fixed; z-index: 1000001; right: auto; bottom: auto; box-sizing: border-box; max-width: calc(100vw - 16px); color: #fff; font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif; text-align: left; }
+.aw-l [role="option"] { display: flex; align-items: center; gap: 10px; padding-left: 12px; }
+.aw-l [role="option"] .material-icons { flex: none; font-size: 18px; visibility: hidden; }
+.aw-l [role="option"][aria-selected="true"] .material-icons { visibility: visible; }
+.aw-l.tasten [role="option"]:focus { box-shadow: inset 0 0 0 2px #fff; }
+.aw-l [role="option"][aria-disabled="true"], #bf-sta.aw-s [role="option"][aria-disabled="true"] { opacity: .4; cursor: default; background: none; }
+.aw-l .aw-gr { margin: 0; padding: 10px 18px 4px; font-size: 13px; font-weight: 600; color: #a3a3a3; }
+.aw-l .aw-gr:not(:first-child) { border-top: 1px solid #4d4d4d; margin-top: 6px; }
+.aw-l .aw-nix, #bf-sta.aw-s .aw-nix { margin: 0; padding: 14px 18px; color: #a3a3a3; font-size: 15px; }
+.aw-l.aw-lang { padding-top: 0; width: 320px; }
+.aw-l .aw-such { position: -webkit-sticky; position: sticky; top: 0; z-index: 1; background: #242424; padding: 8px 10px; margin-bottom: 4px; border-bottom: 1px solid #4d4d4d; }
+.aw-such { display: flex; align-items: center; gap: 8px; }
+.aw-such .material-icons { flex: none; font-size: 20px; color: #b3b3b3; }
+.aw-such input { flex: 1; min-width: 0; height: 34px; box-sizing: border-box; border: 1px solid #5a5a5a; border-radius: 4px; background: #141414; color: #fff; font: inherit; font-size: 16px; padding: 0 10px; outline: 0; }
+.aw-such input:focus { border-color: #fff; }
+/* Genres: breite Liste in drei Spalten */
+.stl.aw-drei .aw-li { display: grid; grid-auto-flow: column; grid-template-columns: repeat(3, minmax(150px, auto)); column-gap: 6px; }
+.stl.aw-drei [role="option"] { padding-top: 6px; padding-bottom: 6px; font-size: 15.5px; }
+/* schmaler Bildschirm: wie die Staffelauswahl (#bf-sta) */
+#bf-sta.aw-s { z-index: 1000001; font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+#bf-sta.aw-s .aw-titel { flex: none; margin: 0 0 14px; text-align: center; font-size: 13.5px; font-weight: 600; letter-spacing: .02em; color: #8c8c8c; }
+#bf-sta.aw-s .aw-li { flex: none; display: flex; flex-direction: column; }
+#bf-sta.aw-s [role="option"] { padding: 13px 0; text-align: center; cursor: pointer; }
+#bf-sta.aw-s [role="option"] .material-icons { font-size: .9em; vertical-align: -.1em; margin-right: 8px; visibility: hidden; }
+#bf-sta.aw-s [role="option"]:not([aria-selected="true"]) .material-icons { display: none; }
+#bf-sta.aw-s [role="option"][aria-selected="true"] .material-icons { visibility: visible; }
+#bf-sta.aw-s.tasten [role="option"]:focus { box-shadow: inset 0 0 0 2px #fff; border-radius: 4px; }
+#bf-sta.aw-s .aw-gr { flex: none; margin: 18px 0 4px; text-align: center; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #8c8c8c; }
+#bf-sta.aw-s .innen > .aw-such { flex: none; width: 100%; max-width: 340px; margin: 0 auto 6px; }
+#bf-sta.aw-s .aw-such input { height: 42px; }
+html.bf-aw-auf body { overscroll-behavior: none; }
+
+/* ═══ Jellyfins Aktionsmenues (Mehr …), nicht waehrend zahnrad.js sie unsichtbar fernsteuert ═══ */
+html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet { background: #242424 !important; color: #fff; border: 1px solid #4d4d4d; border-radius: 4px !important; box-shadow: 0 10px 28px rgba(0, 0, 0, .6) !important; }
+html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheetTitle { font-size: 13.5px; font-weight: 600; color: #a3a3a3; }
+html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetMenuItem { color: #fff; border-radius: 0; margin: 0; }
+html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetMenuItem:hover, html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetMenuItem:focus-visible { background: #424242 !important; }
+html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionsheetMenuItemIcon { color: #fff; background: none !important; }
+@media (max-width: 899px) {
+  html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet { position: fixed !important; top: 0 !important; right: 0 !important; bottom: 0 !important; left: 0 !important; width: auto !important; height: auto !important; max-width: none !important; max-height: none !important; margin: 0 !important; border: 0; border-radius: 0 !important; background: rgba(0, 0, 0, .9) !important; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); display: flex !important; flex-direction: column; align-items: center; }
+  html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetContent { flex: 1 1 0; min-height: 0; width: 100%; display: flex; flex-direction: column; justify-content: flex-start; padding: 9vh 16px 16px !important; box-sizing: border-box; overflow-y: auto; }
+  html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetContent::before, html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetContent::after { content: ""; margin: auto; }
+  html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetTitle { text-align: center; margin: 0 0 12px; }
+  html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetScroller { flex: none; width: 100%; max-height: none !important; overflow: visible !important; }
+  html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetMenuItem { flex: none; width: 100%; justify-content: center; text-align: center; padding-top: .55em; padding-bottom: .55em; font-size: 17px; background: none; }
+  html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .actionSheetMenuItem .actionsheetListItemBody { flex: 0 1 auto; }
+  html:not(.layout-tv):not(.bf-za-an):not(.bf-za-tv) .actionSheet .btnCloseActionSheet, .actionSheet > .aw-x, .MuiMenu-root > .aw-x { position: static; order: 2; flex: none; width: 60px; height: 60px; border-radius: 50%; border: 0; background: #fff !important; color: #000 !important; margin: 10px 0 calc(30px + env(safe-area-inset-bottom)) !important; padding: 0 !important; display: flex !important; align-items: center; justify-content: center; }
+  .actionSheet > .aw-x .material-icons, .MuiMenu-root > .aw-x .material-icons, html:not(.layout-tv) .actionSheet .btnCloseActionSheet .material-icons { font-size: 32px; color: #000; }
+}
+
+/* ═══ MUI-Menues und -Felder (Sprache-Seite, Raster „Alle von A bis Z“); das Profilmenue bleibt ═══ */
+html:not(.layout-tv) .MuiPopover-root:not(#app-user-menu) .MuiPopover-paper { background: #242424 !important; background-image: none !important; color: #fff; border: 1px solid #4d4d4d; border-radius: 4px !important; box-shadow: 0 10px 28px rgba(0, 0, 0, .6) !important; }
+html:not(.layout-tv) .MuiPopover-root:not(#app-user-menu) .MuiMenuItem-root { font-size: 16px; color: #fff; background: none; }
+html:not(.layout-tv) .MuiPopover-root:not(#app-user-menu) .MuiMenuItem-root:hover, html:not(.layout-tv) .MuiPopover-root:not(#app-user-menu) .MuiMenuItem-root.Mui-focusVisible { background: #424242; }
+html:not(.layout-tv) .MuiPopover-root:not(#app-user-menu) .MuiMenuItem-root.Mui-selected { font-weight: 700; }
+html:not(.layout-tv) .MuiPopover-root:not(#app-user-menu) .MuiPaper-root .MuiPaper-root { background: transparent !important; background-image: none !important; color: #fff; }
+html:not(.layout-tv) .MuiPopover-root:not(#app-user-menu) .Mui-checked { color: #e50914 !important; }
+@media (max-width: 899px) {
+  html:not(.layout-tv) .MuiMenu-root:not(#app-user-menu) { display: flex; flex-direction: column; align-items: center; background: rgba(0, 0, 0, .9); }
+  html:not(.layout-tv) .MuiMenu-root:not(#app-user-menu) .MuiMenu-paper { position: static !important; flex: 1 1 0; min-height: 0; width: 100% !important; max-width: none !important; max-height: none !important; margin: 0 !important; padding: 9vh 0 16px; box-sizing: border-box; display: flex; flex-direction: column; background: none !important; border: 0; box-shadow: none !important; transform: none !important; }
+  html:not(.layout-tv) .MuiMenu-root:not(#app-user-menu) .MuiMenu-list { flex: none; margin: auto 0; }
+  html:not(.layout-tv) .MuiMenu-root:not(#app-user-menu) .MuiMenuItem-root { justify-content: center; text-align: center; min-height: 48px; font-size: 18px; color: #b3b3b3; white-space: normal; }
+  html:not(.layout-tv) .MuiMenu-root:not(#app-user-menu) .MuiMenuItem-root.Mui-selected { color: #fff; font-size: 21px; background: none !important; }
+  html:not(.layout-tv) .MuiMenu-root:not(#app-user-menu) > .aw-x { position: relative; z-index: 2; }
+}
+/* Dialoge mit Auswahlfeld */
+html:not(.layout-tv) .dialog.formDialog select.bf-aw { background-color: #242424; border-color: #4d4d4d; color: #fff; }

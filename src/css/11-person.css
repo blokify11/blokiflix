@@ -1,0 +1,31 @@
+/* ═══ Schauspieler und Regie ═══ */
+#bf-pp { position: fixed; z-index: 1000; top: 0; right: 0; bottom: 0; left: 0; overflow-y: auto; background: #141414; color: #fff; padding: 88px 0 4em; }
+html:not(.layout-tv).bf-pp #searchPage { visibility: hidden; }
+.pp-z { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin: 0 0 6px calc(var(--bf-gutter) - 8px); padding: 0; border: 0; border-radius: 50%; background: none; color: #fff; cursor: pointer; }
+.pp-z:hover, .pp-z:focus-visible { background: rgba(255, 255, 255, .14); }
+.pp-k { display: flex; align-items: center; gap: 20px; padding: 0 var(--bf-gutter); margin-bottom: 18px; }
+.pp-k > div { min-width: 0; }
+.pp-f { flex: none; width: 96px; height: 96px; border-radius: 50%; background: #262626 center 20% / cover; }
+.pp-k h1 { margin: 0; font-size: clamp(26px, 3vw, 52px); font-weight: 700; line-height: 1.15; min-height: 1.15em; overflow-wrap: break-word; }
+.pp-m { margin: 6px 0 0; color: #a3a3a3; font-size: 15px; }
+.pp-m:empty { display: none; }
+.pp-bio { padding: 0 var(--bf-gutter); margin: 0 0 22px; max-width: 56em; }
+.pp-bio button { display: inline-flex; align-items: center; gap: 4px; padding: 4px 0; border: 0; background: none; color: #ccc; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.pp-bio button:hover { color: #fff; }
+.pp-bio p { display: none; margin: 8px 0 0; color: #ccc; font-size: 15px; line-height: 1.55; white-space: pre-line; }
+.pp-bio.auf p { display: block; }
+.pp-i .bf-gitter { padding-bottom: 2em !important; }
+.pp-i .sectionTitle { font-size: clamp(18px, 1.3vw, 27px) !important; font-weight: 600 !important; color: #fff !important; padding: 0 var(--bf-gutter) !important; margin: 0 0 .7em !important; }
+.pp-leer { display: block; aspect-ratio: 2 / 3; border-radius: 4px; background: #262626; animation: bf-ppleer 1.1s ease-in-out infinite alternate; }
+@keyframes bf-ppleer { to { background: #333; } }
+.pp .nix { padding: 10vh var(--bf-gutter); text-align: center; color: #aaa; font-size: 17px; }
+.pp .nix a { display: inline-block; margin-top: 1.2em; padding: .65em 1.5em; border-radius: 4px; background: #fff; color: #000; font-weight: 600; text-decoration: none; }
+.bf-m .pp-z { margin: 0 0 0 6px; }
+.bf-m .pp-k { gap: 14px; padding: 4px 14px 0; margin-bottom: 14px; }
+.bf-m .pp-f { width: 72px; height: 72px; }
+.bf-m .pp-k h1 { font-size: 24px; }
+.bf-m .pp-m { font-size: 13px; }
+.bf-m .pp-bio { padding: 0 14px; margin-bottom: 16px; }
+.bf-m .pp-i .bf-gitter { padding: 0 14px 24px !important; width: 100% !important; box-sizing: border-box; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.bf-m .pp-i .sectionTitle { font-size: 18px !important; padding: 0 14px !important; margin: 0 0 8px !important; }
+@media (min-width: 700px) { .bf-m .pp-i .bf-gitter { grid-template-columns: repeat(6, minmax(0, 1fr)); } }

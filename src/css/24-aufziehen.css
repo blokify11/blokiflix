@@ -1,0 +1,6 @@
+/* Mit zwei Fingern aufziehen (aufziehen.js) */
+html:not(.layout-tv).bf-aznein video.htmlvideoplayer { object-fit: contain !important; }
+#bf-az { position: fixed; z-index: 100000; top: calc(22px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 9px; padding: 9px 16px 9px 13px; border-radius: 24px; background: rgba(20, 20, 20, .82); color: #fff; font: 600 14px/1.2 Inter, sans-serif; white-space: nowrap; pointer-events: none; animation: bf-azrein .18s ease-out; transition: opacity .25s; }
+#bf-az.weg { opacity: 0; }
+#bf-az .material-icons { font-size: 20px; }
+@keyframes bf-azrein { from { opacity: 0; } }

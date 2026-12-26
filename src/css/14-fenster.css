@@ -1,0 +1,9 @@
+/* ═══ Titelkarte als Fenster über der Seite ═══ */
+#bf-f { position: fixed; z-index: 1150; top: 0; right: 0; bottom: 0; left: 0; overflow-y: auto; overscroll-behavior: contain; background: rgba(0, 0, 0, .7); animation: bf-fauf .22s ease; } #bf-f .feld { min-height: 100%; box-sizing: border-box; padding: 2em 0 3.5em; } @keyframes bf-fauf { from { background: rgba(0, 0, 0, 0); } }
+html.bf-ov body { overflow-y: hidden !important; padding-right: var(--bf-sb, 0px); }
+#bf-f #bf-d { animation: bf-dauf .26s cubic-bezier(.2, .7, .3, 1); } @keyframes bf-dauf { from { opacity: 0; transform: translateY(26px) scale(.965); } }
+#bf-f .warte { width: min(max(850px, 61.2vw), 925px, 90vw); height: 86vh; margin: 0 auto; border-radius: 8px; background: #181818; animation: bf-puls 1.2s ease-in-out infinite alternate; }
+.bf-hilf { position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden; padding: 0 !important; margin: 0 !important; opacity: 0; } #bf-zu:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 899px) { #bf-f { background: #000; z-index: 1300; } #bf-f .feld { padding: env(safe-area-inset-top, 0) 0 90px; } #bf-f .warte { width: 100%; height: 100vh; border-radius: 0; background: #000; } #bf-f #bf-d { min-height: 100vh; } }
+@media (prefers-reduced-motion: reduce) { #bf-f, #bf-f #bf-d { animation: none; } }
+#bf-f.bf-fzu { pointer-events: none; overflow: hidden; } #bf-f.bf-fzu #bf-zu { opacity: 0; transition: opacity .1s; }

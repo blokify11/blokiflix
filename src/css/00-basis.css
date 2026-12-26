@@ -1,0 +1,297 @@
+/* ═══ Blokiflix für Jellyfin Web. Lizenz: GPL-2.0-or-later ═══ */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+html:not(.layout-tv) {
+  --bf-bg: #141414;
+  --bf-red: #e50914;
+  --bf-text: #fff;
+  --bf-text-2: #e5e5e5;
+  --bf-dim: #b3b3b3;
+  --bf-gutter: 4vw;
+}
+/* nicht während der Wiedergabe (transparentDocument), sonst liegt die Fläche über dem Video */
+html:not(.layout-tv):not(.transparentDocument),
+html:not(.layout-tv):not(.transparentDocument) body,
+html:not(.layout-tv):not(.transparentDocument) .backgroundContainer,
+html:not(.layout-tv):not(.transparentDocument) .mainAnimatedPage,
+html:not(.layout-tv):not(.transparentDocument) .skinBody {
+  background-color: var(--bf-bg) !important;
+}
+html:not(.layout-tv) body,
+html:not(.layout-tv) button,
+html:not(.layout-tv) input,
+html:not(.layout-tv) select,
+html:not(.layout-tv) textarea,
+html:not(.layout-tv) .MuiTypography-root,
+html:not(.layout-tv) .MuiButton-root {
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+}
+
+/* ── Kopfzeile: transparent über dem Banner, Logo links, Textmenü ohne Symbole ── */
+html:not(.layout-tv) .MuiAppBar-root {
+  background: linear-gradient(180deg, rgba(0, 0, 0, .78) 0%, rgba(0, 0, 0, .35) 60%, transparent 100%) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+html:not(.layout-tv) .MuiAppBar-root > .MuiToolbar-root {
+  min-height: 68px !important;
+  padding-left: var(--bf-gutter) !important;
+  padding-right: var(--bf-gutter) !important;
+}
+html:not(.layout-tv) .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a:first-child {
+  font-size: 0 !important;            /* Servername neben dem Logo ausblenden */
+  margin-right: 1.6rem;
+  padding-left: 0;
+}
+html:not(.layout-tv) .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a:first-child img {
+  height: 30px !important;
+  width: auto !important;
+}
+html:not(.layout-tv) .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a:not(:first-child) .MuiButton-startIcon {
+  display: none !important;
+}
+html:not(.layout-tv) .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a:not(:first-child) {
+  color: var(--bf-text-2) !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  min-width: 0 !important;
+  padding: 6px 10px !important;
+  background: none !important;
+  transition: color .3s;
+}
+html:not(.layout-tv) .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a:not(:first-child):hover {
+  color: var(--bf-dim) !important;
+}
+html:not(.layout-tv) .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a[aria-current="page"],
+html:not(.layout-tv) .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a.active {
+  color: #fff !important;
+  font-weight: 600 !important;
+}
+html:not(.layout-tv) .MuiAppBar-root button,
+html:not(.layout-tv) .MuiAppBar-root .headerButton {
+  color: #fff !important;
+}
+
+/* ── Banner (Media Bar, Layout classic): Bild über die volle Breite, Verlauf ── */
+html:not(.layout-tv) #slides-container {
+  background: var(--bf-bg) !important;
+}
+html:not(.layout-tv) #slides-container .backdrop-container,
+html:not(.layout-tv) #slides-container .backdrop {
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+  opacity: 1 !important;
+}
+html:not(.layout-tv) #slides-container .backdrop-overlay {
+  background: none !important;
+}
+html:not(.layout-tv) #slides-container .gradient-overlay {
+  background:
+    linear-gradient(77deg, rgba(0, 0, 0, .85) 0%, rgba(0, 0, 0, .55) 30%, rgba(0, 0, 0, .15) 55%, rgba(0, 0, 0, 0) 70%),
+    linear-gradient(180deg, rgba(20, 20, 20, 0) 55%, rgba(20, 20, 20, .7) 78%, var(--bf-bg) 96%) !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+html:not(.layout-tv) #slides-container .slide-content {
+  left: var(--bf-gutter) !important;
+  width: min(40vw, 640px) !important;
+  max-width: none !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, .45);
+}
+html:not(.layout-tv) #slides-container .logo-container {
+  justify-content: flex-start !important;
+}
+html:not(.layout-tv) #slides-container .logo-container img.logo {
+  max-width: min(34vw, 520px) !important;
+  max-height: 22vh !important;
+  object-position: left bottom !important;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .45));
+}
+html:not(.layout-tv) #slides-container .misc-info,
+html:not(.layout-tv) #slides-container .genre {
+  color: var(--bf-text) !important;
+  font-size: clamp(13px, .95vw, 17px) !important;
+  font-weight: 500 !important;
+}
+html:not(.layout-tv) #slides-container .age-rating {
+  background: none !important;
+  border: none !important;
+  border-left: 3px solid #dcdcdc !important;
+  border-radius: 0 !important;
+  padding: 0 .6em !important;
+  color: #fff !important;
+}
+html:not(.layout-tv) #slides-container .runTime,
+html:not(.layout-tv) #slides-container .runTime + .separator-icon,
+html:not(.layout-tv) #slides-container .misc-info > .separator-icon:last-of-type {
+  display: none !important;
+}
+html:not(.layout-tv) #slides-container .play-text {
+  font-size: 0 !important;
+}
+html:not(.layout-tv) #slides-container .play-text::after {
+  content: "Abspielen";
+  font-size: clamp(14px, 1.15vw, 19px);
+}
+html:not(.layout-tv) #slides-container .plot {
+  color: var(--bf-text) !important;
+  font-size: clamp(14px, 1.15vw, 20px) !important;
+  line-height: 1.45 !important;
+  font-weight: 400 !important;
+}
+html:not(.layout-tv) #slides-container .button-container {
+  gap: .75rem !important;
+  margin-top: 1.3rem !important;
+}
+html:not(.layout-tv) #slides-container .button-container button {
+  border-radius: 4px !important;
+  border: none !important;
+  box-shadow: none !important;
+  height: auto !important;
+  min-height: 2.9rem !important;
+  font-size: clamp(14px, 1.15vw, 19px) !important;
+  font-weight: 700 !important;
+  transition: background-color .2s !important;
+}
+html:not(.layout-tv) #slides-container .play-button {
+  background: #fff !important;
+  color: #000 !important;
+  padding: .55rem 2rem .55rem 1.5rem !important;
+  order: 0;
+}
+html:not(.layout-tv) #slides-container .play-button * {
+  color: #000 !important;
+}
+html:not(.layout-tv) #slides-container .play-button:hover {
+  background: rgba(255, 255, 255, .75) !important;
+}
+html:not(.layout-tv) #slides-container .detail-button,
+html:not(.layout-tv) #slides-container .favorite-button {
+  background: rgba(109, 109, 110, .7) !important;
+  color: #fff !important;
+  min-width: 2.9rem !important;
+  order: 1;
+}
+html:not(.layout-tv) #slides-container .detail-button:hover,
+html:not(.layout-tv) #slides-container .favorite-button:hover {
+  background: rgba(109, 109, 110, .4) !important;
+}
+html:not(.layout-tv) #slides-container .favorite-button { order: 2; }
+html:not(.layout-tv) #slides-container .arrow {
+  background: rgba(0, 0, 0, .35) !important;
+  border: none !important;
+}
+
+/* ── Startseiten-Reihen: Titel klein und fett, Kacheln ohne Text, abgerundet, Zoom beim Überfahren ── */
+html:not(.layout-tv) .homeSectionsContainer .verticalSection {
+  margin: 0 0 2.4vw !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .sectionTitleContainer,
+html:not(.layout-tv) .homeSectionsContainer .padded-left {
+  padding-left: var(--bf-gutter) !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .padded-right {
+  padding-right: var(--bf-gutter) !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .sectionTitle {
+  font-size: clamp(16px, 1.4vw, 24px) !important;
+  font-weight: 700 !important;
+  color: var(--bf-text-2) !important;
+  margin: 0 0 .5em !important;
+  letter-spacing: 0 !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .sectionTitleTextButton .material-icons {
+  color: #54b9c5 !important;
+  font-size: 1.1em !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .emby-scroller {
+  padding-left: var(--bf-gutter) !important;
+  padding-right: var(--bf-gutter) !important;
+  scroll-padding-left: var(--bf-gutter);
+}
+html:not(.layout-tv) .homeSectionsContainer .emby-scroller > .itemsContainer {
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .card .cardBox {
+  margin: 0 .2vw !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .cardBox-bottompadded {
+  padding-bottom: 0 !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .card .cardText,
+html:not(.layout-tv) .homeSectionsContainer .card .cardFooter {
+  display: none !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .cardScalable,
+html:not(.layout-tv) .homeSectionsContainer .cardImageContainer,
+html:not(.layout-tv) .homeSectionsContainer .cardPadder,
+html:not(.layout-tv) .homeSectionsContainer .blurhash-canvas,
+html:not(.layout-tv) .homeSectionsContainer .cardOverlayContainer {
+  border-radius: 4px !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .cardScalable {
+  overflow: hidden !important;
+  background: #2f2f2f !important;
+  box-shadow: none !important;
+  border: none !important;
+  transition: transform .3s ease, box-shadow .3s ease !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .cardImageContainer,
+html:not(.layout-tv) .homeSectionsContainer .card:focus .cardScalable {
+  border: none !important;
+  outline: none !important;
+}
+@media (hover: hover) {
+  html:not(.layout-tv) .homeSectionsContainer .card-hoverable:hover {
+    z-index: 5 !important;
+    position: relative;
+  }
+  html:not(.layout-tv) .homeSectionsContainer .card-hoverable:hover .cardScalable {
+    transform: scale(1.08);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .75) !important;
+  }
+}
+html:not(.layout-tv) .homeSectionsContainer .cardOverlayContainer {
+  background: linear-gradient(0deg, rgba(0, 0, 0, .65) 0%, rgba(0, 0, 0, 0) 55%) !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .cardOverlayFab-primary {
+  background: rgba(30, 30, 30, .6) !important;
+  border: 2px solid #fff !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .countIndicator,
+html:not(.layout-tv) .homeSectionsContainer .indicator {
+  background: var(--bf-red) !important;
+  color: #fff !important;
+  font-weight: 700 !important;
+}
+html:not(.layout-tv) .itemProgressBar {
+  background: #5a5a5a !important;
+  height: 3px !important;
+}
+html:not(.layout-tv) .itemProgressBarForeground {
+  background: var(--bf-red) !important;
+}
+html:not(.layout-tv) .homeSectionsContainer .emby-scrollbuttons-button {
+  color: #fff !important;
+  background: rgba(20, 20, 20, .5) !important;
+}
+
+/* ── Allgemein: Akzentfarbe Rot statt Blau/Orange ── */
+html:not(.layout-tv) .button-submit,
+html:not(.layout-tv) .raised.emby-button.button-submit {
+  background: var(--bf-red) !important;
+  color: #fff !important;
+}
+html:not(.layout-tv) .emby-tab-button-active {
+  color: #fff !important;
+  border-bottom-color: var(--bf-red) !important;
+}

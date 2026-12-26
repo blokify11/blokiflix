@@ -1,0 +1,69 @@
+/* ═══ Ladekreis, Lautstärke-Kasten, Rest-Blau (laden.css) ═══ */
+/* Ein roter Ring mit Lücke statt Jellyfins vier blauer Schichten. Gilt auch am Fernseher, darum hier nur einfache Eigenschaften. */
+@keyframes la-dreh { to { transform: rotate(360deg); } }
+.mdl-spinner { box-sizing: border-box; border: 3px solid #e50914; border-top-color: transparent; border-radius: 50%; pointer-events: none; }
+.mdl-spinner .mdl-spinner__layer { display: none; }
+.mdl-spinner.mdlSpinnerActive { animation: la-dreh .9s linear infinite; }
+.docspinner { top: 50%; left: 50%; width: 60px; height: 60px; margin: -30px 0 0 -30px; border-width: 4px; }
+/* Im Player größer: beim Starten liegt der Player im Dokument vor dem Ring, beim Puffern ist die Seite durchsichtig */
+.videoPlayerContainer ~ .docspinner, .transparentDocument .docspinner { width: 96px; height: 96px; margin: -48px 0 0 -48px; border-width: 5px; }
+.layout-mobile .docspinner { width: 48px; height: 48px; margin: -24px 0 0 -24px; }
+.layout-mobile .videoPlayerContainer ~ .docspinner, .layout-mobile.transparentDocument .docspinner { width: 76px; height: 76px; margin: -38px 0 0 -38px; border-width: 4px; }
+.layout-tv .docspinner { width: 84px; height: 84px; margin: -42px 0 0 -42px; border-width: 6px; }
+.layout-tv .videoPlayerContainer ~ .docspinner, .layout-tv.transparentDocument .docspinner { width: 132px; height: 132px; margin: -66px 0 0 -66px; border-width: 7px; }
+/* Startseite: eigener Kreis der Reihen-Erweiterung am Ende der Seite (steht im Textfluss, nicht in der Bildmitte); nie zusammen mit dem großen */
+#hssLoadingIndicator .docspinner { left: 50% !important; margin: 18px 0 18px -24px; width: 48px; height: 48px; border-width: 4px; }
+html:not(.layout-tv) body:has(> .docspinner.mdlSpinnerActive) #hssLoadingIndicator .docspinner { visibility: hidden; }
+/* Handy: sind die Knöpfe eingeblendet, ersetzt der Ring den großen Pause-Knopf, solange geladen wird (Antippen hält weiter an) */
+.bf-osd.layout-mobile:has(.page:not(.hide) .videoOsdBottom-maincontrols:not(.videoOsdBottom-hidden):not(.hide)) .docspinner { top: 47vh; }
+.bf-osd.layout-mobile:has(> body > .docspinner.mdlSpinnerActive) .btnPause .material-icons { opacity: 0; }
+/* Ring nach der Start-Animation: gleiches Aussehen */
+#bf-vs .kr { box-sizing: border-box; border: 4px solid #e50914; border-top-color: transparent; animation: la-dreh .9s linear infinite; }
+/* Kreise der neuen Oberfläche (MUI) */
+html:not(.layout-tv) .MuiCircularProgress-root { color: #e50914 !important; }
+html:not(.layout-tv) .MuiCircularProgress-indeterminate { animation: la-dreh .9s linear infinite !important; }
+html:not(.layout-tv) .MuiCircularProgress-circleIndeterminate { animation: none !important; stroke-dasharray: 95px 32px !important; stroke-dashoffset: 0 !important; stroke-width: 2.8; }
+
+/* Lautstärke-/Helligkeitskasten von Jellyfin: weg, der Regler in der Leiste zeigt den Wert (laden.js blendet sie dabei ein) */
+html:not(.layout-tv) .iconOsd { display: none !important; }
+.iconOsdProgressInner { background: #e50914; }
+
+/* Restliches Blau: Fokus/zweite Farbe weiß, Aktives rot */
+html:not(.layout-tv) {
+  accent-color: #e50914; --jf-palette-primary-contrastText: #fff; --jf-palette-secondary-main: #fff; --jf-palette-secondary-light: #fff; --jf-palette-secondary-dark: #d2d2d2; --jf-palette-secondary-mainChannel: 255 255 255;
+  --jf-palette-info-main: #e5e5e5; --jf-palette-info-light: #fff; --jf-palette-info-dark: #b3b3b3; --jf-palette-info-mainChannel: 229 229 229; --jf-palette-Alert-infoColor: #e5e5e5; --jf-palette-Alert-infoIconColor: #fff; --jf-palette-Alert-infoFilledBg: #333; --jf-palette-Alert-infoStandardBg: #232323;
+  --jf-palette-LinearProgress-primaryBg: #4d4d4d; --jf-palette-LinearProgress-secondaryBg: #4d4d4d; --jf-palette-LinearProgress-infoBg: #4d4d4d; --jf-palette-Slider-primaryTrack: #4d4d4d; --jf-palette-Slider-secondaryTrack: #4d4d4d; --jf-palette-Slider-infoTrack: #4d4d4d;
+  --jf-palette-Switch-primaryDisabledColor: #6b2a2e; --jf-palette-Switch-secondaryDisabledColor: #666; --jf-palette-Switch-infoDisabledColor: #666;
+}
+html:not(.layout-tv) .raised:focus, html:not(.layout-tv) .fab:focus, html:not(.layout-tv) a[data-role="button"]:focus { color: #111; }
+html:not(.layout-tv) .raised.button-submit:focus { background: #e50914; color: #fff; box-shadow: 0 0 0 2px #fff; }
+html:not(.layout-tv) .mdl-slider { color: #e50914; }
+html:not(.layout-tv) .mdl-slider::-webkit-slider-thumb { background: #e50914; }
+html:not(.layout-tv) .mdl-slider::-moz-range-thumb { background: #e50914; }
+html:not(.layout-tv) .mdl-slider-background-lower, html:not(.layout-tv) .sliderMarker.watched, html:not(.layout-tv) .playbackProgress > div { background-color: #e50914; }
+/* auch am Fernseher: dort war die Zeitleiste blau mit rotem Punkt */
+.bf-osd .mdl-slider-background-lower { background-color: #e50914; }
+html:not(.layout-tv) .mdl-switch__input:checked + .mdl-switch__label + .mdl-switch__trackContainer > .mdl-switch__thumb { background: #e50914; }
+html:not(.layout-tv) .mdl-switch__input:checked + .mdl-switch__label + .mdl-switch__trackContainer > .mdl-switch__track { background: rgba(229, 9, 20, .5); }
+html:not(.layout-tv) .mdl-switch__input:checked:focus + .mdl-switch__label + .mdl-switch__trackContainer .mdl-switch__focus-helper { background-color: rgba(229, 9, 20, .26); box-shadow: 0 0 0 1.39em rgba(229, 9, 20, .26); }
+html:not(.layout-tv) .mdl-radio__focus-circle { background: #e50914; }
+html:not(.layout-tv) .listItemIcon:not(.listItemIcon-transparent) { background-color: #e50914; }
+html:not(.layout-tv) .listItemImageButton:hover { background: rgba(255, 255, 255, .2); color: #fff; }
+html:not(.layout-tv) .button-accent-flat { color: #e50914 !important; }
+html:not(.layout-tv) div[data-role="controlgroup"] a.ui-btn-active { background: #e50914 !important; color: #fff !important; }
+html:not(.layout-tv) .subtitleFeaturePillow, html:not(.layout-tv) .lyricsFeaturePillow { background: #e50914; color: #fff; }
+html:not(.layout-tv) progress[aria-valuenow]::before { background-color: #e50914; }
+html:not(.layout-tv) progress::-webkit-progress-value { background-color: #e50914; }
+html:not(.layout-tv) progress::-moz-progress-bar { background-color: #e50914; }
+/* „Gruppe erstellen“ (SyncPlay): Zeichen in der Bildmitte */
+@keyframes la-puls { 0% { background: rgba(229, 9, 20, .3); box-shadow: 0 0 0 0 rgba(229, 9, 20, .3); color: rgba(255, 255, 255, .85); transform: scale(.95); } 70% { background: rgba(229, 9, 20, 0); box-shadow: 0 0 0 60px rgba(229, 9, 20, 0); color: rgba(255, 255, 255, 0); transform: scale(1); } 100% { background: rgba(229, 9, 20, 0); box-shadow: 0 0 0 0 rgba(229, 9, 20, 0); color: rgba(255, 255, 255, 0); transform: scale(.95); } }
+@keyframes la-pulse { 0%, 100% { background: rgba(229, 9, 20, .3); box-shadow: 0 0 0 0 rgba(229, 9, 20, .3); color: rgba(255, 255, 255, .85); transform: scale(.95); } 70% { background: rgba(229, 9, 20, 0); box-shadow: 0 0 0 60px rgba(229, 9, 20, 0); color: rgba(255, 255, 255, .7); transform: scale(1); } }
+html:not(.layout-tv) .syncPlayIconCircle { color: rgba(255, 255, 255, 0); background: rgba(229, 9, 20, 0); box-shadow: none; }
+html:not(.layout-tv) .syncPlayIconCircle.oneShotPulse { animation-name: la-puls; }
+html:not(.layout-tv) .syncPlayIconCircle.infinitePulse { animation-name: la-pulse; }
+html:not(.layout-tv) .osdVolumeSliderContainer .sliderBubble { display: none !important; }
+html:not(.layout-tv) .volumeButtons:has(.buttonMute .volume_off) .osdVolumeSliderContainer { opacity: .4; }
+/* Pfeil neben den Reihentiteln: weiß und dicht am Titel statt blau und weit weg */
+html:not(.layout-tv) .homeSectionsContainer .sectionTitleTextButton > .sectionTitle.sectionTitle { padding-right: 6px !important; } html:not(.layout-tv) .homeSectionsContainer .sectionTitleTextButton > .chevron_right.chevron_right { color: #fff !important; margin: 0 0 .3em !important; opacity: .7; transition: transform .2s, opacity .2s; } html:not(.layout-tv) .homeSectionsContainer .sectionTitleTextButton:hover > .chevron_right { opacity: 1; transform: translateX(4px); }
+/* Fernseher: Zurück-Pfeil im Player auf gleicher Höhe wie „Von vorn“ */
+html.bf-osd.layout-tv .osdHeader .headerBackButton.headerBackButton { margin-top: -21px !important; }

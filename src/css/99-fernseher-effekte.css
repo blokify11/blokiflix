@@ -1,0 +1,6 @@
+/* ── Fernseher-Ansicht: nur Effekte im Banner abschalten (unverändert übernommen) ── */
+.layout-tv #slides-container * {
+  animation: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+}

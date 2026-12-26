@@ -1,0 +1,10 @@
+/* ═══ Italienische Oberfläche (sprache.js) ═══ */
+.nit { display: inline-block; padding: 1px 6px; border-radius: 3px; border: 1px solid rgba(255, 255, 255, .4); font-size: 12px; line-height: 1.4; font-weight: 600; white-space: nowrap; color: #d2d2d2; }
+.nit.ja { border-color: #46d369; color: #46d369; }
+html[data-bfl=it]:not(.layout-tv) .MuiAppBar-root .MuiStack-root > a[href="#/home?tab=1"]::after { content: "La mia lista"; }
+
+html[data-bfl=it]:not(.layout-tv) #slides-container .detail-button::after { content: "Altre info"; }
+html[data-bfl=it] #bf-pf .jetzt .t em::after { content: " · In riproduzione"; }
+html[data-bfl=it] .bf-osd .subtitleSyncContainer::before { content: "Sincronizza sottotitoli"; }
+html[data-bfl=it]:not(.layout-tv) #slides-container .play-text::after { content: "Riproduci"; }
+html.layout-tv .nit { font-size: 19px; padding: 1px 8px; border-width: 2px; border-radius: 4px; }

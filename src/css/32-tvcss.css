@@ -1,0 +1,232 @@
+/* ═══ Fernseher (tvcss.css): reines CSS, läuft auch in der Samsung-App ohne unser Skript ═══
+   Nur html.layout-tv. Kein filter/backdrop-filter, Übergänge nur transform/opacity. TV-Browser gelten bei Jellyfin als „langsam“:
+   Karten haben dort KEIN .show-animation, dafür contain:paint und einen 0.5em-Rahmen – beides wird hier aufgehoben, sonst wird der Fokus abgeschnitten. */
+html.layout-tv {
+  --tv-bg: #141414; --tv-fl: #232323; --tv-knopf: rgba(255, 255, 255, .15); --tv-rot: #e50914;
+  --tv-ring: 0 0 0 .15em #141414, 0 0 0 .42em #fff;
+  --jf-card-borderRadius: .3em; --jf-palette-primary-main: #e50914; --jf-palette-primary-light: #ff3d47; --jf-palette-primary-dark: #b0060f; --jf-palette-primary-mainChannel: 229 9 20; --jf-palette-primary-contrastText: #fff;
+  --jf-palette-secondary-main: #fff; --jf-palette-secondary-light: #fff; --jf-palette-secondary-dark: #d2d2d2; --jf-palette-secondary-mainChannel: 255 255 255; --jf-palette-secondary-contrastText: #000;
+  --jf-palette-background-default: #141414; --jf-palette-background-paper: #232323; --jf-palette-text-primary: #fff; --jf-palette-text-secondary: rgba(255, 255, 255, .75);
+  --jf-palette-AppBar-defaultBg: transparent; --jf-palette-AppBar-transparentBg: transparent; --jf-palette-Alert-infoFilledBg: #333; --jf-palette-Alert-infoFilledColor: #fff;
+  --jf-palette-Button-inheritContainedBg: #333; --jf-palette-Button-inheritContainedHoverBg: #4d4d4d; --jf-palette-SnackbarContent-bg: #333; --jf-palette-SnackbarContent-color: #fff;
+  --jf-palette-LinearProgress-primaryBg: #4d4d4d; accent-color: #e50914; color: #ccc;
+}
+html.layout-tv:not(.transparentDocument), html.layout-tv:not(.transparentDocument) .backgroundContainer { background-color: #141414; background-image: none; }
+html.layout-tv body, html.layout-tv button, html.layout-tv input, html.layout-tv select, html.layout-tv textarea, html.layout-tv label, html.layout-tv .label { font-family: "Inter", "SamsungOneUI", "SamsungOne", "LG Smart UI", "Helvetica Neue", Helvetica, "Noto Sans", Arial, sans-serif; }
+html.layout-tv::-webkit-scrollbar, html.layout-tv body::-webkit-scrollbar { width: 0; height: 0; }
+
+/* ── Kopfzeile: durchsichtig, Logo, Reiter als Pillen ── */
+html.layout-tv .skinHeader:not(.osdHeader) { background: none !important; box-shadow: none; }
+html.layout-tv .skinHeader:not(.osdHeader) .headerTop { padding: 1.5em 3.3vw .7em !important; }
+html.layout-tv .skinHeader .headerLeft { padding: 0 0 0 .1em; }
+html.layout-tv .skinHeader .pageTitle { color: #fff; font-weight: 700; margin-top: 0; margin-bottom: 0; }
+html.layout-tv .skinHeader .pageTitleWithDefaultLogo { background: var(--tv-logo) left center / contain no-repeat !important; width: 9.2rem; height: 2.15rem; margin: 0; }
+html.layout-tv .skinHeader .paper-icon-button-light { color: #fff; }
+html.layout-tv .skinHeader .currentTimeText { color: #fff; font-weight: 600; padding: 0 0 0 .9em; }
+html.layout-tv .skinHeader:not(.osdHeader) .headerTabs { margin: -3.35em auto .75em; }
+html.layout-tv .headerTabs .emby-tab-button { height: 2.9em; padding: 0 1.1em; margin: 0 .1em; border-radius: 2em; color: rgba(255, 255, 255, .75); }
+html.layout-tv .headerTabs .emby-tab-button-active { color: #fff; background: rgba(255, 255, 255, .18); }
+html.layout-tv .headerTabs .emby-tab-button.show-focus:focus { background: #fff !important; color: #000; transform: none !important; }
+html.layout-tv .emby-tab-button.show-focus:focus { color: #fff; transform: scale(1.08) !important; }
+
+/* runde Knöpfe (Kopfzeile, Werkzeugleiste, Player): Fokus = weißer Kreis */
+html.layout-tv .paper-icon-button-light.show-focus:focus, html.layout-tv .paper-icon-button-light:focus { background-color: #fff !important; color: #000 !important; transform: scale(1.12); }
+html.layout-tv .paper-icon-button-light:focus .material-icons { color: #000 !important; }
+html.layout-tv .buttonActive { color: #ff3d47 !important; }
+
+/* ── Reihen ── */
+html.layout-tv .sectionTitle { color: #fff; font-weight: 700; font-size: 1.4em; }
+html.layout-tv .sectionTitleContainer-cards { padding-top: .8em; }
+html.layout-tv .sectionTitle-cards { margin-bottom: .55em; }
+/* Kacheln sind <button>: gestreckt sitzt der Inhalt in der Mitte und die Reihe wird wellig */
+html.layout-tv .itemsContainer > .card { align-self: flex-start; vertical-align: top; }
+/* Reihen ohne eigenen Fokusrand (Live TV): Platz nach oben */
+html.layout-tv .sectionTitleContainer + .itemsContainer { padding-top: 1em; }
+html.layout-tv .cardBox-bottompadded { margin-bottom: 1.25em !important; }
+html.layout-tv .itemsContainer-tv > .overflowPortraitCard, html.layout-tv .itemsContainer-tv > .overflowSquareCard { width: 13.4vw; }
+html.layout-tv .itemsContainer-tv > .overflowBackdropCard { width: 22.4vw; }
+html.layout-tv .itemsContainer-tv > .portraitCard { width: 14.2857%; }
+/* „Meine Medien“ schmal, nur zum Umschalten */
+html.layout-tv .itemsContainer-tv > .overflowBackdropCard[data-type="CollectionFolder"], html.layout-tv .itemsContainer-tv > .overflowBackdropCard[data-type="UserView"], html.layout-tv .homeSectionsContainer .itemsContainer-tv > .overflowBackdropCard[data-type="Channel"], html.layout-tv .homeSectionsContainer .itemsContainer-tv > .overflowBackdropCard[data-type="Folder"] { width: 15.4vw; }
+
+/* ── Kacheln ── */
+html.layout-tv .card:not(.show-animation) { contain: layout style; }
+html.layout-tv .card.show-focus:not(.show-animation) .cardBox { margin: .6em 1.2em .6em 0; }
+html.layout-tv .card.show-focus:not(.show-animation) .cardBox.visualCardBox, html.layout-tv .card.show-focus:not(.show-animation) .cardBox:not(.visualCardBox) .cardScalable { border: 0; border-radius: .3em; }
+html.layout-tv .card .cardBox { transition: transform .15s ease-out; }
+html.layout-tv .cardBox:not(.visualCardBox) .cardPadder, html.layout-tv .cardContent-shadow { box-shadow: none; background-color: #232323; }
+html.layout-tv .cardScalable, html.layout-tv .cardPadder, html.layout-tv .cardImageContainer, html.layout-tv .cardContent, html.layout-tv .blurhash-canvas, html.layout-tv .visualCardBox { border-radius: .3em; }
+html.layout-tv .visualCardBox { background-color: #232323; }
+html.layout-tv .card .cardText { text-align: left !important; color: rgba(255, 255, 255, .85); padding-left: 0; }
+html.layout-tv .card .cardText-first { padding-top: .45em; font-size: .92em; }
+html.layout-tv .card .cardText-secondary { color: rgba(255, 255, 255, .55); font-size: .8em; }
+html.layout-tv .card:focus { z-index: 10; }
+html.layout-tv .card.show-focus:focus > .cardBox { transform: scale(1.055); }
+html.layout-tv .card.show-focus:focus .cardBox:not(.visualCardBox) .cardScalable, html.layout-tv .card.show-focus:focus .cardBox.visualCardBox { box-shadow: var(--tv-ring); }
+html.layout-tv .card:focus .cardText { color: #fff; } html.layout-tv .card:focus .cardText-first { font-weight: 700; }
+html.layout-tv .card:focus .cardText-secondary { color: rgba(255, 255, 255, .8); }
+html.layout-tv .defaultCardBackground { background-color: #2b2b2b; } html.layout-tv .defaultCardBackground .cardImageIcon { color: rgba(255, 255, 255, .6); }
+html.layout-tv .cardPadder .cardImageIcon { color: rgba(255, 255, 255, .18); }
+html.layout-tv .itemProgressBar { background: rgba(110, 110, 110, .9); height: .3em; } html.layout-tv .itemProgressBarForeground { background-color: #e50914; }
+html.layout-tv .countIndicator, html.layout-tv .mediaSourceIndicator, html.layout-tv .fullSyncIndicator { background: #e50914; color: #fff; font-weight: 700; }
+html.layout-tv .playedIndicator { background: rgba(0, 0, 0, .75); color: #fff; }
+
+/* ── Knöpfe, Links ── */
+html.layout-tv .raised, html.layout-tv .fab { background: #333; color: #fff; border-radius: .25em; }
+html.layout-tv .raised.button-submit { background: #e50914; color: #fff; } html.layout-tv .raised.button-delete { background: #8f1016; color: #fff; }
+html.layout-tv .button-flat, html.layout-tv .button-link { color: #fff; }
+html.layout-tv .emby-button.show-focus:focus, html.layout-tv .raised:focus, html.layout-tv .fab:focus { background: #fff; color: #000; transform: scale(1.04); }
+html.layout-tv .emby-button.show-focus:focus .material-icons { color: #000; }
+html.layout-tv .emby-button.block.show-focus:focus { transform: scale(1.02); }
+html.layout-tv .button-link.emby-button.show-focus:focus { box-shadow: 0 0 0 .3em #fff; border-radius: .1em; transform: none; }
+
+/* ── Eingaben ── */
+html.layout-tv .emby-input, html.layout-tv .emby-textarea, html.layout-tv .emby-select-withcolor { background: #2b2b2b; color: #fff; border: .13em solid #5a5a5a; border-radius: .25em; }
+html.layout-tv .emby-input { padding: .6em .7em; }
+html.layout-tv .emby-input:focus, html.layout-tv .emby-textarea:focus { background: #3a3a3a; border-color: #fff; box-shadow: 0 0 0 .13em #fff; }
+html.layout-tv .emby-select-withcolor:focus { background-color: #fff !important; border-color: #fff !important; color: #000 !important; }
+html.layout-tv .emby-select-withcolor > option { background: #232323; color: #fff; }
+html.layout-tv .emby-select-withcolor:focus ~ .selectArrowContainer, html.layout-tv .emby-select-withcolor:focus ~ .selectArrowContainer .selectArrow { color: #000; }
+html.layout-tv .inputLabelFocused, html.layout-tv .selectLabelFocused, html.layout-tv .textareaLabelFocused { color: #fff; }
+html.layout-tv .emby-checkbox:checked + span + .checkboxOutline { background-color: #e50914; border-color: #e50914; }
+html.layout-tv .emby-checkbox:focus + span + .checkboxOutline { border-color: #fff; box-shadow: 0 0 0 .16em #141414, 0 0 0 .36em #fff; }
+html.layout-tv .emby-checkbox:focus + span { color: #fff; font-weight: 700; }
+
+/* ── Listen (Folgen, Einstellungen, Aufnahmen) ── */
+html.layout-tv .listItem { border-radius: .3em; padding: .55em .8em; margin: .1em 0; }
+html.layout-tv .listItem-border, html.layout-tv .listItem .listItem-border { border-width: 0; }
+html.layout-tv .listItemBodyText { color: #fff; } html.layout-tv .listItem .secondary { color: rgba(255, 255, 255, .65); }
+html.layout-tv .listItemIcon:not(.listItemIcon-transparent) { background-color: #333; color: #fff; }
+html.layout-tv .listItem:focus, html.layout-tv .listItem-border.show-focus:focus { background: #fff; color: #000; border-radius: .3em; }
+html.layout-tv .listItem:focus .listItemBodyText, html.layout-tv .listItem:focus .secondary, html.layout-tv .listItem-border:focus .listItemBodyText, html.layout-tv .listItem-border:focus .secondary, html.layout-tv .listItem-border:focus .listItemIcon-transparent { color: #000 !important; }
+html.layout-tv .listItem-focusscale:focus { transform: none; }
+/* Folgenliste: Bild links, dunkler Kasten mit weißem Rand */
+html.layout-tv .listItem .listItemImage-large-tv, html.layout-tv .listItem .listItemImage-large { width: 17vw !important; height: 9.56vw !important; margin: 0 1em 0 0 !important; border-radius: .25em; background-size: cover; }
+html.layout-tv .listItem-withContentWrapper { padding: .8em; margin: .25em 0; max-width: 74vw; }
+html.layout-tv .listItem-withContentWrapper:focus, html.layout-tv .listItem-largeImage:focus { background: #2b2b2b; color: #fff; box-shadow: inset 0 0 0 .25em #fff; }
+html.layout-tv .listItem-withContentWrapper:focus .listItemBodyText, html.layout-tv .listItem-largeImage:focus .listItemBodyText { color: #fff !important; }
+html.layout-tv .listItem-withContentWrapper .listItemBody > .listItemBodyText:first-child, html.layout-tv .listItem-largeImage .listItemBody > .listItemBodyText:first-child { font-weight: 700; font-size: 1.1em; }
+html.layout-tv .listItem-overview, html.layout-tv .listItem .listItem-overview { color: rgba(255, 255, 255, .72); font-size: .9em; line-height: 1.4; }
+html.layout-tv .listItem .listItem-overview bdi { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; } html.layout-tv .listItem .listItem-overview p { margin: 0; }
+html.layout-tv .listItem .listItemImageButton { background: rgba(0, 0, 0, .55); color: #fff; }
+
+/* ── Titelseite: Bild rechts groß, Verlauf nach links und unten, Logo, Knöpfe mit Text ── */
+html.layout-tv .itemDetailPage { padding-top: 0 !important; }
+html.layout-tv .itemDetailPage .detailPageWrapperContainer { margin-top: 0; }
+html.layout-tv .itemDetailPage .detailPagePrimaryContainer { position: relative; min-height: 84vh; }
+html.layout-tv .itemDetailPage .detailImageContainer .card { position: absolute; float: none; top: 0; left: auto !important; right: 0; bottom: auto; margin: 0; width: 40vw; max-width: none; height: 100vh; max-height: none; overflow: hidden; z-index: 0; }
+html.layout-tv .itemDetailPage .detailImageContainer .card .cardBox { margin: 0 !important; }
+html.layout-tv .itemDetailPage .detailImageContainer .card .cardBox, html.layout-tv .itemDetailPage .detailImageContainer .card .cardScalable { height: 100%; border-radius: 0; }
+html.layout-tv .itemDetailPage .detailImageContainer .card .cardImageContainer { border-radius: 0; background-size: cover; background-position: center top; }
+html.layout-tv .itemDetailPage .detailImageContainer .card::after { content: ""; position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: linear-gradient(90deg, #141414 0%, rgba(20, 20, 20, .72) 28%, rgba(20, 20, 20, .1) 66%, rgba(20, 20, 20, 0) 100%), linear-gradient(0deg, #141414 1%, rgba(20, 20, 20, .8) 14%, rgba(20, 20, 20, 0) 46%), linear-gradient(180deg, rgba(20, 20, 20, .7) 0%, rgba(20, 20, 20, 0) 16%); }
+/* Folge (Querbild): nicht so stark aufziehen, sonst unscharf */
+html.layout-tv .itemDetailPage .detailImageContainer .card.backdropCard { width: 46vw; height: 25.9vw; }
+html.layout-tv .itemDetailPage .detailImageContainer .card.squareCard { width: 34vw; height: 34vw; }
+html.layout-tv .itemDetailPage .detailLogo { display: block; position: absolute; z-index: 2; left: 3.3vw; right: auto; top: 13vh; width: 27vw; height: 14vh; background-position: left bottom; background-size: contain; background-repeat: no-repeat; }
+html.layout-tv .itemDetailPage .detailLogo.hide { display: none; }
+html.layout-tv .itemDetailPage .detailRibbon { position: relative; z-index: 2; display: block; height: auto; margin: 0; padding: 17vh 3.3vw 0 !important; background: none; }
+html.layout-tv .itemDetailPage .detailLogo:not(.hide) ~ .detailPageWrapperContainer .detailRibbon { padding-top: 29vh !important; }
+html.layout-tv .itemDetailPage .detailLogo:not(.hide) ~ .detailPageWrapperContainer h1.itemName { display: none; }
+/* unter dem Logo steht der Serienname noch einmal (Link zur Serie): wird zum Verweis */
+html.layout-tv .itemDetailPage .detailLogo:not(.hide) ~ .detailPageWrapperContainer h1.parentName { font-size: 1em; }
+html.layout-tv .itemDetailPage .nameContainer .itemName, html.layout-tv .itemDetailPage .nameContainer .parentName { color: #fff; font-weight: 700; }
+html.layout-tv .itemDetailPage .nameContainer h1 { font-size: 2.3em; line-height: 1.15; margin: 0 0 .15em; max-width: 52vw; }
+html.layout-tv .itemDetailPage .nameContainer h3.itemName { font-size: 1.5em; margin: .1em 0 .3em; padding-left: 0; max-width: 52vw; }
+html.layout-tv .itemDetailPage .nameContainer .originalTitle { color: rgba(255, 255, 255, .55); font-weight: 400; font-size: .9em; }
+html.layout-tv .itemDetailPage .infoWrapper { max-width: 54vw; } html.layout-tv .itemDetailPage .itemMiscInfo { color: rgba(255, 255, 255, .8); font-weight: 600; }
+html.layout-tv .itemDetailPage .mediaInfoText, html.layout-tv .itemDetailPage .mediaInfoOfficialRating { border-color: rgba(255, 255, 255, .5); border-radius: .15em; }
+html.layout-tv .itemDetailPage .mainDetailButtons { margin: 1.1em 0 2.1em; }
+html.layout-tv .itemDetailPage .detailButton { position: relative; flex-direction: row; min-width: 2.7em; height: 2.7em; margin: 0 .75em 0 0 !important; padding: 0 .65em !important; background: var(--tv-knopf); color: #fff; border-radius: .25em; overflow: visible; }
+html.layout-tv .itemDetailPage .detailButton-icon { font-size: 1.45em !important; }
+html.layout-tv .itemDetailPage .btnPlay::after, html.layout-tv .itemDetailPage .btnReplay::after { content: attr(title); margin: 0 .5em 0 .35em; font-weight: 700; white-space: nowrap; }
+html.layout-tv .itemDetailPage .detailButton.show-focus:focus { background: #fff; color: #000; transform: scale(1.06); box-shadow: 0 0 0 .14em #141414, 0 0 0 .3em #fff; }
+/* Zeichenknöpfe: Name erscheint darunter, sobald sie den Fokus haben */
+html.layout-tv .itemDetailPage .detailButton:not(.btnPlay):not(.btnReplay)::after { content: attr(title); position: absolute; top: calc(100% + .55em); left: 0; font-size: .72em; font-weight: 700; color: #fff; white-space: nowrap; opacity: 0; pointer-events: none; }
+html.layout-tv .itemDetailPage .detailButton:not(.btnPlay):not(.btnReplay):focus::after { opacity: 1; }
+html.layout-tv .playstatebutton-icon-played, html.layout-tv .ratingbutton-icon-withrating { color: #ff3d47; }
+html.layout-tv .emby-button.show-focus:focus .playstatebutton-icon-played, html.layout-tv .emby-button.show-focus:focus .ratingbutton-icon-withrating { color: #e50914; }
+html.layout-tv .itemDetailPage .detailPagePrimaryContent { position: relative; z-index: 1; padding: 0 3.3vw !important; }
+html.layout-tv .itemDetailPage .detailSectionContent, html.layout-tv .itemDetailPage .itemDetailsGroup { max-width: 52vw; }
+html.layout-tv .itemDetailPage .trackSelections { max-width: 40vw; margin: 0 0 1em; } html.layout-tv .itemDetailPage .trackSelections .selectLabel { color: rgba(255, 255, 255, .6); }
+html.layout-tv .itemDetailPage .trackSelections .detailTrackSelect { background: rgba(255, 255, 255, .1); border: 0; padding: .15em 2.1em .15em .6em !important; text-overflow: ellipsis; }
+html.layout-tv .itemDetailPage .overview { color: #fff; font-size: 1.05em; line-height: 1.45; margin: .3em 0; -webkit-line-clamp: 4; } html.layout-tv .itemDetailPage .overview p { margin: 0 0 .4em; }
+html.layout-tv .itemDetailPage .tagline { color: rgba(255, 255, 255, .7); font-weight: 600; margin: .2em 0; }
+html.layout-tv .itemDetailPage .overview-controls { justify-content: flex-start; margin: .2em 0; } html.layout-tv .itemDetailPage .overview-controls .emby-button { margin-left: 0; padding: .35em .6em; background: rgba(255, 255, 255, .1); }
+html.layout-tv .itemDetailPage .overview-controls .emby-button.show-focus:focus { background: #fff; }
+html.layout-tv .itemDetailPage .itemTags, html.layout-tv .itemDetailPage .itemExternalLinks, html.layout-tv .itemDetailPage #seriesAirTime { display: none; }
+html.layout-tv .itemDetailPage .itemDetailsGroup { margin-top: .8em; color: rgba(255, 255, 255, .6); font-size: .9em; }
+html.layout-tv .itemDetailPage .itemDetailsGroup .button-link { font-weight: 400; color: rgba(255, 255, 255, .85); }
+html.layout-tv .itemDetailPage .itemDetailsGroup .button-link:focus { color: #000; }
+html.layout-tv .itemDetailPage .detailPageSecondaryContainer { position: relative; z-index: 1; padding-top: 0; }
+html.layout-tv .itemDetailPage .detailVerticalSection { margin-bottom: 1em !important; }
+/* Reihen auf der Titelseite beginnen genau am Rand des Rollbereichs: Platz für den Fokusrahmen */
+html.layout-tv .itemDetailPage .emby-scroller.no-padding { margin-left: -1.8rem; padding-left: 1.8rem !important; }
+
+/* Hintergrundbilder (Einstellungen → Anzeige → Hintergründe, je Gerät): nur auf der Titelseite, dort groß statt Plakat. Ohne :has() bleibt einfach das Plakat. */
+html.layout-tv:not(.transparentDocument) .backgroundContainer.withBackdrop { opacity: 1; }
+html.layout-tv:not(.transparentDocument) body:has(.itemDetailPage:not(.hide)) .backgroundContainer.withBackdrop { background: linear-gradient(90deg, #141414 0%, rgba(20, 20, 20, .86) 32%, rgba(20, 20, 20, .3) 68%, rgba(20, 20, 20, .12) 100%), linear-gradient(0deg, #141414 4%, rgba(20, 20, 20, .75) 24%, rgba(20, 20, 20, 0) 55%); }
+html.layout-tv body:has(.backgroundContainer.withBackdrop) .itemDetailPage .detailImageContainer .card { display: none; }
+
+/* ── Bibliotheken ── */
+html.layout-tv .listPaging { color: rgba(255, 255, 255, .6); }
+html.layout-tv .alphaPickerButton { color: rgba(255, 255, 255, .6); border-radius: .2em; } html.layout-tv .alphaPickerButton-selected { color: #e50914; font-weight: 700; }
+html.layout-tv .alphaPickerButton:focus { background-color: #fff; color: #000; font-weight: 700; }
+
+/* ── Suche ── */
+html.layout-tv .searchFieldsInner { max-width: 48em; } html.layout-tv .searchFields .emby-input { font-size: 1.35em; }
+html.layout-tv .searchFields .alphaPicker { font-size: 1.05em; } html.layout-tv .searchFields .alphaPickerButton { padding: .35em .5em; }
+
+/* ── Anmeldung ── */
+html.layout-tv:not(.transparentDocument) #loginPage { background: radial-gradient(ellipse at 50% -10%, rgba(229, 9, 20, .28) 0%, rgba(20, 20, 20, 0) 60%); }
+html.layout-tv #loginPage h1 { color: #fff; font-weight: 700; font-size: 1.9em; }
+html.layout-tv #loginPage form, html.layout-tv #loginPage .readOnlyContent { max-width: 27em; } html.layout-tv #loginPage .button-submit { height: 2.9em; margin-top: 1em; }
+html.layout-tv #loginPage .cardText { text-align: center !important; font-size: 1.05em; }
+html.layout-tv #loginPage .card .cardBox { margin: .8em; } html.layout-tv #loginPage .cardScalable, html.layout-tv #loginPage .cardImageContainer, html.layout-tv #loginPage .cardPadder { border-radius: .3em; }
+
+/* ── Menüs, Fenster, Meldungen ── */
+html.layout-tv .dialogBackdropOpened { opacity: .72; }
+html.layout-tv .dialog { background-color: #1b1b1b; color: #fff; border-radius: .3em; box-shadow: 0 0 0 .1em #3a3a3a; }
+html.layout-tv .dialog-fixedSize, html.layout-tv .dialog-fullscreen { border-radius: 0; box-shadow: none; background-color: #141414; }
+/* Auswahlmenü ist am Fernseher bildschirmfüllend: Seite/Film abgedunkelt sichtbar lassen, Kasten in der Mitte */
+html.layout-tv .actionSheet { background-color: transparent; box-shadow: none; border-radius: 0 !important; align-items: center; }
+html.layout-tv .actionSheet .actionSheetContent { flex-grow: 0; min-width: 20em; max-width: 60vw; max-height: 86vh; padding: .8em !important; background: #1b1b1b; border-radius: .3em; box-shadow: 0 0 0 .1em #3a3a3a; }
+html.layout-tv .actionSheet .actionSheetScroller-tv { width: 100%; max-width: none; max-height: 68vh; }
+html.layout-tv .actionSheetTitle { color: #fff; font-weight: 700; } html.layout-tv .actionSheetText { color: rgba(255, 255, 255, .65); }
+html.layout-tv .actionSheetMenuItem { border-radius: .25em; color: rgba(255, 255, 255, .85); padding: .35em .6em; margin: .05em 0; }
+html.layout-tv .actionSheetMenuItem:focus, html.layout-tv .actionSheetMenuItem.show-focus:focus { background: #fff !important; color: #000 !important; }
+html.layout-tv .actionSheetMenuItem:focus .listItemBodyText, html.layout-tv .actionSheetMenuItem:focus .material-icons, html.layout-tv .actionSheetMenuItem:focus .actionSheetItemAsideText { color: #000 !important; opacity: 1; }
+html.layout-tv .actionsheetDivider { background: #3a3a3a; }
+html.layout-tv .formDialogHeader:not(.formDialogHeader-clear), html.layout-tv .formDialogFooter:not(.formDialogFooter-clear) { background-color: transparent; }
+html.layout-tv .formDialogHeader { padding: 1.4em 3.3vw .6em; } html.layout-tv .formDialogHeaderTitle { color: #fff; font-weight: 700; }
+html.layout-tv .toast { background: #fff; color: #000; font-weight: 600; } html.layout-tv .toastContainer { padding: 0 3.3vw 2.2em; }
+html.layout-tv progress::-webkit-progress-value { background-color: #e50914; } html.layout-tv progress[aria-valuenow]::before, html.layout-tv .playbackProgress > div { background-color: #e50914; }
+html.layout-tv .collapseContent, html.layout-tv .paperList { background-color: #1f1f1f; }
+
+/* ── Live TV: Programmtafel ── */
+html.layout-tv .guide-channelHeaderCell, html.layout-tv .programCell { background: #222; border-color: #141414; color: #fff; border-radius: .2em; }
+html.layout-tv .programCell-active { background: #383838 !important; }
+html.layout-tv .programCell-movie, html.layout-tv .programCell-kids, html.layout-tv .programCell-news, html.layout-tv .programCell-sports { background: #2b2b2b !important; }
+html.layout-tv .guide-channelHeaderCell:focus, html.layout-tv .programCell:focus { background-color: #fff !important; color: #000 !important; }
+html.layout-tv .programCell:focus .programSecondaryTitle, html.layout-tv .programCell:focus .guide-programNameCaret { color: #333; }
+html.layout-tv .newTvProgram, html.layout-tv .guide-programTextIcon { background: #e50914; color: #fff; } html.layout-tv .guide-currentTimeIndicator, html.layout-tv .currentTimeIndicatorBar { background-color: #e50914; }
+html.layout-tv .currentTimeIndicatorArrow { color: #e50914; }
+html.layout-tv .guide-date-tab-button.emby-tab-button-active { color: #fff; font-weight: 700; }
+html.layout-tv .guide-date-tab-button.show-focus:focus { background-color: #fff !important; color: #000; }
+
+/* ── Player: gilt nur ohne unser Skript (.bf-osd hat eine eigene Leiste) ── */
+html.layout-tv:not(.bf-osd) .videoOsdBottom { background: linear-gradient(0deg, rgba(0, 0, 0, .92) 0%, rgba(0, 0, 0, .6) 50%, rgba(0, 0, 0, 0) 100%); padding: 6em 3.3vw 2.4em; }
+html.layout-tv:not(.bf-osd) .videoOsdBottom .osdControls { padding: 0; } html.layout-tv:not(.bf-osd) .videoOsdBottom .osdTextContainer { padding-left: 0; color: #fff; font-weight: 600; }
+html.layout-tv:not(.bf-osd) .videoOsdBottom .osdTitle { font-size: 1.6em; font-weight: 700; color: #fff; }
+html.layout-tv:not(.bf-osd) .videoOsdBottom .osdPositionText { margin: 0 1.1em 0 0 !important; } html.layout-tv:not(.bf-osd) .videoOsdBottom .osdDurationText { margin: 0 0 0 1.1em !important; }
+html.layout-tv:not(.bf-osd) .videoOsdBottom .paper-icon-button-light { font-size: 1.2em; margin: 0 .25em 0 0; color: #fff; }
+html.layout-tv:not(.bf-osd) .videoOsdBottom .endsAtText { color: rgba(255, 255, 255, .75); }
+html.layout-tv:not(.bf-osd) .mdl-slider-background-flex { height: .34em; margin-top: -.17em; border-radius: .2em; } html.layout-tv:not(.bf-osd) .mdl-slider-background-lower { background-color: #e50914; }
+html.layout-tv:not(.bf-osd) .mdl-slider::-webkit-slider-thumb { background: #e50914; width: 1.15em; height: 1.15em; }
+html.layout-tv:not(.bf-osd) .mdl-slider.show-focus:focus::-webkit-slider-thumb, html.layout-tv:not(.bf-osd) .mdl-slider:focus::-webkit-slider-thumb { background: #e50914; box-shadow: 0 0 0 .22em #fff; transform: scale(1.2); }
+html.layout-tv .sliderBubble { background: #1b1b1b; color: #fff; border-radius: .25em; }
+html.layout-tv:not(.bf-osd) .osdHeader { background: linear-gradient(180deg, rgba(0, 0, 0, .75) 0%, rgba(0, 0, 0, 0) 100%); }
+html.layout-tv:not(.bf-osd) .osdHeader .headerTop { padding: 1.6em 3.3vw 0; max-height: none; }
+html.layout-tv .skip-button { background: #333; color: #fff; border: .12em solid rgba(255, 255, 255, .6); border-radius: .25em; padding: .6em 1.2em; } html.layout-tv .skip-button:focus { background: #fff; color: #000; border-color: #fff; }
+
+/* Logo als eingebettetes Bild: die Samsung-App erreicht unsere Dateien nicht */
+html.layout-tv { --tv-logo: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAnIAAACTCAYAAAAKqfSbAAAfo0lEQVR4nO3deZhlRZ3m8W8Va1AIKAFoBSI0tKBoQ4ELmwItskMhIKKMNja2Oiq0drtMN93aM9jzDAxuiKN2O9o6igIliLK4odAKlrI+oCKIC0iwGawCUSxVNX+cc6msrFxuZsbvnnPufT/Pc5+iMvO+EbeKyvvLWOdF598C/DvtsBJ4HFhW/5qBBNwN3FU/bgZuBG4OOT3RUD9FRESkgOj8q4DvGzaxEnhuyCkatjGp6PzRwLkG0aeEnD64tkHwXMwD1q8fPVtP8rVPRed/CfyQ6n+Ay0JOj9h2T0RERAr7IXAnsNAofx5wJPBJo/zpHGOUexbAfKPwQVgb+Avgb4FvAfdH578ZnT8yOr9us10TERGRfoScVgBnGzdztHH+hKLzGwAHG0RfG3L6FXS7kBtvHeAw4OtAjM7/S3R+44b7JCIiItP7inH+XtH5LYzbmMihwAKD3Kf/vNo2tVqKBz4EnBSd/whwesjp8Yb7RHT+amBXg+iXhpyuNsgVEZEh0Pb3n5DTNdH5m4HtC/RpIvOB1wCfMcqfjMW06grga73fDNOI3ESeCXwYuCY6b/E/sIiIiJRxlnH+QKdXo/MLsJlWvSzkdGfvN8NeyPXsCCyNzr+v6Y6IiIjIhKynV/eJznvjNsY6DHAGuasVvMM6tTqRtYHTovNbAyfWiytlRNQbYF4MvATYDngusBXwbGADqn9sjmp302NUR988RnX0ze3AH4BbgauBG3X0jYhIWSGn30Tnfwa8zKiJtYAjgM8Z5Y9nMa36ONVegKeNUiHX8w5g0+j860NOK5vujNiJzr8YWAwcAiwC1uvzqRvVD4BtgN3Hff7x6Px1wIXAN0NONxborojMQXT+JcBVhWMvCDkdUThTpvYV7Ao5qKZXzQu56PyGwEEG0ReFnB4c+4FRLOQAXkc1wqKp1iETnd8EOAF4O9XIm4X1gN3qx4ej87dSLaD9v+P/gYmIyIycDXyUavTMwl9G5zcZwPfqw1n9TNxS1lhHOCpr5Cby3uj8CU13QsqIzvvo/BlABE7HroibyHZ1m3dE5z8Rnd90gG2LiAyNkNM9wKWGTaxDNVNjzWJa9SHgovEfHOVCDuDj9Zo56ajo/NrR+b8Dfg2cSLXerSkLgJOAW6Pz74nOj+qIt4jIXFhvejDdvRqdfwZwgEH0eSGnZeM/OOpvNBsCn4/Ov0rr5bqnLsK/SjXF2SabUE0NvLZei3lbE52Izv8H8FcFIxeFnK4vmLea6Px84Cbg+YUi7wa2megb3zAw+Ptt2hUhp72a7oS0wvlUy1UsdnwCvDo6v1HI6WGj/MXYTKtOWOCO+ogcwL7Aa5vuhMxMdP5w4HraV8SNtTtwfXT+sKY70hGvoVwRB3DqsBZxIsMs5PQnqqs3raxHdTSIFYtp1buo7qRdgwq5yofq0QDpgOj88cB5QBeuYNsEOD86P0wjJ1beXzDrbuCzBfNEZLCsp1ePsgitrwbd3yD6a5Mdm6bipfJCqp2s0nLR+XcCn8duR5OFtYAvROff0XRH2io6vy9ljxw4LeSUC+aJyGBdAtxvmH9gffNCaYvp/6irmZi0sB31NXJjvZNqvZW0VHR+MXAG1aG9XTMP+GR0/o6Q0zeb7kwLfaBg1j0UuE8xOr8+1cHQJXw95DTQ64FEuizk9GR0fgnwVqMmHNUZo+cUzrUYFLol5HTNZJ/UiNwqe0bnS67PkYKi8ztT/UTS5f9n5wNn1a9FatH5nSi7w0ujcSLDoVO7V+tzTPcrmVmb8s+hy2+KFo5vugOypui8ozok0mIYfNAWAF+rR3ukUnI07l4KjMaJSCv8iOrwfisH1+8vpbwGWLdgXs8ahwCPpUJudYM4JFBm7sOU3c3YtO2BU5ruRBtE57eh7A6v00JOjxXME5GG1MeCWS55WgAcWDDPYrfqz0JOt071BSrkVvfC6PzCpjshq0TndwXe3XQ/DPxddH6XpjvRAu+l3MaVe4FPF8oSkXboxPRqdP6ZwKtKZI0z5Wgc2G92uCjkdGi/Xxyd3wjwwBbAnlRbePfGZqhyMvsBXxpgezK1f2U4f+CYTzXSeHDTHWlKdH4z4M0FI/+3RuNEhkvI6Ybo/C+AHY2aODQ6v17I6fE55hxJdf1XScuplhVNqVVvkCGnh0NOvw05/STkdHrIaX9gB8rvKpnKKwbYlkwhOr8XNtectMVB0fk9m+5Eg06i3Mntf0SjcSLDynJUbiPKnPtmMa16acjp7um+qFWF3ERCTr8LOb2O6iqa5QNo8sUDaEP6U3IRfFuVPAS3M6LzG1Id+VPK6SGnRwvmiUh7nAVYXqM5p8OBo/ObAn9ZqC9jTTutCh0o5HpCTl8C3jiApl4Une/iOWVDJTofgIOa7scAHDKi6zL/BnhmoawEfKpQloi0TH1f9ZWGTRwenZ/LtOiRlF+qlqluMJpWZwo5gJDTV4EvGDezAPgz4zZkem+mW7c3zNZalF0n1nr1N8z3FIzUaJzI8LOcXp3rRgWLadUL6ztnp9WpQq72z8ATxm08zzhfpjeIK9MuB/6B6nL7ramK+AX1f+9ef+7yAfRj1K6HewPw3EJZGo0TGQ3nAE8a5s9q92p03gP7lO0KMIPCtXNXdIWcYnT+G9hUwD2jONXVGtH5LYEXGTZxJfD3Iaelk3z+tvqxFPhf0fndgY9QFXcWXhydDyGnaJTfGvWyhfcVjPxIyOmRgnki0kIhp/ui89+lulbLwuLo/NtDTk/N8HlHUb6WeoDqrtm+dHFEDmCJcf5zjPNlaiUPaBzvy8DeUxRxawg5/QR4JbZD+5avuU0Oo9wxAvcBZxbKEpH2s/we7KmOO5spi0GlJSGnvmceu1rIfd84/9nG+TK1fYxyvwW8aRY/cVE/543AhcV7VdnHKLdtSu5E1micyGi5ALBcDzuj6dXo/ObMrvibzowK1k4WciGnB4DfGDaxoWG2TM/ixoMHgbfXV77MSv3ctwEPlerUGIsMMlulPhdwj0JxGo0r7yVUB5o29bB4Q5QhUh/4/Q3DJl4TnZ9JXXQU5Tfl3QH850ye0Lk1cmPcDGxrlK0LzRtSX2Bsca/qmSGnO+caEnK6Mzp/JnBygT6NtUN0fv2Q07LCuW1ScjTuo/3u6JK+LZ/NaLXIgJ0FHGeUvQXVpQD9bnKzmFb96kwHHDo5Ilf7vWG2Crnm7Ej5n3BWUvbYmi9Q/nDKtbC7gqZx0fkdKbdI+X7gk4WyRKRbvkt1k4uVvqZXo/PPplo7XVpfhwCP1eVCLhlmq5BrjsXRL9eFnH5bKizk9Bvg+lJ5Y2xlkNkW7wdKHbSt0TiREVWPGlte23lkn5cCHE35GuqXIafrZ/qkLhdyFuuUekbhINq22tIg8xqDzGsNMi1ee+Oi888FXl8o7gE0Gicy6mY8ajUDC+nvqCmLadVZva4uF3LWhwJLM4JBpkXRZZFp8drb4O+pFrOX8NGQ08OFskSkg0JOVwK/M2xiyunV6PxzgD0N2h25Qk6LcoeTN8i0OGjXInMzg8xGReefBbylUNwDwBmFskSk2yxH5Y6a5vOvpXz9dGXIaVbFaZcLORlOziDTYgTHYmrf4rU37V1U156V8DGNxolIzfJw4K2i8y+d4vOtmVYFFXLSPqNcyA3VJpv6KJkTC8U9iEbjRKQWcroJm01nPRNOr0bnA+XOw+yZ0wYOFXITK320hPTPopixuGjZInPYRuROoNxU+cdCTpYbnESke5qYXn0t5Xbg93wv5DTrI1VUyE1M6++a0+VDqueq1IaAxkXn16La5FDCg8AnCmWJyPD4KrDCKHvb6PxEN+5YTKvOaZpYhdzEtCNWZG5eB2xdKOvjGo0TkfFCTjO+zmqGVpterY9S2q1wG3O+dkyF3MRUyInMzfsL5TyERuNEZHKDnF61mFa9IOT06FwCVMhN7MGmOyDSVdH5g4CdCsV9IuT0YKEsERk+S7AbfNk+Ov+iMb9v3bQqdLuQK10Vj/WAYbbIsPtAoZyHgI8VyhKRIRRyegC42LCJowGi81sBLyucfR/V3bFz0uVCbj3D7HsNs0WGVnT+5cDeheLO0GiciPTBcnq1t07uGMoPIJ0TcprzCQhdLuQ2MMz+g2G2yDArNRr3MBqNE5H+fAub80IBdozO70DLDgEeq8uF3OaG2bcZZosMpej89sDiQnFn1FMmIiJTCjktA843bOL/AFPd9DAbtwFXlAjqciG3pVHuCuAWo2yRYfY+ynxP+RPw0QI5IjI6LK/s2tcg86shpyKXD3S5kNveKPd3IafHjLJFhlJ0fiHwxkJxGo0TkZn6AXB3052YgWKFZycLuej8hsAORvFXG+WKDLP3AOsWyNFonIjMWMhpOXB20/3o0w0hp5+XCutkIQe8ArurnIrMWYuMiuj8xsDbCsV9MuR0f6EsERktltOrJRXdZdvVQu61htmXGWaLDKN3AM8okKPROBGZtZDTVcCvm+7HNFZS3RFbTOcKuej8plT3OFq4PeR0o1G2yNCJzq8H/G2huDNDTvcVyhKR0WR5plwJPw453V4ysHOFHHAydmfIWW5fFhlGxwNbFMh5BPhIgRwRGW1tn14t3r9OFXLR+VcCJxk28R+G2SJDJTo/H3hvoTiNxonInIWcfk17Ny0+CZxbOrQzhVx0/hXAecBaRk1cFXK63ihbZBgdBWxXIEejcSJSUltH5b5tsZmr9YVcdH5edP6dwKXApoZNnWaYLTKMSl3H9amQUyqUJSLyNWB5052YgEmB2dpCLjq/TnT+r4CfA2cC6xg2dw3VaJ+I9CE6vx+wa4GoR9FonIgUFHK6G/hh0/0Y5xGqO2GLszqLrWdBfdnsdJ4BPBN4FtWNDa8AdgMWGPatZznw1pDTigG0JTIsSo3GfS/k9MdCWSIiPV8B9mu6E2Ocb3VrlHUhtw9wk3Ebc3VGyOnapjsh0hXR+V0o9w1yr+j8fP0gJSKFnQd8Gli/6Y7UzI5Fae3U6oDcDHyw6U6IdEyp0TgAD+xRME9EhJDTw8CFTfejdi/wfavwUS7k7gQOCDk90nRHRLoiOr8t1W7Vkg4vnCciAu3ZvXpOyOkpq/BRLeQeBA4MOd3WdEdEOua9lD8CSIWciFi4mOr9vmmmBaX1Grk2isBRuopLZMY2p7rJobTto/PPDzndYpAt/VsrOm/9nrBC6yFlUEJOT0TnlwBvabAbvw05LbVsYNRG5L4PLAo5/bTpjoh00LuxWzisUbnmXU118rzl47sDezUilaanV83vfh2VQi5TbWo4QEcdiMzaQYbZKuRExMLlwB0Ntq9Cbo6eAD4FbBtyOkVD+iKttUd03vLmFhEZQSGnlVQ3PTThupCT+RFsw1zI3Qk8P+T0rpDTXU13RkSmtBZwSNOdEJGh1NT06kDaHeZCbiHwnej8+6LzmzTdGRGZlqZXRaS4kNP1DP5yghUMaCRwmAs5qK77Og24LTp/SnT+GU13SEQmdUB0fr2mOyEiQ2nQo3KXh5ziIBoa9kKuZyPgn4BfReePbrozIjKhDYF9m+6EiAylQa+TO3tQDY1KIdezEDg3Ov+56LxrujMisgZNr4qIha0H3N7zBtXQqBVyPScAl0fnN2u6IyKymsOa7oCIDKU3DLi910fn5w2ioVEt5ABeCvw4Ov/spjsiIk/bMjq/S9OdEJHhUa+9LX1H9HS2BvYYREOjXMgBPB/4dnR+46Y7IiJP0/SqiJR0KNDE+/xxg2hk1As5gJ2A/9d0J0TkaSrkRKSkgRRUEzgmOr+OdSMq5CqHReff03QnRASARdH5LZvuhIh0Xz3jdnBDzW8KHGDdiAq5Vf41Or9N050QEUCjciJSxtFAk+dTmm+yUCG3igPOaLoTIgKokBORMpqaVu1ZHJ3f0LKBtS3DgUeBO/r82rWB9amGItc369HUDo3O7xZyWtpQ+yJS2Tc6/4yQ05+a7oiIdFN0PgB7N9yNDYAjgC9bNWBdyF0Wcjp0pk+Kzj8L2BF4CdX88quw72vPB2luPl1EKutS/dtf0nRHRKSzXk87Zh6Pw7CQa8MLXEPI6f6Q049CTh8LOR0IbAWcCiwbQPMHRue3G0A7IsNkJdUIfEmaXhWRuWh6WrVnv+j85lbhgxrlmpOQ013Af4vOf47q/jLLA0PnAX8DfMCwDZFhcy6wnOon4FIOjs6vFXJaXjBTJrco5HR9050QKSE6/wJg56b7UVsbOAY40yK8lSNykwk53Uo13/1j46aOMc4XGSYrgP8BfLNw7qbAnoUzRWQ0tGU0rsesP50q5ABCTo9QXbVxl2EzW0fndzXMFxkmS0JOvwAuAZ4snK3pVRGZjUHfrTqd3aLz21oEd66QAwg53Yv91Kf5IX4iQ6A3GkfI6SHgR4XzVciJyIxE5/cA2ngurElx2clCrvZl4DeG+fsYZosMi3Pr0biebxXO//Po/A6FM0VkuLVtWrXHpF+dLeRCTiuBzxk2sUd0vrN/PiID8PRo3Bil18mBRuVEpE/R+d7Ggjba3mLZVtcLlQsMsxcAJvPZIkPi3JDTL8d+IOT0W+CXk3z9bKmQE5F+7Q/4pjsxheLTq50u5EJONwF3Gjaxk2G2SJdNNBrXU3pUbvfo/GaFM0VkOLV1WrXn2NKzfZ0u5GpXGWZvb5gt0mXnjB+NG6P0Orn5wCGFM0VkyETnFwCLm+7HNBYC+5YMHIZC7ueG2c8zzBbpqqlG4wCWAn8s3KamV0VkOkdQLYtqu6KjhsNQyP3OMFuFnMiazqmXNUwo5LQCuKhwm/tH59crnCkiw6Xt06o9R0Xn1y8VNgyF3B2G2W1eMCnShOlG43pKT68uAF5VOFNEhkS9jvbVTfejTxtRcLnIMBRy9xtmP8swW6SLzp5qNG6M7wCPF25b06siMpljKH9//B8K541VbPRwGAq5Bw2zNzHMFumafkfjCDk9CvywcPuHRefnFc4UkeFgMa36auAhg1yAg6Pzm5QIGoZC7gnD7GJz2CJD4OyQ069m8PWljyFZCOgOZBFZTXR+G2D3wrFXhZxupvwykZ71gKNLBKmQm9q6htkiXfOpGX69xTdATa+KyHgWo3Hn1L8uMcjuKdLvYSjkVhpmz9c1XSJPe3QmXxxyugO4rnAfVMiJyHgWl9GfW//6HeBPBvkAr4zObznXEBUp09OfkcjslR6V2yk6v1XhTBHpqOj8IuAFhWN/GnK6DSDktIzyxyn1zAeOLREiImKl9Do50KiciKxiOa3a0+rpVRVyImLpWsrfh6xCTkSolz7NeURrnJWsmlbtuYQZLi2ZgZ2j8y+cS4AKORExE3JaCVxYOHbv6PxGhTNFpHv2AULhzKUhp9XOjws5PUZVzFmZ06icCjkRsVZ6enVd4MDCmSLSPYOYVu2xnF6d02YNFXIiYu1S4LHCmZpeFRlh9d3LRxaOnWhateciYFnh9nq2js7vMdsnq5ATEVP1rq/vFY49ODpf+joeEemOQyh/+9KVIac40SdCTo9QHUViZdajiyrkRGQQSh9D8kxgr8KZItIdg5xW7bGcXj1mtj+cqpATkUG4kPKHd2t6VWQERec3phqRK2kF0xdq38TuNikPHDCbJ6qQk7Z5qukONOjJpjtgJeR0D/CzwrEq5ERG09FUd5WWdEXIacqjkkJOD1N+mchYsxplVCEnbWOxmHSdjmRmg8w2Kb17ddu5nr8kIp1kcSXXdNOqPZbTq4uj8wtm+iQVctI2FsWMxZljGxtkWu2IaovS6+RAo3IiIyU6v5Dq/LiS+plW7bkAu9mTDYAjZvqkYSjkSg+vjrfcOF9WN8qF3FCPyIWcbgR+XzhWhZzIaHk95WuXH4Wc7u7nC0NODwA/KNz+WDOeXlUhN7Vl9cn0MjjJILP0yd9WmX80yGyb0qNyL4/Ob144U0Taq4ndquNZTq++Ojq/2UyeMAyF3KaG2cM+1dVGE57hM0e7dCTT4rW3Tel1cvOBQwtnikgLRed3ABYVjl0OfH2Gzzkfu415awOvm8kThqGQe45h9lBPdbXUHQaZuxpkWhRyFq+9bS4HHi6cqelVkdFgMRr3n/Wu+r6FnO6j+l5mZUabOYahkNvOMLv0G45M7zaDzEXR+T8rFRad3xbYuVTeGLcbZLZKyOlJyp+O/uro/PqFM0WkfZrcrTqe5fTq7jN5zxqGQq70MOtYozDV1Ta/oPwGk3nA8QXz3lxnlrSc6rWPgtLTqxsA+xXOFJEWic7vDhT7gbw2m2nVnvOodrta6btoHYZCzvKaHhVyAxZyysAtBtEnRufnPA1fb31/Z4H+jPer+k7SUXAx5Yt1Ta+KDDeLadXLQk6z2mQWcroX+FHh/ozV9+vtdCEXnX8psKVhE6OwZqmNrjPI3AT4bHR+1iNp9XM/S/mLmsHmNbdSyOl+4IrCsYfO5e9WRNqrvoP0GIPos+f4fMvp1R2i832txe50IQe8zTj/VuN8mdgPjXIPA744m4uJ6+d8CbsdkpcZ5bZV6WNIngO8tHCmiLTD/sCMjuTow1NU06NzcR7l75Aeq69Ruc4WcvU25DcZNzMyoyQt823D7DcCl0XnX97vE6Lzu1EVWv/FqlPYvuY2Kr1ODjS9KjKsLDY5/KDefTpr9d2sPynUn4kcG52ftk6b8chEG9R3kZ2FzX2XPU8wOovPWyXkdEd0/ufAi4ya2BNYGp2/DLiEahv5Xaw6jNhTjfDsDRxE+etgxrsx5DRS6zFDTrdE528Bnl8w9nDgnwrmiSyOzrflUPjNQk4WB6a3WnR+VtdW9WG2u1XHWwLsUShrvN51ZFPeJNG5EbnofKBaYGi5WxXgFyGnJ4zbkMnNde1CP/YBTgWWUh178mj9uK3+2KnYF3EwmNfaRqVH5V4cnd+6cKaINOsIYMYXyU/jSapDfUtYQsPTq50ZkavPiXor8I/AFgNo8tIBtFHKVdH5pvsw1n8NOX1mjhlfAP4FWGvu3Wm15VSvdRR9C3hv4czDgTMKZ4pIcyx2q15ab7qas5DTH6LzVwEvK5E3gaOi8+8IOT0+2Re0spCrh1KfRXX91i6smuIa5J2KFw+wLRkn5BSj85cw/NcvXVyvsxhFVwD3U/1bL0WFnMiQiM57qo0OpZWaVu1Zgl0htzHV++Ck591ZF3KHtGh9wUw8DPy46U4IpzL8hdypTXegKSGn5dH5iym7ieSV0fmNQ04PFcwUkWYcQ/k65UngG4UzlwCnFc4c6w1MUch1bo3cgHyjvkpIGhRy+jHlr3Nqk0tCTqXPU+ua0seQrEM1ei8i3Wcxrfq9kNMDJQNDTr8Dri2ZOc4h0flNJvukCrmJfbbpDsjTTsb2GpSmrEA7LKE6dqX0D006hkSk46Lz22CzG7T0tGqP5eHA6wFHTfZJFXJrujHkdGXTnZBKyOka4BNN98PAx0JOlj/BdULI6WGq419KOmg2hz6LSKtYnB33BOWnVXssCzmYYnRShdyaPt50B2QNJ2Nz/2pTbkajcWOVPoZkE+CVhTNFZLAsCrnvWq2fDTn9GrjBIru2d3382hpUyK3uJuCLTXdCVhdyysCxVGe8dd2jwLEhp2VNd6RFSq+TA02vinRWdH5n4IUG0VbTqj2Wo3Lzqd4HJ/yErPKPIaflTXdC1hRyuo5qaLnL6+VWAMeFnK5vuiNtEnL6PXBj4VgVciLdZbHJ4XHgAoPcsRqZXlUht8olIadvNN0JmVzI6QLgJGxP0bayEjipfg2yptKjcttE562ueBMRI/XdohOOPM3Rd+o1uWZCTjcBvzRsYlF0/gXjP6hCrnIfcELTnZDphZw+RfV31aWR0+XAX9d9l4mVXicHGpUT6aK9gS0Ncq2nVXsmPe+tkDVG5bSzq/LWkNNdTXdC+hNy+kJ0/n6q9YwbN92faTwEvCnkZFGoDJOfAfdQ9vq9w4H/Odsn1+sY55Xrjoj0wWJadRk2PyxOZAnwz4b5b2DcZjmNyMHJIafzmu6EzEw9RbkI+GnTfZnCUmBnFXHTCzmtBC4sHPuy6PyzC2eKiJHo/JTnpc3Bt0NOfzLIXUPI6QZsT1nYJjq/2vl6o17IfSbkNOuf2KVZ9Wnae1FdvN6mK5kepOrTK+qF/NKf0uvk5jH8V7yJDJODqY4PKm1Q06o91tOrqx3NMspTq58G3tV0J2RuQk5PAR+Jzn8R+BDw18AGDXXnMeDzwH8POaWG+vC0kNPxwPENd6Nv9SirpjL71LW/X5E+WEyrZmyOOJrKEuAfDPNfF51/d/3+N7IjcieHnN4RcuryURYyRsgphZxOpFok+z7gNwNs/ta6zS1DTie2oYgTEemS6PzGwCEG0ZeEnB4xyJ1UfWvPbw2b8MD+vd+M2ohcotrYcH7THREb9WXIpwOnR+f/AlhM9c1hEbBuoWaeAK4DLgIuqNdEiIjI7B0FrG+QO+hp1Z6vU/2Ab+U44GIYrULuIuCEkNM9TXdEBqMusG4ATonOrwvsBOwKbAdsVT+2oJqKdfUDqqH4TDVVeg9we/24FbgauCHk9MTgXomITCfkdDWamu8yi2nVxyi/iapfS7At5BZH5xeEnB4dhULu51RTqdo5OMLqwuuq+iEiIi0RnV8I7GMQfXHIqZGrHUNOP4vO3041YGBhAdWM01nDvEbuWuBNwE4q4kRERFrrWGzW7Dc1rdozkMOB50Xn3wL8u3Fjg3I/1R/cv9XD7CIiItJi0flrgF0Kxz4KbB5yeqxwbt/q896uMGziKWBh16dWM3A9cClwCbBUO1FFRES6ITq/A+WLOICLmiziaj8BIhCM8tcGjmlrIbecqkhbVv/6INUfRu9xC9WuwZtDTl26c1NERERWsdjkAM1PqxJyWhmdPw840bCZ4/4/RKrB4sLYIkwAAAAASUVORK5CYII="); }

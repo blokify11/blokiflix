@@ -1,0 +1,28 @@
+/* ═══ Bewerten: drei Knöpfe, doppelter Daumen ═══ */
+.lb-2 { position: relative; display: inline-block; vertical-align: middle; line-height: 1; margin: 2px 3px 0 0; }
+.lb-2 .material-icons { display: block; }
+.lb-2 .material-icons + .material-icons { position: absolute; left: .24em; top: -.17em; }
+.lb-2 .material-icons:first-child { position: relative; z-index: 1; text-shadow: 1.5px -1.5px 0 var(--lbg, #242424), 2px 0 0 var(--lbg, #242424), 0 -2px 0 var(--lbg, #242424); }
+.lb-2 .material-icons + .material-icons { z-index: 0; }
+#bf-d .knoepfe .k-nicht, #bf-d .knoepfe .bf-rund.k-nicht { display: none; }
+#bf-d .knoepfe .bf-rund.an .lb-2, .bf-rund.lb-d.an .lb-2 { --lbg: #fff; }
+.bf-rund.lb-d.an { background: #fff; border-color: #fff; color: #000; }
+#bf-d .aktionen .lb-2 { --lbg: #181818; font-size: 26px; }
+#bf-d .aktionen .lb-2 .material-icons { font-size: 1em; }
+#bf-d .aktionen .k-mag.an .lb-2 .material-icons { color: #e50914; }
+#bf-lbp { position: fixed; z-index: 1350; display: flex; gap: 4px; padding: 6px 10px; background: #232323; border-radius: 40px; box-shadow: 0 8px 28px rgba(0, 0, 0, .75); color: #fff; animation: bf-lbauf .14s ease; }
+@keyframes bf-lbauf { from { opacity: 0; transform: scale(.7); } }
+#bf-lbp button { position: relative; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 0; border-radius: 50%; background: none; color: #fff; padding: 0; cursor: pointer; font: inherit; }
+#bf-lbp i { font-style: normal; display: flex; --lbg: #232323; }
+#bf-lbp i .material-icons { font-size: 24px; }
+#bf-lbp button:hover, #bf-lbp button:focus-visible { background: #404040; outline: none; }
+#bf-lbp button:hover i, #bf-lbp button:focus-visible i { --lbg: #404040; }
+#bf-lbp button.an { background: #fff; color: #000; }
+#bf-lbp button.an i { --lbg: #fff; }
+#bf-lbp button > span { position: absolute; bottom: calc(100% + 12px); left: 50%; transform: translateX(-50%); white-space: nowrap; background: #e6e6e6; color: #000; font-size: 14px; font-weight: 700; border-radius: 4px; padding: 5px 10px; opacity: 0; pointer-events: none; }
+#bf-lbp button:hover > span, #bf-lbp button:focus-visible > span { opacity: 1; }
+@media (hover: hover) and (min-width: 900px) { .bf-sr .bf-sk.lb-halt { transform: scale(1.24); z-index: 5; } .bf-sr .bf-sk.lb-halt .hu { opacity: 1; visibility: visible; transition: none; } .bf-sr .bf-sk.lb-halt .b { border-radius: 8px 8px 0 0; } }
+#bf-lbp.handy { gap: 2px; padding: 10px 8px; border-radius: 14px; }
+#bf-lbp.handy button { width: 104px; height: auto; flex-direction: column; gap: 8px; border-radius: 10px; padding: 8px 2px; }
+#bf-lbp.handy button > span { position: static; transform: none; opacity: 1; background: none; color: inherit; font-size: 12px; font-weight: 600; padding: 0; }
+#bf-lbp.handy i .material-icons { font-size: 28px; }

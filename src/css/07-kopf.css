@@ -1,0 +1,29 @@
+/* PC-Kopfzeile: links Profil, rechts nur das B. Übertragen und Gruppe stehen im Profilmenü, der Mehr-Knopf von Jellyfin Enhanced ist weg */
+.MuiAppBar-root .je-header-launcher { display: none !important; }
+@media (min-width: 900px) {
+  html:not(.layout-tv).bf-js .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a:first-child img { height: 40px !important; width: auto !important; content: normal !important; }
+  html:not(.layout-tv):not(.layout-mobile).bf-js .MuiAppBar-root > .MuiToolbar-root:first-child > .je-header-actions-host, html:not(.layout-tv):not(.layout-mobile).bf-js .MuiAppBar-root > .MuiToolbar-root:first-child > .MuiBox-root:not(:last-child) { position: absolute !important; left: var(--bf-gutter); top: 50%; padding: 0 !important; visibility: hidden !important; pointer-events: none; }
+  html:not(.layout-tv).bf-js .MuiAppBar-root > .MuiToolbar-root:first-child::after { content: ""; order: 3; flex: 0 0 250px; }
+}
+@media (min-width: 900px) and (max-width: 1450px) { html:not(.layout-tv).bf-js .MuiAppBar-root > .MuiToolbar-root:first-child::after { flex-basis: 70px; } }
+.bf-pm .material-icons { font-size: 24px; } .bf-pm { cursor: pointer; }
+/* Menüs aus dem Profilmenü dort öffnen, wo das Profil ist */
+#app-user-menu .bf-pm .material-icons { color: inherit; }
+@media (min-width: 900px) { html:not(.layout-tv).bf-js .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a:first-child { min-width: 0 !important; } html:not(.layout-tv).bf-js .MuiAppBar-root .MuiToolbar-root > .MuiStack-root > a:first-child .MuiButton-startIcon { margin: 0 !important; } }
+html:not(.layout-tv) .MuiAppBar-root .MuiStack-root > a.bf-weg { display: none !important; }
+/* Handy: kein Seitenmenü mehr (außer in der Verwaltung) */
+@media (max-width: 899px) { html:not(.layout-tv).bf-js:not(.bf-verwaltung) .MuiDrawer-root, html:not(.layout-tv).bf-js:not(.bf-verwaltung) .MuiAppBar-root button:has(> [data-testid="MenuIcon"]), html:not(.layout-tv).bf-js:not(.bf-verwaltung) .PrivateSwipeArea-root { display: none !important; } }
+/* Profilmenü */
+html:not(.layout-tv).bf-js #app-user-menu .MuiMenu-paper { background: rgba(0, 0, 0, .92) !important; border: 1px solid rgba(255, 255, 255, .15); border-radius: 0 !important; box-shadow: none !important; overflow: visible; margin-top: 14px; min-width: 232px; }
+html:not(.layout-tv).bf-js #app-user-menu .MuiMenu-paper::before { content: ''; position: absolute; left: 36px; top: -8px; border: solid transparent; border-width: 0 7px 7px; border-bottom-color: #e5e5e5; }
+html:not(.layout-tv).bf-js #app-user-menu [role="menu"] { display: flex; flex-direction: column; padding: 10px 0 0 !important; max-height: calc(100vh - 100px); overflow-y: auto; opacity: 0; } html:not(.layout-tv).bf-js #app-user-menu [role="menu"].bf-fertig { opacity: 1; }
+html:not(.layout-tv).bf-js #app-user-menu hr, html:not(.layout-tv).bf-js #app-user-menu .bf-pweg { display: none !important; }
+html:not(.layout-tv).bf-js #app-user-menu [role="menuitem"] { min-height: 0 !important; padding: 7px 14px !important; background: none !important; color: #e5e5e5; font-size: 14px; }
+html:not(.layout-tv).bf-js #app-user-menu .MuiListItemIcon-root { min-width: 0 !important; width: 32px; margin-right: 12px; justify-content: center; color: #b3b3b3; } html:not(.layout-tv).bf-js #app-user-menu .MuiListItemIcon-root > * { font-size: 24px !important; margin: 0 !important; }
+html:not(.layout-tv).bf-js #app-user-menu .MuiListItemText-root { margin: 0 !important; } html:not(.layout-tv).bf-js #app-user-menu .MuiListItemText-root span { font-size: 14px !important; line-height: 1.4; }
+html:not(.layout-tv).bf-js #app-user-menu [role="menuitem"]:hover .MuiListItemText-root span, html:not(.layout-tv).bf-js #app-user-menu [role="menuitem"].Mui-focusVisible .MuiListItemText-root span, html:not(.layout-tv).bf-js #app-user-menu .bf-pkopf:hover b { text-decoration: underline; }
+html:not(.layout-tv).bf-js #app-user-menu [role="menuitem"]:hover .MuiListItemIcon-root { color: #fff; }
+html:not(.layout-tv).bf-js #app-user-menu .bf-pkopf { padding-bottom: 9px !important; } #app-user-menu .bf-pkopf b { font-size: 14px; font-weight: 600; } #app-user-menu .bf-pbild { flex: none; width: 32px; height: 32px; margin-right: 12px; border-radius: 4px; overflow: hidden; } #app-user-menu .bf-pbild > * { display: flex !important; align-items: center; justify-content: center; width: 32px !important; height: 32px !important; margin: 0 !important; border-radius: 4px !important; font-size: 17px !important; object-fit: cover; }
+#app-user-menu .bf-pbild .av { background: #b20710 center / cover no-repeat; color: #fff; font-style: normal; font-weight: 700; }
+html:not(.layout-tv).bf-js #app-user-menu .bf-pstrich { margin-top: 8px !important; border-top: 1px solid rgba(255, 255, 255, .22) !important; padding-top: 14px !important; }
+html:not(.layout-tv).bf-js #app-user-menu .bf-pab { justify-content: center; padding: 13px 14px !important; } html:not(.layout-tv).bf-js #app-user-menu .bf-pab .MuiListItemIcon-root { display: none; } html:not(.layout-tv).bf-js #app-user-menu .bf-pab .MuiListItemText-root { flex: none; }
