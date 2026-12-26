@@ -180,6 +180,8 @@ Aufbau und Verhalten sind von Netflix inspiriert, deshalb finden sich die meiste
 
 ## Installation
 
+Soll eine KI das für dich machen? Zeig ihr die Datei [AGENTS.md](AGENTS.md).
+
 ### Docker (linuxserver/jellyfin)
 
 ```sh

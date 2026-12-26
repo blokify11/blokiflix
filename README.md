@@ -180,6 +180,8 @@ The layout and the way things behave are inspired by Netflix, so most people wil
 
 ## Install
 
+Want an AI assistant to do it? Point it to [AGENTS.md](AGENTS.md).
+
 ### Docker (linuxserver/jellyfin)
 
 ```sh
