@@ -26,7 +26,7 @@ Everything else may be changed: colours, texts, layout, features. Help with that
 
 ## Install
 
-Needs Jellyfin **12.1** (tested with 12.1.0) and access to the server. First find out how Jellyfin runs, then use one of the two ways.
+Needs Jellyfin **12.1 to 12.4** (tested with 12.1.0 and 12.4.0) and access to the server. First find out how Jellyfin runs, then use one of the two ways.
 
 Before you change anything: show the person what you are going to change, keep all their other settings, and ask before you recreate or restart Jellyfin, because it interrupts everyone who is watching.
 

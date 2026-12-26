@@ -174,7 +174,7 @@ Aufbau und Verhalten sind von Netflix inspiriert, deshalb finden sich die meiste
 
 ## Voraussetzungen
 
-- Jellyfin **12.1** (getestet mit 12.1.0). Andere Versionen gehen vielleicht, sind aber nicht getestet.
+- Jellyfin **12.1 bis 12.4** (getestet mit 12.1.0 und 12.4.0). Andere Versionen gehen vielleicht, sind aber nicht getestet.
 - Schreibzugriff auf den Ordner von Jellyfin Web auf dem Server.
 - Fernseher-Browser ab etwa 2018. Ältere behalten einfach das normale Jellyfin-Aussehen.
 

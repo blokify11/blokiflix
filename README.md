@@ -174,7 +174,7 @@ The layout and the way things behave are inspired by Netflix, so most people wil
 
 ## Requirements
 
-- Jellyfin **12.1** (tested with 12.1.0). Other versions may work, but are untested.
+- Jellyfin **12.1 to 12.4** (tested with 12.1.0 and 12.4.0). Other versions may work, but are untested.
 - Write access to the folder of Jellyfin Web on the server.
 - TV browsers from about 2018 on. Older ones simply keep the normal Jellyfin look.
 
