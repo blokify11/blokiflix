@@ -1,6 +1,8 @@
 # Blokiflix
 
-A complete streaming-style interface for [Jellyfin](https://jellyfin.org) Web: PC, phone and TV. Just one script and one stylesheet, no build tools, no tracking.
+**A Netflix-inspired theme for [Jellyfin](https://jellyfin.org) Web, for PC, phone and TV.** Not just new colours: home page, title windows, player, search and settings are rebuilt in the style of Netflix. One script and one stylesheet, no build tools, no tracking.
+
+Created by **[blokify11](https://github.com/blokify11)**.
 
 **[Deutsche Anleitung weiter unten](#deutsch)**
 
@@ -21,7 +23,7 @@ A complete streaming-style interface for [Jellyfin](https://jellyfin.org) Web: P
 - A separate TV layout for remote controls and a phone layout with a bottom bar
 - Settings reduced to what viewers actually need
 
-**Language:** the interface is written in German and includes an Italian translation (used when Jellyfin is set to Italian). There is no English translation yet; help is welcome, see [Translating](#translating).
+**Languages:** English, German and Italian. Blokiflix follows the display language of the Jellyfin account; every other language gets English. More are welcome, see [Translating](#translating).
 
 ## Requirements
 
@@ -96,13 +98,19 @@ Edit the files in `src/`, then run `python3 build.py`. It joins them into `dist/
 
 ### Translating
 
-`src/sprachen/it.json` maps German texts to Italian: `w` holds whole texts, `m` holds patterns with placeholders. A second language needs such a file and a small change in `src/js/sprache.js`.
+The code contains the German texts. Each file in `src/sprachen/` translates them into one language: `w` holds whole texts, `m` holds patterns with placeholders.
+
+1. Copy `en.json` to `<language code>.json`, for example `fr.json`, and translate the right-hand side. Keep `$1` and `{1}`.
+2. Run `python3 build.py`. The new language is picked up by itself.
+3. A few texts live elsewhere: `AM_TEXT` in `src/js/anmelden.js`, `EI_TEXT` in `src/js/einst.js`, `GR_TEXT` in `src/js/gruss.js`, the calls of `spW(…)` and the `data-bfl` rules in the stylesheets. Without a translation they appear in English.
 
 ---
 
 ## Deutsch
 
-Eine komplette Oberfläche im Streaming-Stil für Jellyfin Web, für PC, Handy und Fernseher. Nur ein Skript und eine Design-Datei.
+**Ein von Netflix inspiriertes Design für Jellyfin Web, für PC, Handy und Fernseher.** Nicht nur andere Farben: Startseite, Titelfenster, Player, Suche und Einstellungen sind im Stil von Netflix neu gebaut. Nur ein Skript und eine Design-Datei. Gemacht von **[blokify11](https://github.com/blokify11)**.
+
+**Sprachen:** Deutsch, Englisch und Italienisch, je nach Anzeigesprache des Jellyfin-Kontos.
 
 **Voraussetzung:** Jellyfin **12.1** (geprüft mit 12.1.0) und Schreibzugriff auf den Ordner von Jellyfin Web.
 
@@ -134,8 +142,18 @@ Keines davon ist nötig. Ist eines installiert, stellt sich Blokiflix von selbst
 
 ---
 
-## License
+## Credits and license
 
-[GPL-2.0-or-later](LICENSE), like Jellyfin Web. Blokiflix is an independent project and is not affiliated with or endorsed by Jellyfin or any streaming service. It contains no films, no series and no access to any.
+Blokiflix is made by **[blokify11](https://github.com/blokify11)**. Copyright © 2026 blokify11. License: [GPL-2.0-or-later](LICENSE), like Jellyfin Web. In short:
+
+- You may use, change and share Blokiflix for free.
+- If you pass it on, changed or not, keep the copyright notices, say what you changed, and share the complete source code under the same license.
+- There is no warranty.
+
+The line "created by blokify11" in the settings and menus is the copyright notice of the interface. Please leave it in, also in your own version.
+
+**Kurz auf Deutsch:** Benutzen, ändern und weitergeben ist erlaubt. Wer es weitergibt, lässt die Hinweise auf blokify11 stehen, nennt seine Änderungen und gibt den Quelltext unter derselben Lizenz weiter.
+
+Blokiflix is an independent fan project. It is not affiliated with or endorsed by Netflix or Jellyfin; Netflix is a trademark of Netflix, Inc. Blokiflix contains no material from Netflix, no films, no series and no access to any.
 
 The screenshots show the [Blender open movies](https://studio.blender.org/films/) (© Blender Foundation, [CC BY](https://creativecommons.org/licenses/by/4.0/)); their pictures and texts were loaded by Jellyfin from TMDB.

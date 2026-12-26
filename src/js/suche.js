@@ -94,7 +94,7 @@
       function lege() {
         if (l.length || !gilt()) { return; } var eigen = o.genre.firstChild || o.mit.firstChild;
         S.e.insertBefore(o.wunsch, eigen ? o.aehnlich : o.titel.nextSibling);
-        o.titel.innerHTML = eigen ? '' : wz === null ? '<div class="nix kurz"><p>Einen Moment …</p></div>' : wz ? '<div class="nix kurz"><p>„' + esc(t) + '“ gibt es hier noch nicht. Du kannst es gleich anfragen:</p></div>' : '<div class="nix"><p>Zu „' + esc(t) + '“ gibt es hier keinen Film und keine Serie.</p><ul><li>Prüfe die Schreibweise</li><li>Suche nach einer Schauspielerin oder einem Schauspieler</li><li>Suche nach einem Genre, zum Beispiel Komödien oder Thriller</li></ul></div>';
+        o.titel.innerHTML = eigen ? '' : wz === null ? '<div class="nix kurz"><p>Einen Moment …</p></div>' : '<div class="nix"><p>Zu „' + esc(t) + '“ gibt es hier keinen Film und keine Serie.</p><ul><li>Prüfe die Schreibweise</li><li>Suche nach einer Schauspielerin oder einem Schauspieler</li><li>Suche nach einem Genre, zum Beispiel Komödien oder Thriller</li></ul></div>';
       }
       if (t.length < 2) { wz = 0; lege(); return; }
       lege();
@@ -112,7 +112,7 @@
       }).then(null, function () { if (gilt()) { nah(); } }); }
       hole({ searchTerm: t, IncludeItemTypes: 'LiveTvChannel,LiveTvProgram', Limit: 40, Fields: 'ChannelInfo' }).then(function (x) {
         var da = {}; x = x.filter(function (i) { return suRang(i.Name, t) < 3; }).sort(function (a, b) { return a.StartDate ? b.StartDate ? new Date(a.StartDate) - new Date(b.StartDate) : 1 : b.StartDate ? -1 : 0; }).filter(function (i) { var k = i.Name + (i.StartDate ? '' : i.Id); if (da[k]) { return false; } da[k] = 1; return true; }).slice(0, 9); if (!gilt() || !x.length) { return; } var d = el('<div class="tvl"></div>');
-        x.forEach(function (i) { var s = i.StartDate && new Date(i.StartDate), z = i.Type === 'TvChannel' || !s ? 'Sender' + (i.ChannelNumber ? ' ' + i.ChannelNumber : '') : (s < Date.now() ? 'Läuft gerade' : s.toLocaleDateString('de-DE', { weekday: 'short', day: 'numeric', month: 'numeric' }) + ', ' + s.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + ' Uhr') + (i.ChannelName ? ' · ' + i.ChannelName : ''); d.appendChild(el('<a href="' + esc(link(i)) + '">' + icon('live_tv') + '<span><b>' + esc(i.Name) + '</b><small>' + esc(z) + '</small></span></a>')); });
+        x.forEach(function (i) { var s = i.StartDate && new Date(i.StartDate), z = i.Type === 'TvChannel' || !s ? 'Sender' + (i.ChannelNumber ? ' ' + i.ChannelNumber : '') : (s < Date.now() ? 'Läuft gerade' : s.toLocaleDateString(spOrt(), { weekday: 'short', day: 'numeric', month: spAn ? 'short' : 'numeric' }) + ', ' + s.toLocaleTimeString(spOrt(), { hour: '2-digit', minute: '2-digit' }) + (spAn ? '' : ' Uhr')) + (i.ChannelName ? ' · ' + i.ChannelName : ''); d.appendChild(el('<a href="' + esc(link(i)) + '">' + icon('live_tv') + '<span><b>' + esc(i.Name) + '</b><small>' + esc(z) + '</small></span></a>')); });
         o.tv.appendChild(suAbs('Im Fernsehen', d));
       }, function () {});
       wz = 0; lege();

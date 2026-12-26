@@ -1,3 +1,5 @@
+/*! Blokiflix – Netflix-inspired interface for Jellyfin Web. Copyright (C) 2026 blokify11, https://github.com/blokify11/blokiflix
+   License: GPL-2.0-or-later. Please keep this notice. Built from src/ with build.py. */
 /* ═══ Zwei-Faktor-Seiten (Plugin Jellyfin Security): reine Gestaltung ueber body.tfa-page.
    Greift nur, wenn im Plugin "Custom CSS auf den Plugin-Seiten anwenden" eingeschaltet ist; sonst ohne Wirkung. ═══ */
 html:not(.layout-tv) body.tfa-page:not(:where(.tfa-page-password-reset)) { font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif !important; color: #fff; -webkit-font-smoothing: antialiased; }

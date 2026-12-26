@@ -28,6 +28,7 @@
     }
     var ic = vor.querySelector('.MuiListItemIcon-root'), tx = vor.querySelector('.MuiListItemText-root'), sp = tx && tx.firstElementChild, u = exNutzer;
     punkt('<span class="bf-pbild">' + mBild(u, 96) + '</span><b>' + esc(u.Name) + '</b>', 'bf-pkopf', 1, function () { location.hash = '#/userprofile?userId=' + u.Id; });
+    punkt('<span>Blokiflix ' + spW('von', 'di', 'by') + ' <b>blokify11</b></span>', 'bf-pvon', 99, function () { window.open(BF_REPO, '_blank', 'noopener'); });
     extras().concat([['GroupsIcon', 'Zusammen schauen', 'groups'], ['CastIcon', 'Auf Gerät übertragen', 'cast']]).forEach(function (x, n) {
       if (x[2] === 'groups' ? !gpDarf() : !x[3] && x[2] !== 'cast' && !urBar(x[0])) { return; }
       punkt('<div class="' + (ic ? ic.className : '') + '">' + icon(x[2]) + '</div><div class="' + (tx ? tx.className : '') + '"><span class="' + (sp ? sp.className : '') + '">' + x[1] + '</span></div>', '', 10 + n, function () {

@@ -8,7 +8,7 @@
     m = grMerker(); if (!m) { return; } if (Date.now() - m > 6e5) { grMerker(0); return; }
     id = A && A.getCurrentUserId(); if (!id || !(A.accessToken && A.accessToken()) || !/^#\/home/.test(location.hash) || !document.body) { return; }
     grMerker(0); grLaeuft = true;
-    var t = GR_TEXT[(spAn ? 'it' : H.lang || navigator.language || 'de').slice(0, 2).toLowerCase()] || GR_TEXT.en, ab = Date.now(), zu = false, d = el('<div id="bf-gw" role="status"><div class="gl"></div><div class="in"><div class="lo"><i></i></div><div class="wer"></div></div></div>');
+    var t = GR_TEXT[spCode] || GR_TEXT.en, ab = Date.now(), zu = false, d = el('<div id="bf-gw" role="status"><div class="gl"></div><div class="in"><div class="lo"><i></i></div><div class="wer"></div></div></div>');
     function ende() { if (zu) { return; } zu = true; d.classList.add('aus'); setTimeout(function () { if (d.parentNode) { d.parentNode.removeChild(d); } H.classList.remove('bf-gruss'); grLaeuft = false; }, 650); }
     document.body.appendChild(d); H.classList.add('bf-gruss'); d.onclick = ende;
     A.getCurrentUser().then(function (u) { var w = d.querySelector('.wer'); w.innerHTML = mBild(u, 240) + '<b>' + esc(t.replace('%', u.Name)) + '</b>'; w.classList.add('da'); }, function () {});

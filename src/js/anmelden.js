@@ -22,7 +22,7 @@
     var o = p.offsetParent, z = art === 'login' && f.querySelector('.btnCancel'), k = o ? Math.round(o.getBoundingClientRect().top + (window.pageYOffset || 0)) : 68; if (k !== amKopf) { amKopf = k; H.style.setProperty('--bf-kopf', k + 'px'); }
     H.classList.toggle('bf-lzur', !!z && !z.classList.contains('hide')); amFelder(p);
   }
-  function amSprache(x) { return x[(document.documentElement.lang || navigator.language || 'de').slice(0, 2).toLowerCase()] || x.en; }
+  function amSprache(x) { return x[spCode] || x.en; }
   function amBau(p, f) {
     var t = amSprache(AM_TEXT), h = f.querySelector('h1'), s = f.querySelector('button[type="submit"]'), pw = f.querySelector('input[type="password"]'), hi;
     if (!s) { return; } if (h) { h.textContent = t[0]; h.parentNode.parentNode.insertBefore(el('<p class="bf-unter">' + t[1] + '</p>'), h.parentNode.nextSibling); }

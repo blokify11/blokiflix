@@ -11,8 +11,8 @@ def lies(*pfad):
 
 def main():
     os.makedirs(DIST, exist_ok=True)
-    it = json.dumps(json.loads(lies('sprachen', 'it.json')), ensure_ascii=False, separators=(',', ':'))
-    js = lies('js', 'kern.js').replace('  /*@@BAUSTEINE@@*/\n', '\n'.join(lies('js', b + '.js') for b in BAUSTEINE)).replace('@@ITALIENISCH@@', it)
+    sprachen = {f[:-5]: json.loads(lies('sprachen', f)) for f in sorted(os.listdir(os.path.join(SRC, 'sprachen'))) if f.endswith('.json')}
+    js = lies('js', 'kern.js').replace('  /*@@BAUSTEINE@@*/\n', '\n'.join(lies('js', b + '.js') for b in BAUSTEINE)).replace('@@SPRACHEN@@', json.dumps(sprachen, ensure_ascii=False, separators=(',', ':')))
     css = '\n'.join(lies('css', f) for f in sorted(os.listdir(os.path.join(SRC, 'css'))) if f.endswith('.css'))
     for name, text in (('blokiflix.js', js), ('blokiflix.css', css), ('blokiflix-2fa.css', lies('zweifa', 'zweifa.css'))):
         with open(os.path.join(DIST, name), 'w', encoding='utf-8') as f: f.write(text)

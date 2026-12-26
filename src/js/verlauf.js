@@ -8,10 +8,10 @@
   function veMs(s) { var m = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d):(\d\d)/.exec(s || ''); return m ? Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5], +m[6]) : 0; }
   function veTagNr(ms) { var d = new Date(ms); d.setHours(12, 0, 0, 0); return Math.round(d.getTime() / 864e5); }
   function veTag(ms) {
-    var d = new Date(ms), h = new Date(), n = veTagNr(h.getTime()) - veTagNr(ms), it = spAn;
-    if (n <= 0) { return it ? 'Oggi' : 'Heute'; } if (n === 1) { return it ? 'Ieri' : 'Gestern'; }
-    if (n < 7) { return (it ? ['Domenica', 'Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato'] : ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'])[d.getDay()]; }
-    return d.getDate() + (it ? ' ' : '. ') + (it ? ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'] : ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'])[d.getMonth()] + (d.getFullYear() === h.getFullYear() ? '' : ' ' + d.getFullYear());
+    var d = new Date(ms), h = new Date(), n = veTagNr(h.getTime()) - veTagNr(ms);
+    if (n <= 0) { return spW('Heute', 'Oggi', 'Today'); } if (n === 1) { return spW('Gestern', 'Ieri', 'Yesterday'); }
+    if (n < 7) { return spW(['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], ['Domenica', 'Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato'], ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'])[d.getDay()]; }
+    return d.getDate() + (spAn ? ' ' : '. ') + spW(['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'], ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'], ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'])[d.getMonth()] + (d.getFullYear() === h.getFullYear() ? '' : ' ' + d.getFullYear());
   }
   function veUhr(ms) { var d = new Date(ms); return ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
 
@@ -80,7 +80,7 @@
   }
 
   /* ── Zeilen ── */
-  function veEp(i) { var s = i.ParentIndexNumber, f = i.IndexNumber, n = ttFn(i), it = spAn, t = s === 0 ? (it ? 'Speciale' : 'Special') : f == null ? '' : (s == null ? (it ? 'Episodio ' : 'Folge ') + f : (it ? 'Stagione ' : 'Staffel ') + s + (it ? ', episodio ' : ', Folge ') + f); return t && n ? t + ': ' + n : t || n || i.Name; }
+  function veEp(i) { var s = i.ParentIndexNumber, f = i.IndexNumber, n = ttFn(i), t = s === 0 ? spW('Special', 'Speciale', 'Special') : f == null ? '' : (s == null ? spW('Folge ', 'Episodio ', 'Episode ') + f : spW('Staffel ', 'Stagione ', 'Season ') + s + spW(', Folge ', ', episodio ', ', episode ') + f); return t && n ? t + ': ' + n : t || n || i.Name; }
   function veRest(i) { var u = i.UserData || {}; return u.PlaybackPositionTicks && i.RunTimeTicks > u.PlaybackPositionTicks ? { p: Math.max(3, Math.min(100, 100 * u.PlaybackPositionTicks / i.RunTimeTicks)), t: 'noch ' + kurzDauer(i.RunTimeTicks - u.PlaybackPositionTicks) } : null; }
   function veSerienBild(i) { var p = i.ParentBackdropImageTags || []; return i.ParentBackdropItemId && p.length ? bild(i.ParentBackdropItemId, 'Backdrop', p[0], 320) : quer(i, 320); }
   /* Liste aus Titeln, Seriengruppen (zwei oder mehr Folgen am selben Tag) und gerade Gelöschtem, neueste zuerst */
@@ -188,7 +188,7 @@
       if (x.g) { p.push([S.auf[x.gk] ? 'Folgen ausblenden' : 'Folgen anzeigen', function () { veDlgZu(true); veKlapp(S, x); }, '', S.auf[x.gk] ? 'expand_less' : 'expand_more']); p.push(['Serie öffnen', function () { veDlgZu(true); veOeffne({ Id: i.SeriesId, ServerId: i.ServerId, Name: i.SeriesName, Type: 'Series' }); }, '', 'play_arrow']); }
       else { p.push(['Öffnen', function () { veDlgZu(true); veOeffne(i); }, '', 'play_arrow']); }
     }
-    p.push([x.g ? (spAn ? 'Elimina questi ' + x.g.length + ' episodi' : 'Diese ' + x.g.length + ' Folgen löschen') : 'Aus dem Verlauf löschen', function () { veDlgZu(true); veLoesche(S, x.g || [i]); }, '', 'delete']);
+    p.push([x.g ? (spW('Diese ' + x.g.length + ' Folgen löschen', 'Elimina questi ' + x.g.length + ' episodi', 'Remove these ' + x.g.length + ' episodes')) : 'Aus dem Verlauf löschen', function () { veDlgZu(true); veLoesche(S, x.g || [i]); }, '', 'delete']);
     if (serie) { p.push(['Ganze Serie aus dem Verlauf löschen', function () { veSerie(S, x); }, '', 'delete_sweep']); }
     p.push(zu); veFenster(S, x.g || serie ? i.SeriesName || i.Name : i.Name, x.g ? x.g.length + ' Folgen' : serie ? veEp(i) : '', p);
   }

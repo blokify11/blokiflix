@@ -25,7 +25,7 @@
   var eiAlt = '', eiNetz = null, eiNetzLauf = false;
   function eiNetzHolen() { if (eiNetzLauf) { return; } eiNetzLauf = true; api().getEndpointInfo().then(function (r) { eiNetz = !!(r && r.IsInNetwork); }, function () { eiNetz = true; }); }
   /* gewählte Sprache des Kontos (Jellyfin merkt sie sich je Gerät); das lang-Attribut der Seite bleibt nach einem Wechsel manchmal stehen */
-  function eiSprache() { var A = api(), s = ''; try { s = localStorage.getItem((A && A.getCurrentUserId()) + '-language') || ''; } catch (e) {} return (s || H.lang || navigator.language || 'de').slice(0, 2).toLowerCase(); }
+  function eiSprache() { return spCode; }
   function eiT() { return EI_TEXT[eiSprache()] || EI_TEXT.en; }
   function eiAdr(x) { var A = api(); return '#/' + x[1] + '?userId=' + A.getCurrentUserId(); }
   function eiListe() { var s = !!document.querySelector('script[src*="TwoFactorAuth/"]'); return EI_SEITEN.filter(function (x) { return !(x[4] && tv()) && (s || x[0] !== 'tfa'); }); }
@@ -46,7 +46,7 @@
       w.appendChild(el('<section><h2>' + esc(T[g]) + '</h2><div class="k">' + l.map(function (x) { return eiPunkt(x, T, 0); }).join('') + '</div></section>'));
       if (g === 'gucken' && typeof veEinst === 'function') { veEinst(w.lastChild.querySelector('.k')); }
     });
-    return w;
+    w.appendChild(bfVon()); return w;
   }
   function eiFeld(e) { while (e && e.parentNode && !/(^|\s)(selectContainer|checkboxContainer|inputContainer|MuiFormControl-root)(\s|$)/.test(String(e.className))) { e = e.parentNode; } return e && e.classList ? e : null; }
   function eiSetze(e, t) { if (e && t && e.textContent !== t) { e.textContent = t; } }

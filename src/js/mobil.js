@@ -98,7 +98,7 @@
     });
     platz('Weiterschauen', function () { return hole({ IncludeItemTypes: 'Movie,Episode', Filters: 'IsResumable', SortBy: 'DatePlayed', SortOrder: 'Descending', Limit: 20 }); });
     platz('Meine Liste', function () { return hole({ IncludeItemTypes: 'Movie,Series', Filters: 'IsFavorite', SortBy: 'DateCreated', SortOrder: 'Descending', Limit: 60 }); });
-    var l = el('<div class="wege"></div>'); s.appendChild(l);
+    var l = el('<div class="wege"></div>'); s.appendChild(l); s.appendChild(bfVon());
     function weg(sym, t, ziel) { var a = el('<a href="' + (typeof ziel === 'string' ? esc(ziel) : 'javascript:void 0') + '">' + icon(sym) + '<span>' + esc(t) + '</span>' + icon('chevron_right') + '</a>'); if (typeof ziel === 'function') { a.onclick = function (e) { e.preventDefault(); ziel(); }; } l.appendChild(a); }
     weg('check', 'Meine Liste', '#/home?tab=1');
     Promise.all([A.getUserViews({}, uid).then(null, function () { return {}; }), A.getCurrentUser()]).then(function (r) {

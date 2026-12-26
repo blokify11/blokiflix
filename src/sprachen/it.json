@@ -340,6 +340,7 @@
   "Gemeinsam ansehen": "Guarda insieme",
   "Oder etwas anderes aussuchen:": "Oppure scegli qualcos'altro:",
   "Gerade schaut niemand gemeinsam.": "Al momento nessuno guarda insieme.",
+  "Gerade schaut niemand gemeinsam. Starte unten eine Gruppe, die anderen können dann dazukommen.": "Al momento nessuno guarda insieme. Crea un gruppo qui sotto: gli altri potranno unirsi.",
   "Mitschauen": "Unisciti",
   "Wartet, bis alle geladen haben": "In attesa che tutti abbiano caricato",
   "Dabei": "Partecipanti",
@@ -683,10 +684,6 @@
    "Simili a «$1»"
   ],
   [
-   "^„(.+)“ wünschen$",
-   "Richiedi «$1»"
-  ],
-  [
    "^Mit ([A-ZÀ-ÖØ-Þ][^\\s,]*(?: (?:[A-ZÀ-ÖØ-Þ][^\\s,]*|de|del|der|di|da|van|von|le|la)){1,4}), ([A-ZÀ-ÖØ-Þ][^\\s,]*(?: (?:[A-ZÀ-ÖØ-Þ][^\\s,]*|de|del|der|di|da|van|von|le|la)){1,4}) und anderen$",
    "Con $1, $2 e altri"
   ],
@@ -705,34 +702,6 @@
   [
    "^Sender (\\S+)$",
    "Canale $1"
-  ],
-  [
-   "^So\\., (\\d+)\\.(\\d+)\\., (\\d\\d:\\d\\d) Uhr$",
-   "dom $1/$2, $3"
-  ],
-  [
-   "^Mo\\., (\\d+)\\.(\\d+)\\., (\\d\\d:\\d\\d) Uhr$",
-   "lun $1/$2, $3"
-  ],
-  [
-   "^Di\\., (\\d+)\\.(\\d+)\\., (\\d\\d:\\d\\d) Uhr$",
-   "mar $1/$2, $3"
-  ],
-  [
-   "^Mi\\., (\\d+)\\.(\\d+)\\., (\\d\\d:\\d\\d) Uhr$",
-   "mer $1/$2, $3"
-  ],
-  [
-   "^Do\\., (\\d+)\\.(\\d+)\\., (\\d\\d:\\d\\d) Uhr$",
-   "gio $1/$2, $3"
-  ],
-  [
-   "^Fr\\., (\\d+)\\.(\\d+)\\., (\\d\\d:\\d\\d) Uhr$",
-   "ven $1/$2, $3"
-  ],
-  [
-   "^Sa\\., (\\d+)\\.(\\d+)\\., (\\d\\d:\\d\\d) Uhr$",
-   "sab $1/$2, $3"
   ],
   [
    "^(\\d+) Filme$",
@@ -815,14 +784,6 @@
    "$1 di $2"
   ],
   [
-   "^S(\\d+):F(\\d+) wird heruntergeladen$",
-   "Download di S$1:E$2 in corso"
-  ],
-  [
-   "^S(\\d+):F(\\d+) heruntergeladen$",
-   "S$1:E$2 scaricato"
-  ],
-  [
    "^(.+), (\\d+) Prozent$",
    "{1}, $2 per cento"
   ],
@@ -863,60 +824,8 @@
    "{1} – $2"
   ],
   [
-   "^„(.+)“ gibt es jetzt auf Italienisch$",
-   "«$1» ora è disponibile in italiano"
-  ],
-  [
-   "^Wird geladen (\\d+) %$",
-   "In download $1 %"
-  ],
-  [
-   "^(\\d+) Folgen? angefragt$",
-   "Episodi richiesti: $1"
-  ],
-  [
-   "^(\\d+) von (\\d+) da$",
-   "$1 di $2 disponibili"
-  ],
-  [
    "^(.+) auswählen$",
    "Seleziona {1}"
-  ],
-  [
-   "^1 Staffel ausgewählt$",
-   "1 stagione selezionata"
-  ],
-  [
-   "^(\\d+) Staffeln ausgewählt$",
-   "$1 stagioni selezionate"
-  ],
-  [
-   "^1 Folge ausgewählt$",
-   "1 episodio selezionato"
-  ],
-  [
-   "^(\\d+) Folgen ausgewählt$",
-   "$1 episodi selezionati"
-  ],
-  [
-   "^(\\d+ Staffeln?) und (\\d+ Folgen?) ausgewählt$",
-   "Selezionati: {1} e {2}"
-  ],
-  [
-   "^Erscheint erst am (.+)\\. Du kannst ihn trotzdem schon anfragen\\.$",
-   "Esce solo il $1. Puoi già richiederlo."
-  ],
-  [
-   "^(.+) möchte: (.+)$",
-   "Richiesta di $1: {2}"
-  ],
-  [
-   "^(.+) möchte diesen Film$",
-   "$1 vorrebbe questo film"
-  ],
-  [
-   "^(.+) möchte diesen Titel$",
-   "$1 vorrebbe questo titolo"
   ],
   [
    "^Staffel (\\d[\\d ,–]*), Folge (\\d[\\d ,–]*)$",
@@ -929,10 +838,6 @@
   [
    "^1 Folge$",
    "1 episodio"
-  ],
-  [
-   "^„(.+)“ gibt es hier noch nicht\\. Du kannst es gleich anfragen:$",
-   "«$1» qui non c'è ancora. Puoi richiederlo subito:"
   ],
   [
    "^Vor (\\d+) Tagen$",
@@ -971,48 +876,8 @@
    "Notifiche (nuove: $1)"
   ],
   [
-   "^„(.+)“ ist jetzt da$",
-   "«$1» ora è disponibile"
-  ],
-  [
-   "^Anfragen \\((.+)\\)$",
-   "Richiedi ({1})"
-  ],
-  [
    "^(1 Staffel|\\d+ Staffeln), (1 Folge|\\d+ Folgen)$",
    "{1}, {2}"
-  ],
-  [
-   "^1 Folge angefragt$",
-   "1 episodio richiesto"
-  ],
-  [
-   "^(\\d+) Folgen angefragt$",
-   "$1 episodi richiesti"
-  ],
-  [
-   "^Wird gerade geladen \\((\\d+) %\\)\\.$",
-   "Download in corso ($1 %)."
-  ],
-  [
-   "^Erscheint am (\\d\\d\\.\\d\\d\\.\\d{4})\\.$",
-   "Esce il $1."
-  ],
-  [
-   "^Staffeln (\\d[\\d, –]*)$",
-   "Stagioni $1"
-  ],
-  [
-   "^Staffel (\\d+), Folge (\\d[\\d, –]*)$",
-   "Stagione $1, episodio $2"
-  ],
-  [
-   "^((?:Staffel|Staffeln|Folge) .+) da$",
-   "{1}: ora disponibile"
-  ],
-  [
-   "^Freigabe: (.+)$",
-   "Da approvare: $1"
   ],
   [
    "^Kommt am (\\d+)\\. Januar( \\d{4})?$",
@@ -1061,26 +926,6 @@
   [
    "^Kommt am (\\d+)\\. Dezember( \\d{4})?$",
    "In arrivo: $1 dicembre$2"
-  ],
-  [
-   "^Noch etwa (\\d+) Minuten$",
-   "Ancora circa $1 minuti"
-  ],
-  [
-   "^Noch etwa (\\d+) Stunden$",
-   "Ancora circa $1 ore"
-  ],
-  [
-   "^Noch etwa (\\d+) Tage$",
-   "Ancora circa $1 giorni"
-  ],
-  [
-   "^(\\d+) von (\\d+) Folgen da$",
-   "$1 episodi su $2 disponibili"
-  ],
-  [
-   "^„(.+)“ wurde gefunden und wird geladen$",
-   "«$1» è stato trovato e il download è in corso"
   ],
   [
    "^(.+) · Bereit$",
@@ -1263,18 +1108,6 @@
    "Inizia alle $1 su $2"
   ],
   [
-   "^(\\d+) von (\\d+) Folgen auf Italienisch$",
-   "$1 episodi su $2 in italiano"
-  ],
-  [
-   "^Staffel (\\d+) auf Italienisch$",
-   "Stagione $1 in italiano"
-  ],
-  [
-   "^Staffel (\\d+) auf Italienisch \\((\\d+) von (\\d+) Folgen\\)$",
-   "Stagione $1 in italiano ($2 episodi su $3)"
-  ],
-  [
    "^Sender (\\d+)$",
    "Canale $1"
   ],
@@ -1315,22 +1148,6 @@
    "Episodio $1"
   ],
   [
-   "^Dieser Titel ist für (.+) nicht freigegeben\\.$",
-   "Questo titolo non è consentito per $1."
-  ],
-  [
-   "^Das hast du (.+) schon empfohlen\\.$",
-   "L'hai già consigliato a $1."
-  ],
-  [
-   "^Gesendet an (.+)\\.$",
-   "Inviato a $1."
-  ],
-  [
-   "^(.+) empfiehlt$",
-   "Consigliato da $1"
-  ],
-  [
    "^Wiedergabe stoppt in (\\d+) s$",
    "La riproduzione si ferma tra $1 s"
   ],
@@ -1339,104 +1156,12 @@
    "Timer di spegnimento: $1 minuti"
   ],
   [
-   "^(.+) sucht einen Film aus$",
-   "$1 sta scegliendo un film"
-  ],
-  [
-   "^(\\d+) sind dabei$",
-   "$1 partecipano"
-  ],
-  [
-   "^Warte auf (\\d+) andere …$",
-   "In attesa di altri $1 …"
-  ],
-  [
-   "^Warte auf (.+) …$",
-   "In attesa di $1 …"
-  ],
-  [
-   "^(\\d+) von (\\d+) dafür$",
-   "$1 su $2 a favore"
-  ],
-  [
-   "^(.+) schaut den Trailer$",
-   "$1 sta guardando il trailer"
-  ],
-  [
-   "^(.+) startet den Film$",
-   "$1 avvia il film"
-  ],
-  [
-   "^Nur für (.+) sichtbar\\.$",
-   "Visibile solo al gruppo «$1»."
-  ],
-  [
-   "^Nur für (.+)$",
-   "Solo per il gruppo «$1»"
-  ],
-  [
    "^Weil du „(.+)“ gesehen hast$",
    "Perché hai guardato «$1»"
   ],
   [
-   "^(Chrome|Edge|Firefox|Safari|Opera|Browser) auf (Windows|Linux|ChromeOS)$",
-   "$1 su $2"
-  ],
-  [
-   "^(Chrome|Edge|Firefox|Safari|Opera|Browser) auf dem Mac$",
-   "$1 su Mac"
-  ],
-  [
-   "^(Chrome|Edge|Firefox|Safari|Opera)-Browser$",
-   "Browser $1"
-  ],
-  [
-   "^(Samsung|LG)-Fernseher$",
-   "TV $1"
-  ],
-  [
    "^(Moonfin|Swiftly Player)-App$",
    "App $1"
-  ],
-  [
-   "^Zuletzt aktiv: heute (.+)$",
-   "Ultima attività: oggi $1"
-  ],
-  [
-   "^Zuletzt aktiv: gestern (.+)$",
-   "Ultima attività: ieri $1"
-  ],
-  [
-   "^Zuletzt aktiv: (\\d.+)$",
-   "Ultima attività: $1"
-  ],
-  [
-   "^(\\d+) ältere Anmeldungen$",
-   "$1 accessi precedenti"
-  ],
-  [
-   "^(\\d+) Anmeldungen beendet$",
-   "$1 accessi terminati"
-  ],
-  [
-   "^„(.+)“ abmelden\\?$",
-   "Disconnettere «{1}»?"
-  ],
-  [
-   "^1 ältere Anmeldung von „(.+)“ wird beendet\\.$",
-   "1 accesso precedente di «{1}» verrà terminato."
-  ],
-  [
-   "^(\\d+) ältere Anmeldungen von „(.+)“ werden beendet\\.$",
-   "$1 accessi precedenti di «{2}» verranno terminati."
-  ],
-  [
-   "^(\\d+) neue Folgen$",
-   "$1 nuovi episodi"
-  ],
-  [
-   "^Neue Folge – Staffel (\\d+), Folge (\\d+)$",
-   "Nuovo episodio – Stagione $1, episodio $2"
   ],
   [
    "^(\\d+) Folgen aus dem Verlauf gelöscht$",
@@ -1461,6 +1186,14 @@
   [
    "^(.+) · noch bis (\\d\\d?:\\d\\d)$",
    "$1 · fino alle $2"
+  ],
+  [
+   "^Handy \\((.+)\\)$",
+   "Telefono ($1)"
+  ],
+  [
+   "^(.+) in meiner Liste$",
+   "{1} nella mia lista"
   ]
  ]
 }

@@ -1,4 +1,5 @@
-/* ═══ Blokiflix für Jellyfin Web. Lizenz: GPL-2.0-or-later ═══ */
+/*! Blokiflix – Netflix-inspired interface for Jellyfin Web. Copyright (C) 2026 blokify11, https://github.com/blokify11/blokiflix
+   License: GPL-2.0-or-later. Please keep this notice. Built from src/ with build.py. */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 
 html:not(.layout-tv) {
@@ -1527,6 +1528,16 @@ html[data-bfl=it] #bf-pf .jetzt .t em::after { content: " · In riproduzione"; }
 html[data-bfl=it] .bf-osd .subtitleSyncContainer::before { content: "Sincronizza sottotitoli"; }
 html[data-bfl=it]:not(.layout-tv) #slides-container .play-text::after { content: "Riproduci"; }
 html.layout-tv .nit { font-size: 19px; padding: 1px 8px; border-width: 2px; border-radius: 4px; }
+
+html[data-bfl=en]:not(.layout-tv) .MuiAppBar-root .MuiStack-root > a[href="#/home?tab=1"]::after { content: "My List"; }
+html[data-bfl=en]:not(.layout-tv) #slides-container .detail-button::after { content: "More info"; }
+html[data-bfl=en] #bf-pf .jetzt .t em::after { content: " · On now"; }
+html[data-bfl=en] .bf-osd .subtitleSyncContainer::before { content: "Subtitle offset"; }
+html[data-bfl=en]:not(.layout-tv) #slides-container .play-text::after { content: "Play"; }
+/* Urheber-Hinweis */
+.bf-von { margin: 34px 0 10px; text-align: center; font-size: 13px; line-height: 1.5; color: #8c8c8c; } .bf-von a { color: #b3b3b3 !important; font-weight: 600; text-decoration: none; } .bf-von a:hover { color: #fff !important; text-decoration: underline; } .bf-von b { color: #b3b3b3; font-weight: 600; }
+html.layout-tv .bf-von { font-size: 16px; }
+html:not(.layout-tv).bf-js #app-user-menu .bf-pvon { justify-content: center; padding: 8px 14px !important; min-height: 0 !important; font-size: 12px !important; color: #8c8c8c !important; } #app-user-menu .bf-pvon b { font-weight: 600; color: #b3b3b3; } #app-user-menu .bf-pvon:hover b { color: #fff; text-decoration: underline; }
 
 /* Mit zwei Fingern aufziehen (aufziehen.js) */
 html:not(.layout-tv).bf-aznein video.htmlvideoplayer { object-fit: contain !important; }

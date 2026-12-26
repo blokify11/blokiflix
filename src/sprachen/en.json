@@ -1,0 +1,1199 @@
+{
+ "w": {
+  "Startseite": "Home",
+  "Suche": "Search",
+  "Aufnahmen": "Recordings",
+  "Abspielen": "Play",
+  "Fortsetzen": "Resume",
+  "Meine Liste": "My List",
+  "Weitere Infos": "More info",
+  "SAMMLUNG": "COLLECTION",
+  "Unbekannt": "Unknown",
+  "Untertitel": "Subtitles",
+  "Gefällt dir": "You like this",
+  "Gefällt dir nicht": "You don't like this",
+  "Gefällt mir": "I like this",
+  "Gefällt mir nicht": "I don't like this",
+  "Bewertung entfernt": "Rating removed",
+  "Link kopiert": "Link copied",
+  "Herunterladen": "Download",
+  "Folgen": "Episodes",
+  "Staffel": "Season",
+  "Über diese Staffel": "About this season",
+  "Trailer ansehen": "Watch trailer",
+  "Vorschau": "Preview",
+  "Schließen": "Close",
+  "Sehr beliebt": "Very popular",
+  "Besetzung:": "Cast:",
+  "Regie:": "Director:",
+  "Genres:": "Genres:",
+  "Altersfreigabe:": "Age rating:",
+  "Untertitel:": "Subtitles:",
+  "Bild:": "Picture:",
+  "Besetzung": "Cast",
+  "Regie": "Director",
+  "Drehbuch": "Writer",
+  "Genres": "Genres",
+  "Genre": "Genre",
+  "Studios": "Studios",
+  "Altersfreigabe": "Age rating",
+  "Originaltitel": "Original title",
+  "Ton": "Audio",
+  "Bild": "Picture",
+  "mehr": "more",
+  "Mehr": "More",
+  "Bewerten": "Rate",
+  "Teilen": "Share",
+  "Titel": "Titles",
+  "Ähnliche Titel": "More like this",
+  "Trailer & mehr": "Trailers & more",
+  "Über": "About",
+  "Als nicht gesehen markieren": "Mark as unwatched",
+  "Als gesehen markieren": "Mark as watched",
+  "Als gesehen markiert": "Marked as watched",
+  "Als nicht gesehen markiert": "Marked as unwatched",
+  "Weitere Optionen": "More options",
+  "Weitere Details": "More details",
+  "Zu „Meine Liste“ hinzugefügt": "Added to My List",
+  "Aus „Meine Liste“ entfernt": "Removed from My List",
+  "Titel in dieser Sammlung": "Titles in this collection",
+  "Sammlung": "Collection",
+  "Von vorn": "Start over",
+  "Helligkeit": "Brightness",
+  "Bildschirmsperre": "Lock screen",
+  "Audio und Untertitel": "Audio & subtitles",
+  "Nächste Folge": "Next episode",
+  "Andere …": "Other …",
+  "Qualität und Geschwindigkeit": "Quality & speed",
+  "Qualität, Geschwindigkeit …": "Quality, speed …",
+  "Aus": "Off",
+  "Übernehmen": "Apply",
+  "Bildschirm gesperrt": "Screen locked",
+  "Zum Entsperren tippen": "Tap to unlock",
+  "Neue Folgen": "New episodes",
+  "Neu": "New",
+  "Aus dieser Reihe entfernen": "Remove from this row",
+  "Aus Reihe entfernen": "Remove from row",
+  "Zurück": "Back",
+  "Weiter": "Next",
+  "Aus „Weiterschauen“ entfernt": "Removed from Continue Watching",
+  "Rückgängig": "Undo",
+  "Wieder in „Weiterschauen“": "Back in Continue Watching",
+  "Das hat nicht geklappt": "That didn't work",
+  "Top 10 Filme": "Top 10 Movies",
+  "Top 10 Serien": "Top 10 Series",
+  "Filme": "Movies",
+  "Serien": "Series",
+  "Alle von A bis Z": "All from A to Z",
+  "Weiterschauen": "Continue Watching",
+  "Neu auf Blokiflix": "New on Blokiflix",
+  "Alle Folgen": "All episodes",
+  "Alle Folgen anzeigen": "Show all episodes",
+  "Mehr anzeigen": "Show more",
+  "Weniger anzeigen": "Show less",
+  "Die Folgen konnten nicht geladen werden.": "The episodes could not be loaded.",
+  "Neue Filme": "New movies",
+  "Kürzlich hinzugefügt": "Recently added",
+  "Studios & Sender": "Studios & networks",
+  "Abenteuer": "Adventure",
+  "Action": "Action",
+  "Adventure": "Adventure",
+  "Action & Adventure": "Action & Adventure",
+  "Animation": "Animation",
+  "Children": "Children",
+  "Kids": "Kids",
+  "Comedy": "Comedy",
+  "Komödie": "Comedy",
+  "Komödien": "Comedies",
+  "Krimi": "Crime",
+  "Documentary": "Documentary",
+  "Dokumentarfilm": "Documentary",
+  "Dokumentation": "Documentary",
+  "Dokumentationen": "Documentaries",
+  "Drama": "Drama",
+  "Familie": "Family",
+  "Family": "Family",
+  "Sci-Fi & Fantasy": "Sci-Fi & Fantasy",
+  "Historie": "History",
+  "History": "History",
+  "Kriegsfilm": "War",
+  "War": "War",
+  "War & Politics": "War & Politics",
+  "Liebesfilm": "Romance",
+  "Liebesfilme": "Romance",
+  "Romance": "Romance",
+  "Romantik": "Romance",
+  "Musik": "Music",
+  "Music": "Music",
+  "Mystery": "Mystery",
+  "Science Fiction": "Science Fiction",
+  "Science-Fiction": "Science Fiction",
+  "TV-Film": "TV Movie",
+  "News": "News",
+  "Deutsch": "German",
+  "Englisch": "English",
+  "Italienisch": "Italian",
+  "Türkisch": "Turkish",
+  "Französisch": "French",
+  "Spanisch": "Spanish",
+  "Japanisch": "Japanese",
+  "Portugiesisch": "Portuguese",
+  "Russisch": "Russian",
+  "Polnisch": "Polish",
+  "Niederländisch": "Dutch",
+  "Koreanisch": "Korean",
+  "Chinesisch": "Chinese",
+  "Arabisch": "Arabic",
+  "Dänisch": "Danish",
+  "Schwedisch": "Swedish",
+  "Norwegisch": "Norwegian",
+  "Finnisch": "Finnish",
+  "Tschechisch": "Czech",
+  "Ungarisch": "Hungarian",
+  "Griechisch": "Greek",
+  "Rumänisch": "Romanian",
+  "Ukrainisch": "Ukrainian",
+  "Hebräisch": "Hebrew",
+  "Thailändisch": "Thai",
+  "Vietnamesisch": "Vietnamese",
+  "Indonesisch": "Indonesian",
+  "Kroatisch": "Croatian",
+  "Serbisch": "Serbian",
+  "Bulgarisch": "Bulgarian",
+  "Neu und beliebt": "New & popular",
+  "Kategorien": "Categories",
+  "Kategorie": "Category",
+  "Mein Blokiflix": "My Blokiflix",
+  "Überrasch mich": "Surprise me",
+  "Neu im Kino und Stream": "New in cinemas and streaming",
+  "Gruppe erstellen": "Create group",
+  "Einstellungen": "Settings",
+  "Verwaltung": "Administration",
+  "Abmelden": "Sign out",
+  "Mehr Infos": "More info",
+  "Zwei-Faktor-Anmeldung": "Two-factor sign-in",
+  "Gerät mit Code anmelden": "Sign in a device with a code",
+  "Metadaten-Manager": "Metadata manager",
+  "Von Blokiflix abmelden": "Sign out of Blokiflix",
+  "Auf Gerät übertragen": "Play on a device",
+  "Serien, Filme, Personen …": "Series, movies, people …",
+  "Titel, Personen, Genres": "Titles, people, genres",
+  "Löschen": "Delete",
+  "Empfohlene Serien und Filme": "Recommended series and movies",
+  "Beliebt auf Blokiflix": "Popular on Blokiflix",
+  "Titel entdecken zu:": "Explore titles related to:",
+  "Filme und Serien": "Movies and series",
+  "Prüfe die Schreibweise": "Check the spelling",
+  "Suche nach einer Schauspielerin oder einem Schauspieler": "Search for an actor",
+  "Suche nach einem Genre, zum Beispiel Komödien oder Thriller": "Search for a genre, for example Comedies or Thriller",
+  "Sammlungen": "Collections",
+  "Personen": "People",
+  "Sender": "Channels",
+  "Läuft gerade": "On now",
+  "Im Fernsehen": "On TV",
+  "Die Suche antwortet gerade nicht. Versuche es gleich noch einmal.": "Search is not responding right now. Please try again in a moment.",
+  "Deine Sammlung": "Your collection",
+  "Filmreihen": "Movie series",
+  "Hier gibt es noch keine Sammlungen.": "There are no collections here yet.",
+  "Die Sammlungen konnten nicht geladen werden.": "The collections could not be loaded.",
+  "Hier erscheinen die Filme und Serien, die du anfragst.": "The movies and series you request appear here.",
+  "In dieser Sammlung ist gerade kein Titel verfügbar.": "No title in this collection is available right now.",
+  "Diese Sammlung ist nicht verfügbar.": "This collection is not available.",
+  "Sortieren": "Sort",
+  "Erscheinungsjahr": "Release year",
+  "Nicht angefangen": "Not started",
+  "Angefangen": "Started",
+  "Staffeln und Folgen": "Seasons and episodes",
+  "Deine Liste ist noch leer": "Your list is still empty",
+  "Tippe bei einem Film oder einer Serie auf": "On a movie or series, tap",
+  ", dann findest du den Titel hier wieder.": ", and you will find the title here.",
+  "Titel entdecken": "Find titles",
+  "Kein Titel in deiner Liste passt zu dieser Auswahl.": "No title in your list matches this selection.",
+  "Deine Liste konnte nicht geladen werden.": "Your list could not be loaded.",
+  "Extras": "Extras",
+  "Du siehst gerade": "You're watching",
+  "Pausiert": "Paused",
+  "Abspann ansehen": "Watch credits",
+  "Für dich": "For you",
+  "Programm": "Guide",
+  "Geplant": "Scheduled",
+  "Serienaufnahmen": "Series recordings",
+  "Nachrichten": "News",
+  "Kinder": "Kids",
+  "So": "Sun",
+  "Mo": "Mon",
+  "Di": "Tue",
+  "Mi": "Wed",
+  "Do": "Thu",
+  "Fr": "Fri",
+  "Sa": "Sat",
+  "Heute": "Today",
+  "Morgen": "Tomorrow",
+  "Jetzt": "Now",
+  "Morgen früh": "Tomorrow morning",
+  "Jetzt live": "Live now",
+  "Filme heute Abend": "Movies tonight",
+  "Klassische Ansicht": "Classic view",
+  "Kein Programm bekannt": "No programme information",
+  "Sender jetzt ansehen": "Watch channel now",
+  "Aufnehmen und Details": "Record and details",
+  "Ansehen": "Watch",
+  "Für dieses Profil ist Live TV nicht freigegeben.": "Live TV is not enabled for this profile.",
+  "Live TV ist gerade nicht erreichbar.": "Live TV can't be reached right now.",
+  "Live TV antwortet nicht": "Live TV is not responding",
+  "An": "On",
+  "Schneller": "Faster",
+  "Füllt den Bildschirm, Ränder werden abgeschnitten": "Fills the screen, edges are cut off",
+  "Füllt den Bildschirm, Bild wird verzerrt": "Fills the screen, picture is stretched",
+  "Download gestartet": "Download started",
+  "Downloads": "Downloads",
+  "App-Einstellungen": "App settings",
+  "Menü": "Menu",
+  "Profil wechseln": "Switch profile",
+  "Blokiflix beenden": "Exit Blokiflix",
+  "Benachrichtigungen": "Notifications",
+  "Du hast schon alles gesehen": "You have already seen everything",
+  "Gerade nicht möglich": "Not possible right now",
+  "Leerzeichen": "Space",
+  "Alles": "All",
+  "Noch nichts auf deiner Liste. Öffne einen Titel und wähle „Meine Liste“.": "Nothing on your list yet. Open a title and choose “My List”.",
+  "Neu hinzugefügt": "Newly added",
+  "Alle Filme": "All movies",
+  "Alle Filme von A bis Z": "All movies from A to Z",
+  "Alle Serien": "All series",
+  "Alle Serien von A bis Z": "All series from A to Z",
+  "Hier gibt es für dich keine Sammlungen.": "There are no collections here for you.",
+  "Filme, Serien, Personen": "Movies, series, people",
+  "Hier ist noch nichts.": "Nothing here yet.",
+  "Gerade gibt es keine Top 10.": "There is no Top 10 right now.",
+  "Das konnte gerade nicht geladen werden.": "This could not be loaded right now.",
+  "Beliebte Suchen": "Popular searches",
+  "Die Suche antwortet gerade nicht.": "Search is not responding right now.",
+  "Hier gibt es gerade nichts zu sehen. Versuch es gleich noch einmal.": "There is nothing to see here right now. Please try again in a moment.",
+  "Aus „Meine Liste“ entfernen": "Remove from My List",
+  "Zu „Meine Liste“ hinzufügen": "Add to My List",
+  "Dieser Titel lässt sich gerade nicht öffnen.": "This title can't be opened right now.",
+  "Von Anfang an ansehen": "Watch from the beginning",
+  "Besetzung und weitere Infos": "Cast and more info",
+  "Als ungesehen markieren": "Mark as unwatched",
+  "Als ungesehen markiert": "Marked as unwatched",
+  "Dazu gibt es gerade nichts Ähnliches.": "There is nothing similar right now.",
+  "Zurück: Trailer beenden": "Back: stop trailer",
+  "Bewertung": "Rating",
+  "Erschienen": "Released",
+  "Keine Auswahl": "No selection",
+  "In dieser Sammlung ist für dich noch nichts.": "There is nothing for you in this collection yet.",
+  "Noch nicht verfügbar": "Not available yet",
+  "Hier ist noch keine Folge.": "There are no episodes here yet.",
+  "Die Folgen konnten gerade nicht geladen werden.": "The episodes could not be loaded right now.",
+  "Einen Moment …": "One moment …",
+  "Erneut versuchen": "Try again",
+  "Wird geladen": "Loading",
+  "Noch nichts ausgewählt": "Nothing selected yet",
+  "Wird geladen …": "Loading …",
+  "Gestern": "Yesterday",
+  "Noch nicht da": "Not here yet",
+  "Übertragen": "Play on",
+  "Andere Folge wählen": "Choose another episode",
+  "Wo soll es laufen?": "Where should it play?",
+  "Gerät wählen, danach suchst du dir hier aus, was dort laufen soll.": "Choose a device, then pick what to play on it here.",
+  "Noch kein Gerät gefunden": "No device found yet",
+  "Öffne Blokiflix am Fernseher und warte, bis die Startseite da ist. Er erscheint hier dann von selbst.": "Open Blokiflix on your TV and wait until the home page is there. It will then appear here by itself.",
+  "Der Fernseher muss mit deinem Konto angemeldet sein.": "The TV must be signed in with your account.",
+  "Suche nach Geräten": "Looking for devices",
+  "Chromecast suchen": "Find Chromecast",
+  "Bereit": "Ready",
+  "Was soll laufen?": "What should play?",
+  "Film oder Serie suchen": "Search movies or series",
+  "Startet auf dem Gerät …": "Starting on the device …",
+  "Noch einmal versuchen": "Try again",
+  "Bereit. Such dir unten etwas aus, es startet dann direkt dort.": "Ready. Pick something below and it starts right there.",
+  "Das Gerät ist gerade nicht verbunden. Öffne Blokiflix dort wieder.": "The device is not connected right now. Open Blokiflix there again.",
+  "Das Konto auf diesem Gerät darf den Titel nicht abspielen.": "The account on this device is not allowed to play this title.",
+  "Das Gerät hat den Befehl nicht angenommen. Ist Blokiflix dort noch offen?": "The device did not accept the command. Is Blokiflix still open there?",
+  "Das Gerät hat nicht reagiert. Öffne Blokiflix dort neu und versuch es noch einmal.": "The device did not respond. Open Blokiflix there again and try once more.",
+  "Das Gerät ist nicht mehr verbunden. Öffne Blokiflix dort und versuch es noch einmal.": "The device is no longer connected. Open Blokiflix there and try again.",
+  "Das Gerät hat nicht reagiert": "The device did not respond",
+  "10 Sekunden zurück": "Back 10 seconds",
+  "10 Sekunden vor": "Forward 10 seconds",
+  "Beenden": "Stop",
+  "Leiser": "Volume down",
+  "Lauter": "Volume up",
+  "Pause": "Pause",
+  "Als Nächstes": "Up next",
+  "Lädt": "Loading",
+  "Fernbedienung öffnen": "Open remote control",
+  "Stelle": "Position",
+  "Dazu gibt es hier nichts.": "Nothing here for that.",
+  "Die Suche hat nicht geklappt.": "The search didn't work.",
+  "In dieser Staffel ist noch keine Folge da.": "There are no episodes in this season yet.",
+  "Die Folge konnte nicht geladen werden": "The episode could not be loaded",
+  "Etwas anderes abspielen": "Play something else",
+  "Zusammen schauen": "Watch together",
+  "Deine Gruppe": "Your group",
+  "Anderen Titel aussuchen": "Choose another title",
+  "Titel aussuchen": "Choose a title",
+  "Offene Gruppen": "Open groups",
+  "Neue Gruppe starten": "Start a new group",
+  "Für deine Gruppe": "For your group",
+  "Du kannst bei offenen Gruppen mitschauen.": "You can join open groups.",
+  "Gemeinsam ansehen": "Watch together",
+  "Oder etwas anderes aussuchen:": "Or choose something else:",
+  "Gerade schaut niemand gemeinsam.": "Nobody is watching together right now.",
+  "Gerade schaut niemand gemeinsam. Starte unten eine Gruppe, die anderen können dann dazukommen.": "Nobody is watching together right now. Start a group below and the others can join.",
+  "Mitschauen": "Join",
+  "Wartet, bis alle geladen haben": "Waits until everyone has loaded",
+  "Dabei": "Watching",
+  "Zum Video": "Go to video",
+  "Gruppe verlassen": "Leave group",
+  "Die anderen finden deine Gruppe unter „Zusammen schauen“.": "The others find your group under “Watch together”.",
+  "Nur du bist dabei": "Only you are here",
+  "Deine Gruppe öffnen": "Open your group",
+  "Ausblenden": "Hide",
+  "Du darfst nur bei anderen mitschauen": "You can only join others",
+  "Wird für alle gestartet …": "Starting for everyone …",
+  "Gruppe wird gestartet …": "Starting the group …",
+  "Das hat nicht geklappt. Versuch es noch einmal.": "That didn't work. Please try again.",
+  "Beitreten hat nicht geklappt. Vielleicht gibt es die Gruppe nicht mehr.": "Joining didn't work. The group may no longer exist.",
+  "Du hast die Gruppe verlassen": "You left the group",
+  "Verlassen hat nicht geklappt": "Leaving didn't work",
+  "Wiedereinsteigen hat nicht geklappt": "Rejoining didn't work",
+  "Warte, bis alle geladen haben …": "Waiting until everyone has loaded …",
+  "Stattdessen zusammen schauen": "Watch together instead",
+  "Du": "You",
+  "Ausgewählte Titel": "Selected titles",
+  "Voriger Titel": "Previous title",
+  "Nächster Titel": "Next title",
+  "Nichts für mich": "Not for me",
+  "Liebe ich": "Love this",
+  "Du liebst diesen Titel": "You love this title",
+  "Nichts für dich": "Not for you",
+  "Nach deinem Geschmack": "Based on your taste",
+  "Mehr über diese Person": "More about this person",
+  "Hinter der Kamera": "Behind the camera",
+  "Diese Seite konnte nicht geladen werden.": "This page could not be loaded.",
+  "Zur Startseite": "Go to home page",
+  "Mit": "With",
+  "und": "and",
+  "Häufig": "Common",
+  "Alle Sprachen": "All languages",
+  "Suchen": "Search",
+  "Nichts gefunden": "Nothing found",
+  "Auswahl": "Selection",
+  "Januar": "January",
+  "Februar": "February",
+  "März": "March",
+  "April": "April",
+  "Mai": "May",
+  "Juni": "June",
+  "Juli": "July",
+  "August": "August",
+  "September": "September",
+  "Oktober": "October",
+  "November": "November",
+  "Dezember": "December",
+  "Sender runter": "Channel down",
+  "Sender hoch": "Channel up",
+  "Zurück zu": "Back to",
+  "Ton aus": "Sound off",
+  "Ton an": "Sound on",
+  "Bild im Bild": "Picture in picture",
+  "Vollbild": "Full screen",
+  "Lautstärke": "Volume",
+  "Danach:": "Next:",
+  "Der Sender sendet vielleicht gerade nicht. Schalte einfach weiter.": "The channel may not be broadcasting right now. Just switch to another one.",
+  "Diesen Sender gibt es nicht": "This channel does not exist",
+  "Der Sender ließ sich nicht starten": "The channel could not be started",
+  "Die Senderliste ist gerade nicht da": "The channel list is not available right now",
+  "Zuletzt gesehen": "Last watched",
+  "Live TV antwortet gerade nicht. Versuch es gleich noch einmal.": "Live TV is not responding right now. Please try again in a moment.",
+  "Zu diesem Sender gibt es keine Programmangaben.": "There is no programme information for this channel.",
+  "Behalten": "Keep",
+  "Zum Programm": "Go to the guide",
+  "AUFNAHME": "RECORDING",
+  "Aufnahme": "Recording",
+  "Aufnahme stoppen": "Stop recording",
+  "Aufnahme stoppen?": "Stop recording?",
+  "Stoppen": "Stop",
+  "Aufnahme gestoppt": "Recording stopped",
+  "Aufnahme löschen?": "Delete recording?",
+  "Aufnahme gelöscht": "Recording deleted",
+  "Alle Sender": "All channels",
+  "Jede Uhrzeit": "Any time",
+  "Nur neue Folgen": "New episodes only",
+  "Abbrechen": "Cancel",
+  "Serienaufnahme abbrechen?": "Cancel series recording?",
+  "Aufnahme abbrechen?": "Cancel recording?",
+  "Aufnahme abgebrochen": "Recording cancelled",
+  "Noch keine Aufnahmen": "No recordings yet",
+  "Tippe im Programm auf eine Sendung und wähle „Aufnehmen“. Sie erscheint dann hier.": "In the guide, tap a programme and choose “Record”. It will then appear here.",
+  "Aufnehmen kann nur, wer dafür freigeschaltet ist. Fertige Aufnahmen erscheinen hier.": "Only people with permission can record. Finished recordings appear here.",
+  "Nichts geplant": "Nothing scheduled",
+  "Tippe im Programm auf eine Sendung und wähle „Aufnehmen“.": "In the guide, tap a programme and choose “Record”.",
+  "Aufnehmen kann nur, wer dafür freigeschaltet ist.": "Only people with permission can record.",
+  "Keine Serienaufnahmen": "No series recordings",
+  "Öffne eine Folge im Programm und wähle „Serie aufnehmen“. Dann wird jede neue Folge aufgenommen.": "Open an episode in the guide and choose “Record series”. Every new episode will then be recorded.",
+  "Aufnehmen": "Record",
+  "Serie aufnehmen": "Record series",
+  "Aufnahme abbrechen": "Cancel recording",
+  "Serienaufnahme abbrechen": "Cancel series recording",
+  "Jede Folge wird aufgenommen": "Every episode is recorded",
+  "Wird aufgenommen": "Recording now",
+  "Favorit": "Favourite",
+  "Programm von diesem Sender": "This channel's guide",
+  "Details": "Details",
+  "Profil": "Profile",
+  "Was bisher geschah": "The story so far",
+  "Weiter zur Folge": "Continue to the episode",
+  "Nicht mehr zeigen": "Don't show again",
+  "„Was bisher geschah“ zeigen": "Show “The story so far”",
+  "Senden": "Send",
+  "Schlaf-Timer": "Sleep timer",
+  "15 Minuten": "15 minutes",
+  "30 Minuten": "30 minutes",
+  "90 Minuten": "90 minutes",
+  "Ende der Folge": "End of episode",
+  "Ende des Films": "End of movie",
+  "Ende des Videos": "End of video",
+  "15 Minuten länger": "15 more minutes",
+  "Schlaf-Timer ist aus": "Sleep timer is off",
+  "Schlaf-Timer: 15 Minuten länger": "Sleep timer: 15 more minutes",
+  "Schlaf-Timer: Wiedergabe beendet": "Sleep timer: playback ended",
+  "Nein": "No",
+  "Weniger": "Less",
+  "Trailer beenden": "Stop trailer",
+  "Fertig": "Done",
+  "Alle": "All",
+  "Vorschläge ansehen": "See suggestions",
+  "Vorschläge": "Suggestions",
+  "Vorschläge nach dem Film": "Suggestions after a movie",
+  "Als Nächstes in der Reihe": "Next in the series",
+  "Bild füllt den Bildschirm": "Picture fills the screen",
+  "Ganzes Bild": "Whole picture",
+  "Geräte": "Devices",
+  "Fernseher": "TV",
+  "Neue Folge": "New episode",
+  "Mein Verlauf": "My history",
+  "Aus dem Verlauf löschen": "Remove from history",
+  "Ganze Serie aus dem Verlauf löschen": "Remove whole series from history",
+  "Aus dem Verlauf gelöscht": "Removed from history",
+  "Folge aus dem Verlauf gelöscht": "Episode removed from history",
+  "Wieder in deinem Verlauf": "Back in your history",
+  "Wird wiederhergestellt …": "Restoring …",
+  "Wiederherstellen hat nicht geklappt": "Restoring didn't work",
+  "Anhalten": "Pause",
+  "Öffnen": "Open",
+  "Serie öffnen": "Open series",
+  "Folgen anzeigen": "Show episodes",
+  "Folgen ausblenden": "Hide episodes",
+  "Die Folge gilt dann als nicht gesehen.": "The episode will then count as unwatched.",
+  "Dein Verlauf konnte nicht geladen werden.": "Your history could not be loaded.",
+  "Dein Verlauf ist noch leer": "Your history is still empty",
+  "Noch keine Filme in deinem Verlauf": "No movies in your history yet",
+  "Noch keine Serien in deinem Verlauf": "No series in your history yet",
+  "Alles, was du anschaust, findest du hier wieder.": "Everything you watch can be found here again.",
+  "Bitte kurz warten": "Please wait a moment",
+  "Von Anfang an": "From the beginning",
+  "Staffeln": "Seasons",
+  "Videos": "Videos",
+  "Gerade wartet keine neue Folge auf dich.": "No new episode is waiting for you right now.",
+  "Deine Liste ist noch leer.": "Your list is still empty.",
+  "Hier gibt es noch nichts.": "Nothing here yet.",
+  "Das konnte nicht geladen werden.": "This could not be loaded.",
+  "Buchstaben": "Letters",
+  "Kein Titel mit diesem Buchstaben.": "No title with this letter.",
+  "Gesehen": "Watched",
+  "Nicht gesehen": "Not watched",
+  "Aus „Weiterschauen“ entfernen": "Remove from Continue Watching",
+  "Mehr (Verwaltung)": "More (administration)",
+  "Lädt …": "Loading …",
+  "Hast du dich verlaufen?": "Lost your way?",
+  "Diese Seite gibt es nicht oder der Titel ist nicht mehr da. Auf der Startseite gibt es jede Menge zu entdecken.": "This page doesn't exist or the title is no longer here. There is plenty to discover on the home page."
+ },
+ "m": [
+  [
+   "^Handy \\((.+)\\)$",
+   "Phone ($1)"
+  ],
+  [
+   "^(\\d+) Std\\. (\\d+) Min\\.$",
+   "$1h $2m"
+  ],
+  [
+   "^(\\d+) Min\\.$",
+   "$1m"
+  ],
+  [
+   "^Noch (\\d.*)$",
+   "{1} left"
+  ],
+  [
+   "^(\\d+) von (\\d+) Min\\.$",
+   "$1 of $2m"
+  ],
+  [
+   "^(\\d+) % Bewertung$",
+   "$1% rating"
+  ],
+  [
+   "^1 Staffel$",
+   "1 season"
+  ],
+  [
+   "^(\\d+) Staffeln$",
+   "$1 seasons"
+  ],
+  [
+   "^1 Folgen?$",
+   "1 episode"
+  ],
+  [
+   "^(\\d+) Folgen$",
+   "$1 episodes"
+  ],
+  [
+   "^1 Folgen? – ([\\s\\S]+)$",
+   "1 episode – $1"
+  ],
+  [
+   "^(\\d+) Folgen – ([\\s\\S]+)$",
+   "$1 episodes – $2"
+  ],
+  [
+   "^1 Titel$",
+   "1 title"
+  ],
+  [
+   "^(\\d+) Titel$",
+   "$1 titles"
+  ],
+  [
+   "^Platz (\\d+) bei Serien$",
+   "No. $1 in series"
+  ],
+  [
+   "^Platz (\\d+) bei Filmen$",
+   "No. $1 in movies"
+  ],
+  [
+   "^Alle (\\d+) anzeigen$",
+   "Show all $1"
+  ],
+  [
+   "^S(\\d+):F(\\d+)$",
+   "S$1:E$2"
+  ],
+  [
+   "^S(\\d+) F(\\d+)$",
+   "S$1 E$2"
+  ],
+  [
+   "^S(\\d+):F(\\d+) „(.*)“$",
+   "S$1:E$2 “$3”"
+  ],
+  [
+   "^S(\\d+):F(\\d+) herunterladen$",
+   "Download S$1:E$2"
+  ],
+  [
+   "^„(.*)“$",
+   "“$1”"
+  ],
+  [
+   "^Folge (\\d+)$",
+   "Episode $1"
+  ],
+  [
+   "^Staffel (\\d+)$",
+   "Season $1"
+  ],
+  [
+   "^Staffel (\\d+) – ([\\s\\S]+)$",
+   "Season $1 – $2"
+  ],
+  [
+   "^(.+) \\(Staffel (\\d+)\\)( – [\\s\\S]+)?$",
+   "$1 (Season $2)$3"
+  ],
+  [
+   "^Alle Folgen – ([\\s\\S]+)$",
+   "All episodes – $1"
+  ],
+  [
+   "^Spur (\\d+)$",
+   "Track $1"
+  ],
+  [
+   "^(.+) \\(nur fremdsprachige Stellen\\)$",
+   "{1} (foreign parts only)"
+  ],
+  [
+   "^(.+) \\(Hörgeschädigte\\)$",
+   "{1} (hard of hearing)"
+  ],
+  [
+   "^(.+) \\(Original\\)$",
+   "{1} (original)"
+  ],
+  [
+   "^(.+) mit Untertiteln \\((.+)\\)$",
+   "{1} with subtitles ({2})"
+  ],
+  [
+   "^(.+) mit Untertiteln$",
+   "{1} with subtitles"
+  ],
+  [
+   "^(Deutsch|Englisch|Italienisch|Türkisch|Französisch|Spanisch|Japanisch|Portugiesisch|Russisch|Polnisch|Niederländisch|Koreanisch|Chinesisch|Arabisch|Dänisch|Schwedisch|Norwegisch|Finnisch|Tschechisch|Ungarisch|Griechisch|Rumänisch|Ukrainisch|Hebräisch|Hindi|Thailändisch|Vietnamesisch|Indonesisch|Kroatisch|Serbisch|Bulgarisch|Unbekannt) – (.*)$",
+   "{1} – $2"
+  ],
+  [
+   "^((?:Deutsch|Englisch|Italienisch|Türkisch|Französisch|Spanisch|Japanisch|Portugiesisch|Russisch|Polnisch|Niederländisch|Koreanisch|Chinesisch|Arabisch|Dänisch|Schwedisch|Norwegisch|Finnisch|Tschechisch|Ungarisch|Griechisch|Rumänisch|Ukrainisch|Hebräisch|Hindi|Thailändisch|Vietnamesisch|Indonesisch|Kroatisch|Serbisch|Bulgarisch|Unbekannt)(?: \\([^),]+\\))?), ((?:Deutsch|Englisch|Italienisch|Türkisch|Französisch|Spanisch|Japanisch|Portugiesisch|Russisch|Polnisch|Niederländisch|Koreanisch|Chinesisch|Arabisch|Dänisch|Schwedisch|Norwegisch|Finnisch|Tschechisch|Ungarisch|Griechisch|Rumänisch|Ukrainisch|Hebräisch|Hindi|Thailändisch|Vietnamesisch|Indonesisch|Kroatisch|Serbisch|Bulgarisch|Unbekannt)(?: \\([^),]+\\))?), ((?:Deutsch|Englisch|Italienisch|Türkisch|Französisch|Spanisch|Japanisch|Portugiesisch|Russisch|Polnisch|Niederländisch|Koreanisch|Chinesisch|Arabisch|Dänisch|Schwedisch|Norwegisch|Finnisch|Tschechisch|Ungarisch|Griechisch|Rumänisch|Ukrainisch|Hebräisch|Hindi|Thailändisch|Vietnamesisch|Indonesisch|Kroatisch|Serbisch|Bulgarisch|Unbekannt)(?: \\([^),]+\\))?), ((?:Deutsch|Englisch|Italienisch|Türkisch|Französisch|Spanisch|Japanisch|Portugiesisch|Russisch|Polnisch|Niederländisch|Koreanisch|Chinesisch|Arabisch|Dänisch|Schwedisch|Norwegisch|Finnisch|Tschechisch|Ungarisch|Griechisch|Rumänisch|Ukrainisch|Hebräisch|Hindi|Thailändisch|Vietnamesisch|Indonesisch|Kroatisch|Serbisch|Bulgarisch|Unbekannt)(?: \\([^),]+\\))?), (.+)$",
+   "{1}, {2}, {3}, {4}, {5}"
+  ],
+  [
+   "^((?:Deutsch|Englisch|Italienisch|Türkisch|Französisch|Spanisch|Japanisch|Portugiesisch|Russisch|Polnisch|Niederländisch|Koreanisch|Chinesisch|Arabisch|Dänisch|Schwedisch|Norwegisch|Finnisch|Tschechisch|Ungarisch|Griechisch|Rumänisch|Ukrainisch|Hebräisch|Hindi|Thailändisch|Vietnamesisch|Indonesisch|Kroatisch|Serbisch|Bulgarisch|Unbekannt)(?: \\([^),]+\\))?), (.+)$",
+   "{1}, {2}"
+  ],
+  [
+   "^((?:Abenteuer|Action|Adventure|Action & Adventure|Animation|Anime|Children|Kids|Comedy|Komödie|Komödien|Crime|Krimi|Documentary|Dokumentarfilm|Dokumentation|Dokumentationen|Drama|Familie|Family|Fantasy|Sci-Fi & Fantasy|Historie|History|Horror|Kriegsfilm|War|War & Politics|Liebesfilm|Liebesfilme|Romance|Romantik|Musik|Music|Musical|Mystery|Science Fiction|Science-Fiction|Soap|Thriller|Suspense|Western|TV-Film|Reality|News|Talk)(?: \\([^),]+\\))?), ((?:Abenteuer|Action|Adventure|Action & Adventure|Animation|Anime|Children|Kids|Comedy|Komödie|Komödien|Crime|Krimi|Documentary|Dokumentarfilm|Dokumentation|Dokumentationen|Drama|Familie|Family|Fantasy|Sci-Fi & Fantasy|Historie|History|Horror|Kriegsfilm|War|War & Politics|Liebesfilm|Liebesfilme|Romance|Romantik|Musik|Music|Musical|Mystery|Science Fiction|Science-Fiction|Soap|Thriller|Suspense|Western|TV-Film|Reality|News|Talk)(?: \\([^),]+\\))?), ((?:Abenteuer|Action|Adventure|Action & Adventure|Animation|Anime|Children|Kids|Comedy|Komödie|Komödien|Crime|Krimi|Documentary|Dokumentarfilm|Dokumentation|Dokumentationen|Drama|Familie|Family|Fantasy|Sci-Fi & Fantasy|Historie|History|Horror|Kriegsfilm|War|War & Politics|Liebesfilm|Liebesfilme|Romance|Romantik|Musik|Music|Musical|Mystery|Science Fiction|Science-Fiction|Soap|Thriller|Suspense|Western|TV-Film|Reality|News|Talk)(?: \\([^),]+\\))?), ((?:Abenteuer|Action|Adventure|Action & Adventure|Animation|Anime|Children|Kids|Comedy|Komödie|Komödien|Crime|Krimi|Documentary|Dokumentarfilm|Dokumentation|Dokumentationen|Drama|Familie|Family|Fantasy|Sci-Fi & Fantasy|Historie|History|Horror|Kriegsfilm|War|War & Politics|Liebesfilm|Liebesfilme|Romance|Romantik|Musik|Music|Musical|Mystery|Science Fiction|Science-Fiction|Soap|Thriller|Suspense|Western|TV-Film|Reality|News|Talk)(?: \\([^),]+\\))?), (.+)$",
+   "{1}, {2}, {3}, {4}, {5}"
+  ],
+  [
+   "^((?:Abenteuer|Action|Adventure|Action & Adventure|Animation|Anime|Children|Kids|Comedy|Komödie|Komödien|Crime|Krimi|Documentary|Dokumentarfilm|Dokumentation|Dokumentationen|Drama|Familie|Family|Fantasy|Sci-Fi & Fantasy|Historie|History|Horror|Kriegsfilm|War|War & Politics|Liebesfilm|Liebesfilme|Romance|Romantik|Musik|Music|Musical|Mystery|Science Fiction|Science-Fiction|Soap|Thriller|Suspense|Western|TV-Film|Reality|News|Talk)(?: \\([^),]+\\))?), (.+)$",
+   "{1}, {2}"
+  ],
+  [
+   "^Weil du (.+) gesehen hast$",
+   "Because you watched $1"
+  ],
+  [
+   "^Regie: (.+)$",
+   "Director: $1"
+  ],
+  [
+   "^(.+) ansehen$",
+   "Watch $1"
+  ],
+  [
+   "^Titel mit (.+)$",
+   "Titles with $1"
+  ],
+  [
+   "^Zu „(.+)“ gibt es hier keinen Film und keine Serie\\.$",
+   "There is no movie or series here for “$1”."
+  ],
+  [
+   "^Ähnlich wie „(.+)“$",
+   "More like “$1”"
+  ],
+  [
+   "^Mit ([A-ZÀ-ÖØ-Þ][^\\s,]*(?: (?:[A-ZÀ-ÖØ-Þ][^\\s,]*|de|del|der|di|da|van|von|le|la)){1,4}), ([A-ZÀ-ÖØ-Þ][^\\s,]*(?: (?:[A-ZÀ-ÖØ-Þ][^\\s,]*|de|del|der|di|da|van|von|le|la)){1,4}) und anderen$",
+   "With $1, $2 and others"
+  ],
+  [
+   "^Mit ([A-ZÀ-ÖØ-Þ][^\\s,]*(?: (?:[A-ZÀ-ÖØ-Þ][^\\s,]*|de|del|der|di|da|van|von|le|la)){1,4}) und anderen$",
+   "With $1 and others"
+  ],
+  [
+   "^Mit ([A-ZÀ-ÖØ-Þ][^\\s,]*(?: (?:[A-ZÀ-ÖØ-Þ][^\\s,]*|de|del|der|di|da|van|von|le|la)){1,4}) und ([A-ZÀ-ÖØ-Þ][^\\s,]*(?: (?:[A-ZÀ-ÖØ-Þ][^\\s,]*|de|del|der|di|da|van|von|le|la)){1,4})$",
+   "With $1 and $2"
+  ],
+  [
+   "^Mit ([A-ZÀ-ÖØ-Þ][^\\s,]*(?: (?:[A-ZÀ-ÖØ-Þ][^\\s,]*|de|del|der|di|da|van|von|le|la)){1,4})$",
+   "With $1"
+  ],
+  [
+   "^Sender (\\S+)$",
+   "Channel $1"
+  ],
+  [
+   "^(\\d+) Filme$",
+   "$1 movies"
+  ],
+  [
+   "^(\\d+) Serien$",
+   "$1 series"
+  ],
+  [
+   "^1 Film und (\\d+) Serien$",
+   "1 movie and $1 series"
+  ],
+  [
+   "^(\\d+) Filme und 1 Serie$",
+   "$1 movies and 1 series"
+  ],
+  [
+   "^(\\d+) Filme und (\\d+) Serien$",
+   "$1 movies and $2 series"
+  ],
+  [
+   "^Willkommen, (.+)$",
+   "Welcome, $1"
+  ],
+  [
+   "^(.+) \\(Staffel (\\d+)\\)$",
+   "$1 (Season $2)"
+  ],
+  [
+   "^Folge (\\d+(?:–\\d+)?)$",
+   "Episode $1"
+  ],
+  [
+   "^(.+): Folge (\\d+(?:–\\d+)?)$",
+   "{1}: Episode $2"
+  ],
+  [
+   "^Nächste Folge: (.+)$",
+   "Next episode: $1"
+  ],
+  [
+   "^(.+?)  •  (.+)$",
+   "{1}  •  {2}"
+  ],
+  [
+   "^(Heute|Morgen|So|Mo|Di|Mi|Do|Fr|Sa) (\\d\\d:\\d\\d)$",
+   "{1} $2"
+  ],
+  [
+   "^(Heute|Morgen|So|Mo|Di|Mi|Do|Fr|Sa) (\\d\\d:\\d\\d) – (\\d\\d:\\d\\d)$",
+   "{1} $2 – $3"
+  ],
+  [
+   "^(Heute|Morgen|So|Mo|Di|Mi|Do|Fr|Sa) (\\d\\d:\\d\\d)  (.+)$",
+   "{1} $2  $3"
+  ],
+  [
+   "^(\\d\\d:\\d\\d) Uhr$",
+   "$1"
+  ],
+  [
+   "^noch (\\d+) Std\\. (\\d+) Min\\.$",
+   "$1h $2m left"
+  ],
+  [
+   "^noch (\\d+) Std\\.$",
+   "$1h left"
+  ],
+  [
+   "^noch (\\d+) Min\\.$",
+   "$1m left"
+  ],
+  [
+   "^(.+) \\(Normal\\)$",
+   "$1 (normal)"
+  ],
+  [
+   "^([\\d,]+(?: [GM]B)?) von ([\\d,]+ [GM]B)$",
+   "$1 of $2"
+  ],
+  [
+   "^(.+), (\\d+) Prozent$",
+   "{1}, $2 percent"
+  ],
+  [
+   "^S(\\d+):F(\\d+) „(.+)“$",
+   "S$1:E$2 “$3”"
+  ],
+  [
+   "^(Abspielen|Fortsetzen) (S\\d+:F\\d+)$",
+   "{1} {2}"
+  ],
+  [
+   "^Staffel (\\d+) \\((.+)\\)$",
+   "Season $1 ($2)"
+  ],
+  [
+   "^\\(Staffel (\\d+)\\)$",
+   "(Season $1)"
+  ],
+  [
+   "^Platz (\\d+): (.+)$",
+   "No. $1: $2"
+  ],
+  [
+   "^Besetzung: (.+)$",
+   "Cast: $1"
+  ],
+  [
+   "^Ergebnisse für „(.+)“$",
+   "Results for “$1”"
+  ],
+  [
+   "^Zu „(.+)“ wurde nichts gefunden\\. Probiere einen anderen Titel, eine Person oder ein Genre\\.$",
+   "Nothing found for “$1”. Try another title, a person or a genre."
+  ],
+  [
+   "^(Deutsch|Englisch|Italienisch|Türkisch|Französisch|Spanisch|Japanisch|Portugiesisch|Russisch|Polnisch|Niederländisch|Koreanisch|Chinesisch|Arabisch|Dänisch|Schwedisch|Norwegisch|Finnisch|Tschechisch|Ungarisch|Griechisch|Rumänisch|Ukrainisch|Hebräisch|Hindi|Thailändisch|Vietnamesisch|Indonesisch|Kroatisch|Serbisch|Bulgarisch|Unbekannt) – (.+)$",
+   "{1} – $2"
+  ],
+  [
+   "^(.+) auswählen$",
+   "Select {1}"
+  ],
+  [
+   "^Staffel (\\d[\\d ,–]*), Folge (\\d[\\d ,–]*)$",
+   "Season $1, episode $2"
+  ],
+  [
+   "^Staffeln (\\d[\\d ,–]*)$",
+   "Seasons $1"
+  ],
+  [
+   "^1 Folge$",
+   "1 episode"
+  ],
+  [
+   "^Vor (\\d+) Tagen$",
+   "$1 days ago"
+  ],
+  [
+   "^Vor (\\d+) Wochen$",
+   "$1 weeks ago"
+  ],
+  [
+   "^Vor (\\d+) Monaten$",
+   "$1 months ago"
+  ],
+  [
+   "^Vor (\\d+) Jahren$",
+   "$1 years ago"
+  ],
+  [
+   "^Staffel (\\d+), Folge (\\d+)$",
+   "Season $1, episode $2"
+  ],
+  [
+   "^Staffel (\\d+), Folge (.+)$",
+   "Season $1, episodes $2"
+  ],
+  [
+   "^Staffeln (.+)$",
+   "Seasons $1"
+  ],
+  [
+   "^Staffel (\\d+[,–].*)$",
+   "Seasons $1"
+  ],
+  [
+   "^Benachrichtigungen \\((\\d+\\+?) neu\\)$",
+   "Notifications ($1 new)"
+  ],
+  [
+   "^(1 Staffel|\\d+ Staffeln), (1 Folge|\\d+ Folgen)$",
+   "{1}, {2}"
+  ],
+  [
+   "^Kommt am (\\d+)\\. Januar( \\d{4})?$",
+   "Coming on $1 January$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. Februar( \\d{4})?$",
+   "Coming on $1 February$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. März( \\d{4})?$",
+   "Coming on $1 March$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. April( \\d{4})?$",
+   "Coming on $1 April$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. Mai( \\d{4})?$",
+   "Coming on $1 May$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. Juni( \\d{4})?$",
+   "Coming on $1 June$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. Juli( \\d{4})?$",
+   "Coming on $1 July$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. August( \\d{4})?$",
+   "Coming on $1 August$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. September( \\d{4})?$",
+   "Coming on $1 September$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. Oktober( \\d{4})?$",
+   "Coming on $1 October$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. November( \\d{4})?$",
+   "Coming on $1 November$2"
+  ],
+  [
+   "^Kommt am (\\d+)\\. Dezember( \\d{4})?$",
+   "Coming on $1 December$2"
+  ],
+  [
+   "^(.+) · Bereit$",
+   "$1 · Ready"
+  ],
+  [
+   "^(.+) · Läuft: (.+)$",
+   "$1 · Playing: $2"
+  ],
+  [
+   "^(.+) · Pause: (.+)$",
+   "$1 · Paused: $2"
+  ],
+  [
+   "^Als Nächstes · S(\\d+):F(\\d+)$",
+   "Up next · S$1:E$2"
+  ],
+  [
+   "^Weiterschauen · S(\\d+):F(\\d+)$",
+   "Continue Watching · S$1:E$2"
+  ],
+  [
+   "^Deutsch \\(nur fremde Stellen\\)$",
+   "German (foreign parts only)"
+  ],
+  [
+   "^Deutsch \\(für Hörgeschädigte\\)$",
+   "German (hard of hearing)"
+  ],
+  [
+   "^Deutsch (\\d\\.\\d|mono|stereo)$",
+   "German $1"
+  ],
+  [
+   "^Englisch \\(nur fremde Stellen\\)$",
+   "English (foreign parts only)"
+  ],
+  [
+   "^Englisch \\(für Hörgeschädigte\\)$",
+   "English (hard of hearing)"
+  ],
+  [
+   "^Englisch (\\d\\.\\d|mono|stereo)$",
+   "English $1"
+  ],
+  [
+   "^Italienisch \\(nur fremde Stellen\\)$",
+   "Italian (foreign parts only)"
+  ],
+  [
+   "^Italienisch \\(für Hörgeschädigte\\)$",
+   "Italian (hard of hearing)"
+  ],
+  [
+   "^Italienisch (\\d\\.\\d|mono|stereo)$",
+   "Italian $1"
+  ],
+  [
+   "^Japanisch \\(nur fremde Stellen\\)$",
+   "Japanese (foreign parts only)"
+  ],
+  [
+   "^Japanisch \\(für Hörgeschädigte\\)$",
+   "Japanese (hard of hearing)"
+  ],
+  [
+   "^Japanisch (\\d\\.\\d|mono|stereo)$",
+   "Japanese $1"
+  ],
+  [
+   "^Französisch \\(nur fremde Stellen\\)$",
+   "French (foreign parts only)"
+  ],
+  [
+   "^Französisch \\(für Hörgeschädigte\\)$",
+   "French (hard of hearing)"
+  ],
+  [
+   "^Französisch (\\d\\.\\d|mono|stereo)$",
+   "French $1"
+  ],
+  [
+   "^Spanisch \\(nur fremde Stellen\\)$",
+   "Spanish (foreign parts only)"
+  ],
+  [
+   "^Spanisch \\(für Hörgeschädigte\\)$",
+   "Spanish (hard of hearing)"
+  ],
+  [
+   "^Spanisch (\\d\\.\\d|mono|stereo)$",
+   "Spanish $1"
+  ],
+  [
+   "^Türkisch \\(nur fremde Stellen\\)$",
+   "Turkish (foreign parts only)"
+  ],
+  [
+   "^Türkisch \\(für Hörgeschädigte\\)$",
+   "Turkish (hard of hearing)"
+  ],
+  [
+   "^Türkisch (\\d\\.\\d|mono|stereo)$",
+   "Turkish $1"
+  ],
+  [
+   "^(.+) ist dabei$",
+   "$1 has joined"
+  ],
+  [
+   "^(.+) ist gegangen$",
+   "$1 has left"
+  ],
+  [
+   "^(\\d+) schauen zusammen$",
+   "$1 people watching together"
+  ],
+  [
+   "^(.+) schaut gerade gemeinsam$",
+   "$1 is watching with others"
+  ],
+  [
+   "^(.+) \\(du\\)$",
+   "$1 (you)"
+  ],
+  [
+   "^Nr\\. (\\d+) der Top 10$",
+   "No. $1 in the Top 10"
+  ],
+  [
+   "^Titel (\\d+) von (\\d+)$",
+   "Title $1 of $2"
+  ],
+  [
+   "^Bewerten \\((.+)\\)$",
+   "Rate ($1)"
+  ],
+  [
+   "^Von (.+) gibt es hier noch nichts\\.$",
+   "There is nothing from $1 here yet."
+  ],
+  [
+   "^(\\d+) Jahre$",
+   "$1 years old"
+  ],
+  [
+   "^(\\d+–\\d+) \\((\\d+) Jahre\\)$",
+   "$1 (aged $2)"
+  ],
+  [
+   "^Am (\\d+)\\. (Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)( \\d{4})?$",
+   "On $1 {2}$3"
+  ],
+  [
+   "^Kino ab (\\d+)\\. (Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)( \\d{4})?$",
+   "In cinemas from $1 {2}$3"
+  ],
+  [
+   "^Im Kino seit (\\d+)\\. (Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)( \\d{4})?$",
+   "In cinemas since $1 {2}$3"
+  ],
+  [
+   "^Start: (\\d+)\\. (Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)( \\d{4})?$",
+   "Starts: $1 {2}$3"
+  ],
+  [
+   "^Neue Staffel (\\d+)$",
+   "New season $1"
+  ],
+  [
+   "^um (\\d\\d:\\d\\d)$",
+   "at $1"
+  ],
+  [
+   "^(.+) ist gerade nicht erreichbar$",
+   "$1 can't be reached right now"
+  ],
+  [
+   "^Beginnt um (\\d\\d:\\d\\d) auf (.+)$",
+   "Starts at $1 on $2"
+  ],
+  [
+   "^Sender (\\d+)$",
+   "Channel $1"
+  ],
+  [
+   "^(So|Mo|Di|Mi|Do|Fr|Sa), (\\d+)\\.(\\d+)\\.$",
+   "{1} $2/$3"
+  ],
+  [
+   "^(.+): Programm ansehen$",
+   "$1: open guide"
+  ],
+  [
+   "^(.+): Aufnehmen$",
+   "$1: record"
+  ],
+  [
+   "^(.+): Aufnahme abbrechen$",
+   "$1: cancel recording"
+  ],
+  [
+   "^(.+): Aufnahme stoppen$",
+   "$1: stop recording"
+  ],
+  [
+   "^(.+): Abbrechen$",
+   "$1: cancel"
+  ],
+  [
+   "^(.+) abspielen$",
+   "Play $1"
+  ],
+  [
+   "^(.+) löschen$",
+   "Delete $1"
+  ],
+  [
+   "^Folge (S\\d+:F\\d+)$",
+   "Episode $1"
+  ],
+  [
+   "^Wiedergabe stoppt in (\\d+) s$",
+   "Playback stops in $1 s"
+  ],
+  [
+   "^Schlaf-Timer: (\\d+) Minuten$",
+   "Sleep timer: $1 minutes"
+  ],
+  [
+   "^Weil du „(.+)“ gesehen hast$",
+   "Because you watched “$1”"
+  ],
+  [
+   "^(Moonfin|Swiftly Player)-App$",
+   "$1 app"
+  ],
+  [
+   "^(\\d+) Folgen aus dem Verlauf gelöscht$",
+   "$1 episodes removed from history"
+  ],
+  [
+   "^Alle (\\d+) Folgen gelten dann als nicht gesehen\\.$",
+   "All $1 episodes will then count as unwatched."
+  ],
+  [
+   "^Wird gelöscht … (\\d+) von (\\d+)$",
+   "Deleting … $1 of $2"
+  ],
+  [
+   "^Wird wiederhergestellt … (\\d+) von (\\d+)$",
+   "Restoring … $1 of $2"
+  ],
+  [
+   "^noch bis (\\d\\d?:\\d\\d)$",
+   "until $1"
+  ],
+  [
+   "^(.+) · noch bis (\\d\\d?:\\d\\d)$",
+   "$1 · until $2"
+  ],
+  [
+   "^(.+) in meiner Liste$",
+   "{1} in My List"
+  ]
+ ]
+}

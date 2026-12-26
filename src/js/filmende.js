@@ -154,7 +154,7 @@
     w = el('<div id="bf-fz" role="dialog" aria-modal="true" aria-label="Vorschläge"><div class="bu"></div><div class="sch"></div><button type="button" class="zu" aria-label="Schließen">' + icon('close') + '</button>' +
       '<div class="in"><div class="wa"></div><div class="lg"></div><div class="me"></div><p></p><div class="kn"><button type="button" class="ab">' + icon('play_arrow') + '<span>Abspielen</span></button><button type="button" class="if">' + icon('info_outline') + '<span>Weitere Infos</span></button><button type="button" class="ml" aria-label="Meine Liste" title="Meine Liste">' + icon('add') + '</button></div></div>' +
       '<button type="button" class="tn" aria-label="Ton">' + icon('volume_off') + '</button><div class="re"></div><div class="lade"></div></div>');
-    s = fzS = { w: w, x: x, uid: x.uid, l: [], n: 0, gen: 0, ton: !spAn, weiter: 0, zone: 'reihe', knopf: 0, seit: Date.now(), bereit: false };
+    s = fzS = { w: w, x: x, uid: x.uid, l: [], n: 0, gen: 0, ton: true, weiter: 0, zone: 'reihe', knopf: 0, seit: Date.now(), bereit: false };
     w.querySelector('.zu').onclick = function () { fzZu(); };
     w.querySelector('.ab').onclick = function () { fzSpielen(s.l[s.n] && s.l[s.n].i); };
     w.querySelector('.if').onclick = function () { fzInfo(); };

@@ -1,4 +1,5 @@
-/* Blokiflix – eine Oberfläche für Jellyfin Web. Lizenz: GPL-2.0-or-later. Wird mit build.py aus src/ gebaut. */
+/*! Blokiflix – Netflix-inspired interface for Jellyfin Web. Copyright (C) 2026 blokify11, https://github.com/blokify11/blokiflix
+   License: GPL-2.0-or-later. Please keep this notice. Built from src/ with build.py. */
 (function () {
   'use strict';
   if (window.__blokiflix || !window.Promise || !document.documentElement.closest) { return; }

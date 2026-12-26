@@ -13,7 +13,7 @@
     v = slVideo(); return v && isFinite(v.duration) && v.duration > 0 && !slIntro() ? Math.max(0, (v.duration - v.currentTime) * 1000) : NaN;
   }
   function slMin() { var r = slRest(); return isNaN(r) ? 0 : Math.max(1, Math.ceil(r / (60000 * (sl.art === 'zeit' ? slFaktor() : 1)))); }
-  function slAusText() { return spAn ? 'Disattivato' : 'Aus'; } /* „Aus“ steht im Wörterbuch in der Mehrzahl (Untertitel) */
+  function slAusText() { return spW('Aus', 'Disattivato', 'Off'); } /* „Aus“ steht im Wörterbuch in der Mehrzahl (Untertitel) */
   function slText() { var m; if (!sl) { return slAusText(); } m = slMin(); return m ? 'noch ' + m + ' Min.' : slEndeName(); }
   /* Jellyfin spielt von selbst weiter, solange dieser Schalter an ist; jeder neue Start setzt ihn wieder */
   function slWeiter(an) { var m = tlMgr(); if (m && typeof m._playNextAfterEnded === 'boolean') { m._playNextAfterEnded = an; } }
