@@ -6,6 +6,8 @@
 
 Nicht nur andere Farben: Startseite, Titelfenster, Player, Suche und Einstellungen sind neu gebaut. Ein Skript und eine Design-Datei, kein Tracking.
 
+**Webseite mit allen Funktionen und Anleitung Schritt für Schritt: [blokiflix.blokify.net](https://blokiflix.blokify.net/)**
+
 Gemacht von **[blokify11](https://github.com/blokify11)**.
 
 ![Startseite von Blokiflix am PC mit großem Banner und Titelreihen](docs/pc-home.jpg)

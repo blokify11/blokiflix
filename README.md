@@ -6,6 +6,8 @@
 
 Not just new colours: home page, title windows, player, search and settings are rebuilt. One script and one stylesheet, no tracking.
 
+**Website with all features and a step-by-step installation: [blokiflix.blokify.net](https://blokiflix.blokify.net/)**
+
 Created by **[blokify11](https://github.com/blokify11)**.
 
 ![Blokiflix home page on a PC with a large banner and rows of titles](docs/pc-home.jpg)
